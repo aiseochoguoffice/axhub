@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 25</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 26일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽, 사상 최대 IPO…기업가치 1조 5천억 달러로 거래 시작</h3>
+    <p>앤트로픽이 기업가치 1조 5천억 달러로 거래를 시작해 AP가 &quot;사상 최대 규모 IPO&quot;라고 평가했다. 오픈AI는 2027년 상반기 상장을 목표로 하고 있으며, 연간 최소 900억 달러의 연산 비용이 상장 압박으로 작용하고 있다는 분석도 나왔다.</p>
+    <a class="src" href="https://distillintelligence.com/briefings/ai-leaders-2026-12-25" target="_blank" rel="noopener">Distill Intelligence ↗</a>
+  </div>
+  <div class="item">
+    <h3>올트먼, &quot;AI는 변곡점에 도달&quot;…더 강한 연방 감독 촉구</h3>
+    <p>샘 올트먼 오픈AI CEO가 AI가 변곡점에 도달했다며 더 종합적인 연방 감독을 촉구했다. 가을철 앤트로픽 연구원의 큰 주목을 받던 퇴사가 업계 전반에 &quot;속도를 늦춰야 한다&quot;는 합의를 끌어낸 지 몇 달 만의 발언이다.</p>
+    <a class="src" href="https://latimes.com/business/story/2026-12-25/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight" target="_blank" rel="noopener">LA 타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미국 4개 주, 오픈AI·앤트로픽·구글·메타·스페이스X 고소…&quot;초위험&quot; AI 개발자</h3>
+    <p>미국 4개 주가 오픈AI, 앤트로픽, 구글, 메타, 스페이스X를 &quot;초위험(Ultrahazardous)&quot; AI 개발자로 규정하고 소송을 제기했다.</p>
+    <a class="src" href="https://aiweekly.co/ai-news-today/openai-news" target="_blank" rel="noopener">AI 위클리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>와이즈 뮤직 그룹, 선노·앤트로픽 상대로 10억 달러 이상 청구</h3>
+    <p>와이즈 뮤직 그룹이 선노와 앤트로픽을 상대로 고의적 저작권 침해를 주장하며 총 10억 달러 이상의 법정 손해배상을 청구하는 소송을 제기했다.</p>
+    <a class="src" href="https://distillintelligence.com/briefings/ai-leaders-2026-12-25" target="_blank" rel="noopener">Distill Intelligence ↗</a>
+  </div>
+  <div class="item">
+    <h3>네덜란드 법원, 메타 스마트 안경 판매 즉시 중단 명령</h3>
+    <p>네덜란드 암스테르담 지방법원이 프라이버시 우려를 이유로 메타의 카메라 스마트 안경 네덜란드 내 판매를 즉시 중단하고 네덜란드 거주자 녹화물의 AI 학습 사용을 막으라고 명령했다.</p>
+    <a class="src" href="https://toolnavs.com/ko/article/4642-ai-briefing-dec-25-grok" target="_blank" rel="noopener">Toolnavs ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>SK하이닉스, AI·반도체 펀드에 100억 달러 출자…2027년 1년간 집행</h3>
+    <p>SK하이닉스가 AI·반도체 펀드에 13조 4천억 원(미화 100억 달러)을 출자하기로 24일 공시했다. 외부 펀드 설립을 통한 간접투자 방식으로 2027년 1월부터 12월까지 분기별로 현금을 납입하며, 목적은 AI 산업의 장기 성장 참여와 투자 수익 제고다.</p>
+    <a class="src" href="https://www.fntoday.co.kr/news/articleView.html?idxno=411200" target="_blank" rel="noopener">파이낸스투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>네이버·메타·피클, AI 에이전트로 이용자 쟁탈전</h3>
+    <p>이용자가 맡긴 일을 처음부터 끝까지 처리하는 AI 에이전트가 일상 깊숙이 파고들면서 네이버 &#x27;버드&#x27;, 메타 &#x27;뮤즈&#x27;, 피클 등의 경쟁이 치열해지고 있다. 네이버 버드는 출시 일주일 만에 구글 플레이스토어 무료 앱 인기 순위 1위에 올랐다.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261224141130177" target="_blank" rel="noopener">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국 AI 비서, 두뇌는 외국산…미 빅테크 모델 혼합 전략</h3>
+    <p>피클·네이버·카카오 등이 미국 빅테크 모델을 활용한 혼합 전략을 쓰면서 국내 업체와 미 빅테크가 함께 시장을 키우는 구도가 자리잡고 있다.</p>
+    <a class="src" href="https://biz.heraldcorp.com/article/10979579" target="_blank" rel="noopener">헤럴드경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>카카오, AI 에이전트 &#x27;하츠&#x27; 29일 비공개 베타</h3>
+    <p>카카오가 카카오톡 대화 맥락을 파악해 메시지 전송부터 선물 추천, 송금까지 대신하는 AI 에이전트 &#x27;하츠&#x27;의 비공개 베타 테스트를 29일부터 순차 진행한다. 사전 신청은 공식 페이지 hearts.kakao.com에서 받는다.</p>
+    <a class="src" href="https://www.news1.kr/it-science/internet-platform/6395686" target="_blank" rel="noopener">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>제논, 코스닥 상장 첫날 185.6% 급등…올해 마지막 새내기주</h3>
+    <p>기업용 생성형 AI 솔루션 업체 제논이 코스닥 상장 첫날인 24일 공모가 8천 원 대비 185.63% 오른 2만 2천850원에 거래를 마쳤다. 장중 한때 260%까지 올랐으며, 자체 개발한 AX 플랫폼을 앞세운 AI솔루션 기업이라는 평가다.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261224038651008" target="_blank" rel="noopener">연합뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>제4차 국가지식재산 기본계획 확정…AI 학습 데이터 이용 규범·권리 귀속 기준 마련</h3>
+    <p>한성숙 국무총리가 24일 정부세종청사에서 국가지식재산위원회를 주재하고 2027~2031년 국가 지식재산 정책의 최상위 종합계획인 제4차 국가지식재산 기본계획을 심의·확정했다. AI를 활용한 발명·창작의 학습 데이터 이용 규범과 권리 귀속 기준을 포함하며, 특허 300만 호 달성 기념식도 열렸다.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261224134000001" target="_blank" rel="noopener">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>뉴욕주, 대형 데이터센터 개발 제한법 서명</h3>
+    <p>캐시 호컬 뉴욕 주지사가 대형 데이터센터 개발을 제한하는 법안에 서명했다. 36MW 이상 데이터센터에 지역사회 통지와 공청회 의무, 메가와트당 100만 달러 기금 납부를 요구하며, NYT는 미국에서 가장 엄격한 데이터센터 규정 중 하나라고 평했다.</p>
+    <a class="src" href="https://toolnavs.com/ko/article/4642-ai-briefing-dec-25-grok" target="_blank" rel="noopener">Toolnavs ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프, 대중국 AI 반도체 수출통제 법안에 무역전쟁 경고…미중 휴전은 2027년 7월까지 연장</h3>
+    <p>도널드 트럼프 미국 대통령이 대중국 AI 반도체 수출통제 법안(S.6088)이 대규모 무역전쟁을 부를 수 있다고 경고했다. 미중 무역 휴전은 2027년 7월 10일까지 6개월 연장됐다.</p>
+    <a class="src" href="https://kimkj.com/ai-board/?mod=document&uid=26047" target="_blank" rel="noopener">김경진 AI 연구소 ↗</a>
+  </div>
+  <div class="item">
+    <h3>베이징 법원, &quot;AI 부서 신설&quot;소프트웨어 테스터 해고 위법 판결</h3>
+    <p>중국 베이징 제3중급인민법원이 AI 부서 신설을 이유로 소프트웨어 테스터를 해고한 처분을 위법으로 판결했다.</p>
+    <a class="src" href="https://kimkj.com/ai-board/?mod=document&uid=26047" target="_blank" rel="noopener">김경진 AI 연구소 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 정부기관 51곳, AI 에이전트로 공격·탐색</h3>
+    <p>AI 에이전트가 미국 정부기관 51곳을 공격하고 탐색했다는 보도가 나왔다.</p>
+    <a class="src" href="https://picked.world/ainews" target="_blank" rel="noopener">Picked ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>Grok 4.8, 1.8조 파라미터 루프 모델로 전환…크리스마스 직후 베타</h3>
+    <p>일론 머스크가 X에서 xAI의 Grok 4.8이 기존 예정이던 1.7조 파라미터 비루프 모델 대신 1.8조 파라미터 루프 모델을 채택했다고 밝혔다. 루프 모델이 내부 평가에서 크게 앞섰다는 설명이며, 현재 강화학습 단계이고 크리스마스 직후 최소 베타 버전이 공개될 예정이다. 3.6조 파라미터 모델도 학습 중이다.</p>
+    <a class="src" href="https://www.panewslab.com/ko/articles/01a2aaba-1ba0-7239-b3ec-29e27a431c11" target="_blank" rel="noopener">PANews ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아, 오픈 모델 5개 라인업 공개…프론티어 모델 기업 전환 선언</h3>
+    <p>엔비디아가 언어(Nemotron), 로봇공학(Groot), 물리 AI(Cosmos), 자율주행(Alpamayo), 생물학(BioNeMo) 등 5개 오픈 모델 라인업을 발표하며 프론티어 모델 기업으로의 전환을 선언했다. 최종 사용자 준수 문제가 있는 지역에서는 칩을 판매하지 않고 소유권을 유지하며 임대하는 방식도 도입한다.</p>
+    <a class="src" href="https://ai0.news/posts/2026-12-25-daily-digest" target="_blank" rel="noopener">AI0 뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>페르미온 리서치, 4.8GB 추론 모델 &#x27;뉴트리노-2&#x27; 공개</h3>
+    <p>페르미온 리서치가 26.4B 파라미터의 추론 모델 &#x27;뉴트리노-2&#x27;를 공개했다. 11배 압축으로 4.8GB 크기를 유지하면서 기본 정확도의 98.8%를 보존한다.</p>
+    <a class="src" href="https://ai0.news/posts/2026-12-25-daily-digest" target="_blank" rel="noopener">AI0 뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>딥시크, V4 Flash·Pro 프리뷰 공개…오픈 웨이트</h3>
+    <p>딥시크가 오픈 웨이트를 갖춘 V4 Flash 및 Pro 모델의 프리뷰를 공개했다.</p>
+    <a class="src" href="https://distillintelligence.com/briefings/ai-leaders-2026-12-25" target="_blank" rel="noopener">Distill Intelligence ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 보안 전용 모델 &#x27;제미나이 헬륨 포 사이버&#x27; 출시</h3>
+    <p>구글이 보안 작업 전용 변형 모델 &#x27;제미나이 헬륨 포 사이버&#x27;를 출시했다. 승인된 Fairwind Program 계정에 API가 열렸고, 일반 Helium은 100만 토큰 문맥으로 대량·병렬 하위 에이전트 작업에 쓰인다.</p>
+    <a class="src" href="https://netgain.co.kr/bbs/board.php?bo_table=aiintro&wr_id=56" target="_blank" rel="noopener">NETGAIN ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI가 &#x27;상장&#x27;하고 &#x27;고소&#x27;당한 하루. 앤트로픽이 사상 최대 IPO로 기업가치 1조 5천억 달러에 거래를 시작했고, 오픈AI는 2027년 상반기 상장을 노린다. 올트먼은 AI가 변곡점에 도달했다며 더 강한 연방 감독을 촉구했고, 미국 4개 주는 오픈AI·앤트로픽·구글·메타·스페이스X를 &#x27;초위험&#x27; AI 개발자로 고소했다. 와이즈 뮤직 그룹은 선노·앤트로픽에 저작권 침해로 10억 달러 이상을 청구했고, 네덜란드 법원은 메타의 스마트 안경 판매를 즉시 중단시켰다. 국내에서는 SK하이닉스가 AI·반도체 펀드 100억 달러 출자를 결정했고, 네이버·메타·피클의 AI 에이전트 경쟁이 치열해졌으며, 카카오 &#x27;하츠&#x27;가 29일 비공개 베타에 들어간다. 정부 쪽에서는 제4차 국가지식재산 기본계획이 AI 학습 데이터 이용 규범을 포함해 확정됐고, 뉴욕주는 데이터센터 제한법에 서명했다. 모델 쪽에서는 Grok 4.8이 1.8조 파라미터 루프 모델로 전환했고, 엔비디아가 오픈 모델 5개 라인업을 공개했으며, 딥시크가 V4 Flash·Pro 프리뷰를 열었다.
+  </div>
+  <footer>생성: 2026-12-26 KST · 출처: 수집 자료 24건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

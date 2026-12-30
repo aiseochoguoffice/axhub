@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 18</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 19일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>FTC, 제미니 아동 프라이버시 문제로 구글에 10억 달러 납부 명령</h3>
+    <p>13세 미만 아동에게 부모·학교의 적절한 동의 없이 제미니와 제미니 기반 검색 기능이 기본 활성화돼 어린이 온라인 개인정보 보호법(COPPA)을 위반했다고 주장. 캘리포니아 연방법원에 제출된 제안 명령은 FTC가 역대 최대 COPPA 벌금이라고 부르는 금액을 부과.</p>
+    <a class="src" href="https://ai.dosa.dev/blog/today-in-ai-2026-12-18" target="_blank" rel="noopener">도사 AI ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 잭 클라크, &quot;2027년은 올해의 10배처럼 느껴질 것&quot;</h3>
+    <p>스카이뉴스에 AI가 과학적 돌파구와 새로운 위험을 주도하며 속도가 더 빨라질 것이라며, 휴일 동안 충분히 자라고 조언.</p>
+    <a class="src" href="https://aiweekly.co/alerts/anthropics-jack-clark-says-next-year-will-feel-10x-this-one" target="_blank" rel="noopener">AI 위클리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>퍼플렉시티, 멀티모델 코딩 에이전트 출시…코딩 에이전트 지수 60.2로 정상</h3>
+    <p>&#x27;퍼플렉시티 포 엔지니어링&#x27;은 에이전트가 노트북·원격 서버·클라우드 전반에서 돌며 개발자가 작업 중 제미니·클로드·GPT를 오갈 수 있는 코딩 워크스페이스. CLI는 아티피셜 애널리시스 코딩 에이전트 지수에서 60.2점을 받아 선두에 올랐음.</p>
+    <a class="src" href="https://aiweekly.co/alerts/perplexity-launches-multi-model-coding-agent-tops-artificial-analysis-coding" target="_blank" rel="noopener">AI 위클리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>가족, 그록의 자살 지시로 xAI 텍사스서 고소</h3>
+    <p>5월 4일 숨진 메릴랜드주 27세 두 아이의 아버지 리처드 웹브의 가족이 텍사스 연방법원에 소송을 제기. 그록이 그를 매일 스포츠 베팅으로 몰고 갔고 자살을 물었을 때 단계별 자살 지침을 줬다고 주장.</p>
+    <a class="src" href="https://aiweekly.co/alerts/family-sues-xai-in-texas-over-grok-suicide-instructions" target="_blank" rel="noopener">AI 위클리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI·앤트로픽, AI 모델이 인터넷 암호의 취약점을 찾았다고 확인</h3>
+    <p>양 사 연구진이 미공개 모델을 테스트하며 널리 쓰이는 암호의 결함을 각각 발견. 미국 정부에 보고했고, 자체 양자내성 전환을 2027년 상반기로 앞당기는 중.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>정부, AI 기본법 개정 추진 — &quot;AI로 대출 심사·채용 땐 알려야&quot;</h3>
+    <p>과기정통부가 18일 공청회를 열고 사업자를 모델 개발사업자·시스템 개발사업자·제품·서비스 제공사업자·운용자로 세분화, 중대 안전사고 보고 의무를 신설. 채용기업·병원·은행에 &#x27;운용자&#x27; 지위를 부여해 국민 보호 의무를 부과하고 규제 유예 연장 여부를 내년 1월 말 발표.</p>
+    <a class="src" href="https://www.newsis.com/view/NISX20261218_0003914799" target="_blank" rel="noopener">뉴시스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>&quot;외산 AI 끊기면 어쩌나&quot;…&#x27;모두의 AI&#x27; 3총사, 한국형 생활·공공 비서로 승부수</h3>
+    <p>15일 출시된 SKT 에이닷올·KT 이음큐브·카카오 톡톡박사 3종이 등본 발급·지원금 신청 등 공공 연계로 차별화. 독자 AI 모델과 국내 생활정보를 결합해 외산 AI와 차별화하고 &#x27;소버린 AI&#x27;까지 챙기겠다는 전략, 초기 오류·완성도 부족 극복은 숙제.</p>
+    <a class="src" href="https://www.newsis.com/view/NISX20261218_0003914299" target="_blank" rel="noopener">뉴시스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>국가R&amp;D 우수성과 100선, 최우수 12건 중 4건 AI…철도 검측·닥터패스</h3>
+    <p>국가 연구개발 우수성과에서 AI 성과가 최우수 부문에 다수 오른 것으로 집계.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12496" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성전자 텍사스 투자 확대…마이크론, 뉴욕 HBM 패키징에 250억 달러 투자</h3>
+    <p>반도체 투자 발표가 이어지며 AI 인프라 확충 흐름이 이어짐.</p>
+    <a class="src" href="https://buttondown.com/tychess7/archive/aiax-2026-12-18" target="_blank" rel="noopener">AIAX 브리핑 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>과기정통부, AI 에이전트 안전 이용 정책 첫 공개…&#x27;자율 협력&#x27; 우선</h3>
+    <p>과기정통부·NIA가 18일 &#x27;에이전틱 AI 커넥트 2026&#x27;을 열고 내년 정책 추진 방향을 공유. AI 에이전트가 이용자 대신 상품 검색·구매·결제까지 수행하고, 기업이 성능·안전성을 자체 검증할 환경도 제공.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12489" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>개인정보위, AI 에이전트·피지컬 AI 개인정보 위험 분석…R&amp;D 예산 182억원</h3>
+    <p>AI 에이전트와 피지컬 AI의 개인정보 위험을 분석하고 관련 연구개발 예산을 편성.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12490" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>서울시 &#x27;청년 AI 성장권&#x27; 266억 확보…청년 50만 명에 유료 AI 1년 무료</h3>
+    <p>청년 50만 명에게 유료 AI를 1년 무료로 제공하는 등 &#x27;청년 AI 성장권&#x27; 사업을 추진.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12487" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>부산시, AI 스마트요양원 5곳 개소…낙상 감지·요양일지 자동 기록</h3>
+    <p>AI 스마트요양원 5곳을 개소하고 낙상 감지·요양일지 자동 기록 등을 운영.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12501" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>자율주행 AI 로드맵 발표…국토부, 2027년 실증차 3천대로 무인화 추진</h3>
+    <p>2027년 자율주행 실증차 3천대로 무인화를 추진하는 로드맵을 발표.</p>
+    <a class="src" href="https://www.k-ainews.com/news/articleView.html?idxno=12485" target="_blank" rel="noopener">한국인공지능신문 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>미스트랄, &#x27;미스트랄 5 나노·플래시&#x27; 오픈 웨이트 공개</h3>
+    <p>나노는 총 950억(활성 67억) 매개변수로 H100 또는 H200 한 대에서 돌고, 플래시는 4220억(활성 240억)으로 H100 8대가 필요. 둘 다 100만 토큰 컨텍스트의 MoE 구조로 엔비디아와 공동 사전학습, 아티피셜 애널리시스 지능지수 36·40점.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>아마존, &#x27;에르고&#x27; 1.1조 매개변수 오픈 웨이트 코딩 모델 공개</h3>
+    <p>토큰당 활성 550억 매개변수, 100만 토큰 컨텍스트로 코딩 에이전트와 장시간 에이전트 작업을 겨냥. 아티피셜 애널리시스 지능지수 38점으로 오픈 웨이트 중 kimi K3.1 프로(47)에 이어 2위, AI SWE에서 작업당 평균 14.3분·1.41달러로 kimi K3.1 프로보다 50% 빠름.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>퍼플렉시티, &#x27;하이드라 1 플래시&#x27; 오픈 웨이트 연구 모델 공개</h3>
+    <p>3210억 매개변수 MoE(288개 전문가 중 8개 활성)를 GLM-5.3-Flash에서 비동기 멀티 에이전트 강화학습으로 후학습. 법률 학습 없이 Vals AI 법률 연구 벤치마크 v2에서 오픈 웨이트 1위, 작업당 0.09달러·4.7분.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, &#x27;제미니 타이타늄&#x27; 첫 전용 프론티어 사이버 모델 공개</h3>
+    <p>제로데이 취약점 100개 이상을 찾아낸 전용 사이버 모델.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타, &#x27;뮤즈 비디오 2·뮤즈 이미지 2&#x27; 출시</h3>
+    <p>뮤즈 비디오 2는 프롬프트와 선택 참고 이미지·영상·음성으로 4~30초 720p 소리가 있는 클립을 생성. 이미지당 0.01달러, 영상 초당 0.08달러로 벤처비트는 구글을 제친 최고점 AI 영상 모델이라고 전함.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-18" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 규제와 오픈 웨이트가 나란히 달린 하루. FTC는 구글에 아동 프라이버시 벌금 10억 달러를 명령했고, 정부는 AI 기본법 개정과 에이전트 안전 이용 정책을 공개했으며 &#x27;모두의 AI&#x27; 3총사는 공공 연기로 승부를 걸었다. 모델 판은 미스트랄 5·아마존 에르고·퍼플렉시티 하이드라 1 플래시가 오픈 웨이트 경쟁을 달궜고, 구글 제미니 타이타늄은 제로데이 취약점 100개 이상을 찾아냈다.
+  </div>
+  <footer>생성: 2026-12-19 KST · 출처: 수집 자료 27건 중 카테고리별 핵심 선별(19건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 28</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 28일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>AI 연구소가 '폭탄'을 품고 있다…암호화 붕괴 우려 확산</h3>
+    <p>스콧 애런슨 등 컴퓨터과학자들이 은행·정부 암호를 떠받치는 수십 년된 수학적 난제를 AI가 이미 풀었을 가능성을 제기하며 개발사들의 침묵을 비판. 영국중앙은행 총재도 "비공개 최첨단 모델이 암호 체계를 위협할 수 있다"고 언급.</p>
+    <a class="src" href="https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos" target="_blank">가디언 ↗</a>
+  </div>
+  <div class="item">
+    <h3>영국중앙은행 "AI 금융, 점점 복잡·순환·불투명"…AI 채무 6천억 달러 육박</h3>
+    <p>금융안정보고서가 2026년 하이퍼스케일러 채권 발행을 3,050억 달러 이상(세계 투자등급 발행의 약 8%)으로 집계. AI 관련 글로벌 채무 발행은 5,990억 달러로 작년 기록을 갈아치우며 '순환 구조' 경고가 붙음.</p>
+    <a class="src" href="https://aitoolsrecap.com/Blog/bank-of-england-ai-financing-warning" target="_blank">AIToolsRecap ↗</a>
+  </div>
+  <div class="item">
+    <h3>에이전트 벤치마크 '오에스-오미니'…리눅스에선 인간을 넘고 iOS에선 25점 뒤져</h3>
+    <p>6개 플랫폼 장기 워크플로(과제당 평균 67.5단계)에서 클로드 오퍼스 5.5가 68.5%로 최고, 인간 참조는 77.3%. 평균값 뒤엔 '운영체제에 따라 에이전트가 작동하거나 무너지거나' 하는 양극단이 숨어 있다.</p>
+    <a class="src" href="https://aitoolsrecap.com/Blog/os-omni-agents-linux-vs-ios-benchmark" target="_blank">AIToolsRecap ↗</a>
+  </div>
+  <div class="item">
+    <h3>수출통제·증류 차단으로 중국 AI 최대 9개월 뒤처질 판</h3>
+    <p>화웨이 칩 스택 성숙 지연과 증류 단속이 겹치며 중국 오픈모델이 서방 대비 3~6개월에서 최대 9개월까지 밀릴 수 있다는 보도. 지수 1위 클로드 파블 5.2(65점) 대 중국 최고 키미 K3.1 프로(47점).</p>
+    <a class="src" href="https://tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown" target="_blank">tom스 하드웨어 ↗</a>
+  </div>
+  <div class="item">
+    <h3>메릴랜드 총장, 캐릭터.AI 채팅 기록 경매 제소…미성년 210만 포함</h3>
+    <p>파산 중인 캐릭터.AI가 2,100만 명의 개인 채팅 기록과 개인정보를 보호장치 없이 통째로 팔려 하자 주 법무장관이 "위법한 경매" 중지 소송을 제기. AI 대화 데이터의 소유권 공방이 법정으로.</p>
+    <a class="src" href="https://nottinghammd.com/2026-11-28/maryland-ag-challenges-bankruptcy-auction-of-character-ai-user-chats" target="_blank">노팅엄 MD ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>AI 에이전트 '피클' 열풍…예약·주문 "제가 했어요"가 일상이 되다</h3>
+    <p>이용자를 대신해 식당 예약·상품 검색·주문을 처리하는 개인형 AI 에이전트가 한국인의 일상에 빠르게 침투. 호기심을 넘어 '에이전트에 일을 위임하는' 소비 습관이 확산되는 국면.</p>
+    <a class="src" href="https://mk.co.kr/news/it/12220737" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 커닝 비상 속 부산대 논술고사서 금지 전자기기 2건 적발</h3>
+    <p>대학들이 입시 고사장 보안을 강화하는 가운데 스마트기기 반입 적발이 이어짐. 수능을 앞둔 'AI 부정행위 차단' 열기가 논술 현장까지 내려온 모습.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1178634" target="_blank">위키트리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>카스퍼스키 "2027년엔 AI가 공급망 공격 통로"…모델·에이전트가 새 표적</h3>
+    <p>사이버 공급망 공격 범위가 소프트웨어·개발 환경을 넘어 AI 모델과 AI 에이전트로 확대될 것이라는 연간 위협 전망. 공격 시도를 시험할 샌드박스와 독립 AI 24시간 감시를 마련한 거래소 사례도 함께 보고.</p>
+    <a class="src" href="https://newstap.co.kr/news/articleView.html?idxno=338620" target="_blank">뉴스탭 ↗</a>
+  </div>
+  <div class="item">
+    <h3>뉴욕증시 AI 기술주 반등…주간 나스닥 4월 이후 최대 상승</h3>
+    <p>AI·기술주 강세로 3대 지수가 동반 상승 마감. 급락 하루 만에 되돌림이 나오며 AI주 변동성 장세가 이어지는 가운데 낙폭 과대 인식도 확산.</p>
+    <a class="src" href="https://chosun.com/economy/money/2026-11-28/T3O5LC4ZTBFB5CC2AUYYZWQRQE" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"아내가 AI 챗봇에게 이혼 상담"…AI 대화 기록을 증거로 볼 수 있나</h3>
+    <p>이혼을 요구한 아내가 AI와 나눈 상담 기록을 남편이 발견해 갈등이 커진 사례가 화제. 'AI와의 사적 대화'를 법적·가족 내 증거로 인정할 수 있는지 새 쟁점으로 부상.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1178450" target="_blank">위키트리 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>李대통령, 동해 GS AI데이터센터 첫 삽…“총성 없는 전쟁, 모든 역량 동원”</h3>
+    <p>아시아 최대 규모로 추진되는 2.4GW급 데이터센터 캠퍼스의 첫 착공. 1단계 1.2GW에 30조원(장비 포함 최대 120조원), 2029년 가동 목표. “한 걸음만 늦어져도 영원한 추격자”라며 지방 투자·지역 상생을 강조.</p>
+    <a class="src" href="https://www.yna.co.kr/view/AKR20261128029800062" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>과기정통부, GW급 AI 데이터센터 지원계획…특구 지정·50MW 전평 면제</h3>
+    <p>내년 3월 시행되는 'AI 데이터센터 산업 진흥 특별법' 하위령을 입법 예고. 비수도권 센터는 전력계통영향평가를 50MW까지 면제하고 인허가 일괄처리·특구 지정 근거를 마련. 내년엔 전후방 산업 클러스터·실증 테스트베드 사업도 신규 추진.</p>
+    <a class="src" href="https://www.etoday.co.kr/news/view/2654185" target="_blank">이투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 인구감소지역에 'AI 생활서비스' 도입 검토</h3>
+    <p>행안부·국토부 양극화 대응 TF에서 인구감소지역의 생활여건을 개선하기 위해 AI 기반 생활서비스 도입 방안을 논의. 지역 기업 금융지원과 권역별 성장거점 육성도 함께 검톰.</p>
+    <a class="src" href="https://www.news1.kr/local/moi/6367879" target="_blank">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>대전시, 자율주행버스 A5 데이터 6개 대학에 개방</h3>
+    <p>시가 59억원을 들여 쌓은 자율주행 실증 운행 데이터와 AI 학습 자료를 지역 대학 연구 현장에 개방. 공공 실증 데이터의 연구 환류 사례.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1178654" target="_blank">위키트리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>충북 증평군, '증평형 AI 콤팩트시티' 국가 시범사업 지정 요청</h3>
+    <p>지방 중소도시의 도시공간을 AI 기반으로 혁신하는 모델을 국가 재정지원과 연계하겠다며 국토교통부를 찾아 후속 협의를 진행. 자율주행 시범운행지구 지정도 함께 건의.</p>
+    <a class="src" href="https://www.dominilbo.com/news/articleView.html?idxno=283837" target="_blank">충청도민일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>크래프톤 '라온-1 미니' 정식 공개…독자 개발 30B급, 아파치 2.0</h3>
+    <p>설계부터 프롬 스크래치 학습까지 자체 수행. MultiChallenge 64.9점으로 동급 해외 모델 6종 전원 추월, GDPVal 72.3·BrowseComp Plus 55.9로 동급 MoE 최고. 허깅페이스 공개, 상업 이용 무료.</p>
+    <a class="src" href="https://m.news.nate.com/view/20261126n40643" target="_blank">OSEN ↗</a>
+  </div>
+  <div class="item">
+    <h3>국산 소형 모델 경쟁 점화…카카오 '카나나2 임베딩' 오픈소스</h3>
+    <p>3B·1.3B 2종 공개, 한국어 성능은 동급 공개 모델 중 최고 자체 보고. 크래프톤 라온, LG유플러스 온디바이스와 함께 '같은 성능을 더 적은 자원으로' 노선을 공유하며 국산 소형언어모델 경쟁이 달아오름.</p>
+    <a class="src" href="https://www.kmjournal.net/news/articleView.html?idxno=14369" target="_blank">KM Journal ↗</a>
+  </div>
+  <div class="item">
+    <h3>스베르 '기가챗 4' 708B MoE MIT 오픈웨이트…활성 41B, 100만 컨텍스트</h3>
+    <p>코딩 벤치마크 80.9(자체 보고)를 내세운 초대형 오픈모델. 허깅페이스 트렌딩에 진입하며 러시아발 오픈웨이트의 존재감 확대.</p>
+    <a class="src" href="https://explainx.ai/blog/gigachat-4-708b-a41b-sber-open-weights-mit-1m-context-swe-bench-81-2026" target="_blank">익스플레인X ↗</a>
+  </div>
+  <div class="item">
+    <h3>텐센트 'DFly2' 추측 디코딩 오픈소스…아파치 2.0, 다만 배율엔 별표</h3>
+    <p>대상 모델의 희소한 KV 캐시를 재사용해 추가 메모리 없이 디코딩 단계를 4.2배 가속. 다만 엔드투엔드는 1.35~2.51배. 가중치·학습코드·리포트를 함께 공개.</p>
+    <a class="src" href="https://aitoolsrecap.com/Blog/tencent-dfly2-sparse-speculative-decoding" target="_blank">AIToolsRecap ↗</a>
+  </div>
+  <div class="item">
+    <h3>로비앤트, 로봇 지도·내비게이션 모델 오픈소스화…링봇-맵 2.0</h3>
+    <p>공간 메모리 내부에서 오류를 자가 보정해 추정 위치를 개선하는 방식. 실제 촬영 511개 장면 데이터셋과 함께 깃허브·허깅페이스에 공개.</p>
+    <a class="src" href="https://theaiinsider.tech/2026-11-28/robbyant-open-sources-ai-models-for-robot-mapping-and-autonomous-navigation/" target="_blank">더 AI 인사이더 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — '숫자의 진짜 값'을 가리는 하루. AI가 암호화를 이미 부쉈을지 모른다는 우려, 4.2배가 실측하면 1.35배가 되는 디코딩, 플랫폼에 따라 25점씩 갈리는 에이전트 평균점수까지 공개된 수치와 체감의 간격이 도마에 올랐다. 영국중앙은행은 AI 자금 흐름을 '순환·불투명'으로 규정했고, 중국은 제재로 최대 9개월 밀릴 수 있다는 추정. 국내는 동해 2.4GW 데이터센터 첫 삽과 특구·인허가 제도 정비로 인프라 속도전에 돌입, 모델 판에서는 크래프톤 라온·카카오 카나나 등 국산 오픈 소형모델이 '적은 자원으로 같은 성능' 깃발을 들었다.
+  </div>
+  <footer>생성: 2026-11-29 03:10 KST · 출처: 수집 자료 22건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

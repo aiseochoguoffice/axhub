@@ -1,0 +1,9 @@
+{
+  "name": "AX허브",
+  "short_name": "AX허브",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fa",
+  "theme_color": "#3b5bdb",
+  "icons": []
+}

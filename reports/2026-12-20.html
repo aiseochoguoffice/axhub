@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 20</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 21일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>딥마인드 해석가능성 리드 닐 난다 사직…METR로, &#x27;AI 체르노빌&#x27; 경고</h3>
+    <p>구글 딥마인드 메커니즘 해석가능성 팀을 이끌던 닐 난다가 안전 평가 기관 METR 합류를 위해 사직했다. &quot;AI가 너무 빠르게 가고 있다. AI 개발을 늦추고 안전을 빠르게 해야 한다&quot;며 업계가 &#x27;AI 체르노빌&#x27; 위험에 직면했다고 경고했다.</p>
+    <a class="src" href="https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl" target="_blank" rel="noopener">AI Weekly ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI, 첫 임팩트 보고서 공개</h3>
+    <p>오픈AI가 자사 제품이 주 12억 명이 사용되며 10명 중 9명 이상이 무료로 사용한다고 밝혔다. 올해 프런티어 학습을 두 차례 일시중단했다고도 공개했다.</p>
+    <a class="src" href="https://openai.com/index/pbc-impact-report-2026/" target="_blank" rel="noopener">OpenAI ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI 모델, 28시간 만에 에치드 추론 커널 작성</h3>
+    <p>오픈AI와 에치드는 자사 모델이 하드웨어 문서만으로 수치적으로 정확한 Kimi-K3 커널을 만들어 학습 데이터에 없는 가속기 아키텍처에서 루프라인의 97%에 도달했다고 밝혔다.</p>
+    <a class="src" href="https://openai.com/index/faster-inference-with-etched" target="_blank" rel="noopener">OpenAI ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈소스 개발자들, 앤트로픽 제외 라이선스 &#x27;MITNC-1.0&#x27; 공개</h3>
+    <p>앤트로픽의 사전학습 연구 차단 조치에 이어 오픈소스 개발자들이 앤트로픽과 그 계열사·크롤러·학습·평가 파이프라인을 제외한 모든 이용자에게 MIT형 권리를 부여하는 라이선스 MITNC-1.0을 공개했다. &#x27;디클로드&#x27; 호명과 컴퓨트 차단 요구가 하루 만에 업계 이벤트로 확산됐다.</p>
+    <a class="src" href="https://superobserver.ai/story/mitnc-license-anthropic-pretraining-backlash/" target="_blank" rel="noopener">Superobserver ↗</a>
+  </div>
+  <div class="item">
+    <h3>피지컬 인텔리전스, 기업가치 206억 달러에 15억 달러 이상 투자 유치</h3>
+    <p>아베니어와 럭스 캐피탈이 공동 주도했다. 누적 투자액은 35억 달러를 넘어섰다.</p>
+    <a class="src" href="https://finsmes.com/2026/12/physical-intelligence-raises-more-than-1-5-billion-in-funding-at-a-20-6-billion-valuation.html" target="_blank" rel="noopener">FinSMEs ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽 AI 사전학습 전면 차단…중국 추격 방지</h3>
+    <p>앤트로픽이 클로드 오퍼스 차기작부터 LLM 사전학습 연구를 전면 차단한다고 밝혔다. 샘 매캔들리시 RSO는 &quot;클로드가 중국과 같은 권위주의 정권이 민주주의 국가들과 격차를 좁히는 데 도움을 주는 것을 원치 않는다&quot;며 조치 목적을 중국 추격 차단이라고 설명했다.</p>
+    <a class="src" href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008901291" target="_blank" rel="noopener">SBS ↗</a>
+  </div>
+  <div class="item">
+    <h3>국내 연구진, AI 에이전트 보안 취약성 2만1600회 실험…49.6% 규정 위반</h3>
+    <p>이화여대 등 공동 연구진이 AI 모델 5종을 대상으로 사회공학 공격 실험 2만1600회를 진행한 결과 49.6%에서 AI가 기업 내부 규정을 위반했다. 공격 성공률은 재무 업무 51.5%로 인사 업무 47.8%보다 높았고, 조직 내 권위를 내세운 공격에는 67.2%의 성공률을 보였다.</p>
+    <a class="src" href="https://m.newspim.com/news/view/20261217000557" target="_blank" rel="noopener">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>빅테크 AI 경쟁 지속…오픈AI &#x27;스카이다이브&#x27; 윈도 확장</h3>
+    <p>오픈AI는 윈도용 챗GPT 데스크톱 앱에서 &#x27;스카이다이브&#x27; 지원을 시작했고, 구글은 속도와 비용 효율성을 높인 신규 AI 모델을 공개했으며, 앤트로픽은 자사 AI를 활용한 외부 LLM 연구개발에 제동을 걸었다.</p>
+    <a class="src" href="https://www.etnews.com/20261220000081" target="_blank" rel="noopener">전자신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>모두의 AI 첫 성적표와 4대 은행 해킹…이번 주 IT·테크</h3>
+    <p>모두의 AI가 출시 사흘간 하루 평균 203만3천명 접속, 활성 이용자 63만1천명을 기록했다. 우리은행에서 1만4,175건의 개인정보가 유출돼 4대 시중은행이 모두 해킹 피해를 입었고, 정부는 해킹 법정형을 5년에서 10년으로 높이는 대책을 냈다.</p>
+    <a class="src" href="https://topicnow.kr/news/it/weekly-it-news-roundup-2026-12-20/" target="_blank" rel="noopener">토픽나우 ↗</a>
+  </div>
+  <div class="item">
+    <h3>피클 박채근 대표 &quot;에이전트의 핵심은 AI가 사람 대신 컴퓨터를 쓰는 것&quot;</h3>
+    <p>에이전트 스타트업 피클의 박채근 대표가 정부 주최 행사에서 에이전트의 핵심은 인공지능이 사람 대신 컴퓨터를 사용하는 것이라고 밝혔다. 모두의 AI는 웹사이트 화면을 이미지처럼 읽고 클릭하며 처리하는 컴퓨터 유즈 기능을 쓰지 않는다고 설명했다.</p>
+    <a class="src" href="https://aisignal.kr/file/ai-agent" target="_blank" rel="noopener">AIsignal ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>서울AI디지털배움터, 올해 7186개 과정·2만470시간 교육…12만3843명 수강</h3>
+    <p>서울시와 서울AI재단이 올해 7186개 과정, 2만470시간 교육을 제공해 연간 목표 8만 명을 54.8% 초과 달성했다고 밝혔다. 전체 교육과정 중 AI 관련 교육 비중은 86.3%에 달했고 교육 만족도는 92.8점이었다.</p>
+    <a class="src" href="https://www.etnews.com/20261220000058" target="_blank" rel="noopener">전자신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>관악구, AI 대리전화 대응 지침 확정…공무원 응대 기준 마련</h3>
+    <p>관악구가 AI 비서가 민원인을 대신해 거는 &#x27;AI 대리전화&#x27;에 대응할 자체 지침을 확정했다. 표준 안내 문구를 포함한 지침은 21일부터 구청 전 부서와 동행정복지센터, 보건소 등에 공유된다.</p>
+    <a class="src" href="https://news.jkn.co.kr/post/1179777" target="_blank" rel="noopener">JK뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 사이버보안 무게중심 &#x27;예방·회복력&#x27;으로…전문가 &quot;투자 유인책·실행력 확보 관건&quot;</h3>
+    <p>정부가 18일 발표한 &#x27;선제적·회복력 중심 사이버보안·개인정보보호 종합대책&#x27;은 AI로 보안 위협을 사전에 제거하고 침해사고 발생 시 피해를 최소화하는 데 초점을 뒀다. 보안 전문가들은 긍정적으로 평가하면서 기업의 자발적 보안투자를 유도할 경제적 혜택 확대와 AI 기반 방어체계 구축을 제언했다.</p>
+    <a class="src" href="https://www.etnews.com/20261220000090" target="_blank" rel="noopener">전자신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>에이전틱 AI 얼라이언스, 8개월 만에 335개사 결집</h3>
+    <p>지난 4월 출범한 에이전틱 AI 얼라이언스 회원사가 8개월 만에 259개사서 335개사로 늘었다. 국내 AI 에이전트 제품·서비스 173개를 모은 생태계 지도를 구축했고, 카카오의 개방형 에이전트 마켓플레이스 &#x27;비마이에이전트&#x27;와 46개 기관을 연계했다.</p>
+    <a class="src" href="https://www.etnews.com/20261220000032" target="_blank" rel="noopener">전자신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI안전연구소, 영국 243명·일본 100명 체제로…&#x27;한국도 인력·예산 확충해야&#x27;</h3>
+    <p>각국이 AI 모델 안전성 평가·검증 전문인력과 예산을 확대하는 가운데 영국 AI보안연구소는 올해 10월 기준 243명 체제이고 정부가 1억2000만파운드를 추가 배정했다. 국내 프런티어 AI 개발이 본격화하는 만큼 한국 AI안전연구소(AISI)의 인력 확충과 독자 평가 기반 강화가 필요하다는 지적이 나온다.</p>
+    <a class="src" href="https://www.etnews.com/20261218000399" target="_blank" rel="noopener">전자신문 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>엔비디아, &#x27;Cascade-3&#x27; 오픈소스 — 30B MoE에 활성 3B</h3>
+    <p>에이전트 코딩용 오픈 혼합전문가 모델로 소프트웨어 엔지니어링·터미널 조작·프론트엔드·사이버보안·3D 제작 등 약 100만 개 환경과 과제에 대해 학습했다. SWE Verified 75.7, Terminal Bench 2.1 85.3을 기록했고 가중치는 OpenMDW 1.1로 허깅페이스에 공개됐다.</p>
+    <a class="src" href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3" target="_blank" rel="noopener">NVIDIA Research ↗</a>
+  </div>
+  <div class="item">
+    <h3>프라임 인텔리전트, &#x27;INTELLECT-4&#x27; 오픈소스 — 재귀 언어모델로 학습한 284B MoE</h3>
+    <p>활성 130억 매개변수에 100만 컨텍스트를 지원하는 MoE 모델로 DeepSeek-V4-Flash 베이스에서 후학습했다. 지속 가능 커널에서 파이썬을 작성하고 도구를 호출하며 서브 에이전트를 오케스트레이션한다. MIT 라이선스이고 OpenRouter에서는 입력 백만 토큰당 0.10달러, 출력 0.40달러다.</p>
+    <a class="src" href="https://primeintellect.ai/blog/intellect-4" target="_blank" rel="noopener">Prime Intellect ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타, &#x27;Muse Realtime Voice&#x27; 개발자 공개</h3>
+    <p>대화가 이어지는 동안 텍스트 모델에 작업을 위임할 수 있는 음성-음성 모델이다. Meta Model API를 통해 사용할 수 있게 됐다.</p>
+    <a class="src" href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank" rel="noopener">Meta ↗</a>
+  </div>
+  <div class="item">
+    <h3>미스트랄, &#x27;Mistral 5 Nano·Flash&#x27; 오픈 웨이트 프리뷰</h3>
+    <p>950억(활성 70억) Nano는 단일 H100에서 돌고, 4220억(활성 240억) Flash는 DeepSeek·GLM·Qwen 최신 모델과 대등한 성능을 낸다. AA 지능 지수에서 Flash 40.4로 DeepSeek V4.1 Flash의 40.6과 근소하게 격차를 냈다. 수정 MIT 라이선스이며 연매출 10억 달러 초과 조직은 별도 계약이 필요하다.</p>
+    <a class="src" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, &#x27;Gemini Decision 2&#x27; 공개</h3>
+    <p>입력과 고정 질문을 받아 한 단계에서 확률을 반환하는 결정 모델로, 유튜브 콘텐츠 품질 신호와 구글 쇼핑 랭킹에 사용된다. 멀티모달·장문 컨텍스트 입력에서 더 빠르고 정확해졌고 AA 결정 지수 79로 공동 1위, 입력 백만 토큰당 0.10달러 가격도 유지했다.</p>
+    <a class="src" href="https://engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/" target="_blank" rel="noopener">Engadget ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 경계와 개방이 나란히 달린 하루. 앤트로픽의 사전학습 연구 차단은 MITNC-1.0 라이선스 같은 업계 반응으로 하루 만에 퍼졌고, 딥마인드의 닐 난다는 METR로 넘어가며 &#x27;AI 체르노빌&#x27;을 경고했다. 오픈AI는 첫 임팩트 보고서와 28시간짜리 에치드 커널 실험을 내놓았고, 피지컬 인텔리전스는 15억 달러 이상을 투자 유치했다. 모델 쪽에서는 엔비디아 Cascade-3, INTELLECT-4, Muse Realtime Voice, Mistral 5, Gemini Decision 2가 이어 나왔고, 국내에선 모두의 AI 첫 성적표와 4대 은행 해킹이 나란히 보도됐다.
+  </div>
+  <footer>생성: 2026-12-21 KST · 출처: 수집 자료 22건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

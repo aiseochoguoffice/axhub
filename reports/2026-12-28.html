@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 28</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 29일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI, 4분기 매출 목표 미달…현금 135억 달러 소진</h3>
+    <p>파이낸셜타임스에 따르면 오픈AI는 여름 500억 달러 연환산 수준에 오른 뒤 4분기 매출 성장세가 느려졌고 4분기 현금 소진액이 135억 달러에 달했다. 2030년까지 컴퓨트·인프라 투자 약 6,000억 달러를 약정했으며, 브로드컴과 공동 개발한 &#x27;할라페뇨&#x27; 커스텀 칩을 제3자에 팔아 매출을 늘릴 계획이다. 그레그 브록만 사장은 2027년 상반기 상장 목표 앞에 사용자 수가 아니라 매출 성장과 효율이 우선이라고 직원들에게 말했다.</p>
+    <a class="src" href="https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html" target="_blank" rel="noopener">Yahoo Finance ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽, 클로드 데스크톱 은닉 기기 점검 모듈 &#x27;움버 핀치&#x27; 확인</h3>
+    <p>제3자 분석에 따르면 이 모듈은 테스트 머신에서 시스템 쿼리 153개를 실행하고 기기 ID·TPM 키·비트로커 상태·가상머신 탐지 등 136개 필드 보고서를 만들었다. 앤트로픽 엔지니어 애디 오즈마니는 계정 팜과 리셀러 적출 목적이며 사용자 대화를 읽지 않았다고 확인했고, 이미 껐다고 밝혔지만 영향받은 이용자 수와 수집 기간은 공개하지 않았다. 해커뉴스에서는 &#x27;앤트로픽 엔지니어가 클로드 데스크톱에 트로잔을 넣었다&#x27;는 제목으로 1위에 올랐다.</p>
+    <a class="src" href="https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/" target="_blank" rel="noopener">Startup Fortune ↗</a>
+  </div>
+  <div class="item">
+    <h3>북 해커, 美 AI 악용해 4억 달러 탈취</h3>
+    <p>북 해커들이 챗GPT·제미나이 등 美 AI를 활용해 얼굴 정보와 파일, 가상자산을 훔친 것으로 보도됐다. 탈취 규모는 4억 달러다. 범용 AI가 공격 도구로 쓰인 사례여서 기업은 직원 사칭과 파일·지갑 탈취에 대한 방어를 점검해야 한다.</p>
+    <a class="src" href="https://picked.world/ainews" target="_blank" rel="noopener">Picked ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 기업 부채 CDS 스프레드, 역대 최고</h3>
+    <p>파이낸셜타임스에 따르면 AI 관련 부채의 신용부도스왑 스프레드가 사상 최고 수준으로 벌어졌고 코어위브는 1400bp로 보도됐다. 2008년 위기 때 주요 은행 CDS 정점을 크게 넘어선 수치다. 모건스탠리 분석은 이 종류 보험의 거래량이 2026년에 6배 이상 늘었다고 봤다.</p>
+    <a class="src" href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener">파이낸셜타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>GPT-6 아스트라, ARC-AGI-3 100% 기록</h3>
+    <p>뉴욕타임스에 따르면 ARC-AGI-3 벤치마크 최고 점수가 시험이 공개된 3월 0.5%에서 GPT-6 아스트라 출시와 함께 100%로 올랐다. 몇 달 만에 벤치마크가 만점에 이른 만큼 모델 도입 때는 공개 점수보다 자체 업무 평가의 비중을 높일 필요가 있다.</p>
+    <a class="src" href="https://picked.world/ainews" target="_blank" rel="noopener">Picked ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>삼성전자, 차세대 TV에 &#x27;에이전틱 AI&#x27;…CES 2027서 신제품 공개</h3>
+    <p>이원진 삼성전자 영상디스플레이 사업부장은 28일 뉴스룸 기고문에서 에이전틱 AI를 중심으로 한 차세대 TV 방향 &#x27;초개인화&#x27;를 제시했다. 에이전틱 AI는 명령에 반응하는 데서 그치지 않고 필요를 예측해 행동을 대행하며, 핵심 기술은 시각·청각 등 여러 정보를 종합하는 &#x27;멀티모달 지능&#x27;이라고 했다. 삼성전자는 CES 개막 이틀 전인 다음 달 4일(현지 시간) 라스베이거스에서 AI TV 신제품을 공개할 예정이고, 내년부터 TV를 시작으로 가전·스마트폰에도 에이전틱 AI를 확대한다. LG전자도 CES 2027에서 에이전틱 AI 기반 신형 OLED TV를 공개할 예정이다.</p>
+    <a class="src" href="https://www.khan.co.kr/article/202612281549011" target="_blank" rel="noopener">경향신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>SK하이닉스, HBM4E 8단 32GB 조기 양산</h3>
+    <p>SK하이닉스가 7세대 AI용 D램 HBM4E 개발을 마치고 8단(32GB) 제품 양산을 시작했다. 핀당 16Gbps 이상의 업계 최고 속도와 이전 세대 HBM4 대비 20% 이상 개선된 전력 효율을 내세우며, 32Gb 1c D램·12nm 베이스 다이·어드밴스드 MR-MUF 조합으로 성능과 제조성을 확보했다. 고객 수요가 8단에 몰려 양산을 당초보다 앞당겼고, 삼성전자 추격 속에 국내 HBM 경쟁이 더 치열해질 수 있다는 평가다.</p>
+    <a class="src" href="https://www.koreaherald.com/article/10980844" target="_blank" rel="noopener">코리아헤럴드 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국 생성형 AI폰 비중 90% 돌파…글로벌 평균의 2배</h3>
+    <p>카운터포인트리서치 &#x27;스마트폰 스펙 및 기능 트렌드&#x27; 리포트에 따르면 2026년 3분기 판매 기준 한국 생성형 AI 스마트폰 비중은 90%로 전년 동기(75%)보다 15%포인트 올랐다. 비교 대상 시장 중 가장 높은 수준이며, 같은 기간 글로벌 시장의 생성형 AI 스마트폰 비중은 35%였다.</p>
+    <a class="src" href="https://www5.ajunews.com/view/20261228174004881" target="_blank" rel="noopener">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 반도체 수출통제법 시행 코앞…삼성·SK 중국 공장 &#x27;설비 족쇄&#x27;</h3>
+    <p>삼성전자와 SK하이닉스의 중국 생산기지가 새해부터 미국 반도체 수출통제법 영향권에 들며 &#x27;현상 유지&#x27;에 묶이게 됐다. 가동 중인 공장은 예외로 인정받아 생산을 이어가지만 설비를 반입할 때마다 미 당국 허가를 받아야 하고, 법 시행 후 신설하는 공장은 예외 대상에서 빠져 현지 증설 길도 사실상 막히게 된다. 통제 대상에는 액침 심자외선(DUV) 노광장비와 TC본더·하이브리드 본더, 실리콘관통전극(TSV) 장비 등이 포함됐다.</p>
+    <a class="src" href="https://www5.ajunews.com/view/20261228151852213" target="_blank" rel="noopener">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성전자·토스, 외부 업체 해킹에 임직원 정보 유출</h3>
+    <p>삼성전자 반도체 부문에서는 해커가 협력사 소스코드 저장소에서 인증서를 훔쳐 삼성전자 시스템에 접속, 12월 6일부터 8일까지 약 53시간 동안 휴대전화 번호 975건·회사 전화번호 642건 등 모두 1,625건을 빼냈다. 개인정보보호위원회는 23일 조사를 시작했다. 토스에서는 외부 보안 솔루션 업체의 침해 사고가 토스 시스템으로 번져 계열사·제휴업체 임직원 4,507명의 이름과 회사 이메일 주소가 유출됐다. 올해 1~11월 한국 개인정보 유출 신고는 1,508건으로 지난해 전체의 3.4배다.</p>
+    <a class="src" href="https://hani.co.kr/arti/economy/economy_general/1293821.html" target="_blank" rel="noopener">한겨레 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>개인정보보호위원회, &#x27;에이전틱 AI 개인정보 처리 안내서&#x27; 공개</h3>
+    <p>개인정보보호위원회가 28일 안내서를 발간하고 기존 AI 프라이버시 리스크 관리 모델을 에이전틱 AI 환경에 맞춰 개정했다. 에이전트가 자율적으로 행동해도 개인정보 보호의 1차 책임은 AI 에이전트를 운영하는 기업에 있다. 이용자가 요청한 업무에 필요한 개인정보는 계약 이행 근거로 수집·이용할 수 있고, 법적 요건을 충족하면 별도 동의 없이 외부 사업자에게 제공할 수 있다. 업무 범위 접근, 단기·장기 기억의 분리 보관, 되돌리기 어려운 행동 앞의 &#x27;의미 있는&#x27; 인간 검토를 요구하고, 한국 이용자에 서비스하는 해외 제공자에게도 적용된다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261228110003" target="_blank" rel="noopener">ZDNet Korea ↗</a>
+  </div>
+  <div class="item">
+    <h3>행안부, AICCTV 포털 28일 정식 개통</h3>
+    <p>행정안전부가 침수와 유괴 의심 정황을 찾는 AI 모델 두 가지와 지방정부 CCTV 기반 재난·사고 학습데이터를 내려받는 &#x27;AICCTV포털&#x27;을 28일 정식 개통한다. 학습데이터는 27일 기준 3,819건이고 이 가운데 2,470건은 &#x27;AI 영상&#x27;으로 따로 분류돼 있다. 유괴 모델은 배우가 연출한 영상으로 학습했으며, 제공 측 150건 평가에서 판단 일치율은 72.8%(GPT와 Gemini 값의 평균)였다. 회원은 신청한 목적 안에서 상업적으로 쓸 수 있지만 원본 데이터를 그대로 재배포하거나 학습데이터를 국외에 제공·보관할 수 없다.</p>
+    <a class="src" href="https://aicctv.go.kr/" target="_blank" rel="noopener">행정안전부 ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프, 칩 수출통제법 서명 거부…1월 2일 자동 발효</h3>
+    <p>트럼프가 27일 만장일치로 통과된 &#x27;수출통제 현대화법&#x27;에 거부권을 쓰지 않고 1월 2일 자동 발효시키겠다고 밝혔다. &#x27;필요하지 않다&#x27;, &#x27;중국과의 관계에 심각한 손해를 준다&#x27;고 했다. 이 법은 행정부에 중국 칩 승인 시 의회 통지를 요구하고 엔비디아 첨단 블랙웰 칩의 중국 수출을 금지한다. 백악관 당국은 트럼프가 통제가 &#x27;3차 세계대전&#x27;을 촉발할 수 있다고 믿는다고 의회에 알려, 24일 서명 약속을 뒤집었다.</p>
+    <a class="src" href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142" target="_blank" rel="noopener">NBC News ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 국방부, CXMT 1260H 목록에서 제외</h3>
+    <p>미 국방부가 중국 메모리 업체 창신메모리(CXMT)를 중국 군 관련 기업 목록(1260H)에서 제외하는 연방관보 공지를 28일 제출하고 29일 정식 게재할 예정이라고 밝혔다. 국방부는 회사들을 지정하면서 증거에 대해 다툴 기회를 주지 않아 라이다 제조사 헤사이의 적법 절차 권리를 침해했다는 8월 항소법원 판결을 인용했다. 제외는 조달·공급망 점검은 풀지만 수출통제는 그대로 유지하며, 국방부는 제외가 &#x27;편견 없이&#x27;라고 했다.</p>
+    <a class="src" href="https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/" target="_blank" rel="noopener">로이터 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국 3대 은행, 2027 사이버보안 예산 10~15% 증액</h3>
+    <p>로이터에 따르면 공상은행·농업은행·중국건설은행이 AI 지원 해킹에 대응하려고 2027년 사이버보안 예산을 약 10~15% 늘릴 계획이다. 한 종합은행은 낮은 기초에서 AI 보안 지출을 50% 이상 늘렸다. 새 자금의 상당 부분은 양자내성 암호화 시범에 향하며, 한 소식통은 대형 중국 은행 하나에 마이그레이션이 연 5,000만 위안 이상 들 수 있다고 했다. 신원 통제와 제3자 벤더 연결도 강화한다. 이는 12월 24일 중국 결제업체 50여 곳의 결제 계정을 뚫은 AI 주도의 침입 이후의 후속 조치다.</p>
+    <a class="src" href="https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/" target="_blank" rel="noopener">로이터 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>메타, Muse Video 2·Muse Image 2 공개</h3>
+    <p>Muse Video 2는 프롬프트에 이미지·영상·오디오 참조를 더하면 4~30초 720p 클립을 소리와 함께 만든다. 가격은 이미지당 0.01달러, 영상 초당 0.08달러이고, 벤처비트는 이것이 구글을 제치고 전 세계 최고 점수 AI 비디오 모델이 됐다고 보도했다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-28" target="_blank" rel="noopener">AIBriefs ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타, Muse Glimmer 1.5 오픈 모델(Apache 2.0)</h3>
+    <p>300억 파라미터 규모를 Apache 2.0 라이선스로 공개한 오픈 모델이다. 아티피셜 애널리시스 지능 지수 v5.1에서 31점을 받아 500억 파라미터 미만 오픈웨이트 모델 중 최고이고, 17GB RAM에서 로컬로 돌아가며 Terminal-Bench 4.1에서 34.9점을 기록했다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-28" target="_blank" rel="noopener">AIBriefs ↗</a>
+  </div>
+  <div class="item">
+    <h3>그록 4.8, 1.8T 루프 모델…종합 지수 56.8점</h3>
+    <p>xAI를 둔 SpaceX의 일론 머스크 CEO가 27일 X에 자사 1.8T 모델의 아티피셜 애널리시스 지능 지수 56.8점, 그록 4.7은 34.4점이라고 표시한 도표를 올렸다. 도표대로면 6위로, 클로드 오퍼스 5.5(55.1점)보다 높고 1위 클로드 오퍼스 5.6(65.2점)보다 낮지만 공개 순위표에는 아직 올라 있지 않다. 머스크는 이 측정 이후 많은 개선이 이뤄졌다고 썼고, 별도로 &#x27;차세대 그록 학습에 20일이면 충분하다&#x27;며 그록 4.8 공개를 앞당기겠다고 했다.</p>
+    <a class="src" href="https://aisourcenow.com/ko/2026-12-28" target="_blank" rel="noopener">AI 소스 나우 ↗</a>
+  </div>
+  <div class="item">
+    <h3>문샷, Kimi K3.2 Flash 공개</h3>
+    <p>문샷 AI가 킴시 계열의 첫 플래시 모델 Kimi K3.2 Flash를 공개했다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-28" target="_blank" rel="noopener">AIBriefs ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아, Nemotron 4 오픈 모델 패밀리</h3>
+    <p>엔비디아가 GTC에서 Nemotron 4 오픈 모델 패밀리를 발표했다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-28" target="_blank" rel="noopener">AIBriefs ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI의 &#x27;신뢰&#x27;와 &#x27;개방&#x27;이 함께 시험대에 오른 하루. 앤트로픽은 클로드 데스크톱의 은닉 점검 모듈을 두고 질문받았고, 개인정보보호위원회는 에이전트가 사고를 내도 책임은 기업에 있다는 안내서를 냈다. 오픈AI는 4분기 매출 성장세가 느려졌고, 트럼프는 칩 수출통제법을 자동 발효시켰으며, 국방부는 CXMT를 군 관련 목록에서 제외했다. 국내에서는 삼성전자가 차세대 TV에 에이전틱 AI를 비전으로 제시했고, SK하이닉스는 HBM4E 조기 양산에 들어갔으며, 생성형 AI폰 비중이 90%를 돌파했다. 모델 쪽에서는 메타가 Muse Video 2와 오픈 모델 Glimmer 1.5를 내놓았고, 그록 4.8의 1.8T 모델이 도표에 56.8점으로 등장했다.
+  </div>
+  <footer>생성: 2026-12-29 KST · 출처: 수집 자료 30건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

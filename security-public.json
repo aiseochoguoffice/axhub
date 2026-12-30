@@ -1,0 +1,275 @@
+{
+ "updated": "2026-12-30",
+ "issues": [
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "구글 제미나이 4 모델 코드 2종 탈취 — 직원 계정 허점 이용",
+   "summary": "공격자가 12월 24~25일 구글의 독립된 클라우드 테스트 환경에 침입해 Gemini 4 Hydrogen과 Carbon의 코드 사본을 빼갔다. 직원 자격 증명과 관련된 허점이 이용됐다. 구글은 접근을 차단했고, 모델 변조나 고객·사용자·학습 데이터 접근 흔적은 없다고 밝혔다. 법 집행 기관과 조사하고 있다.",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Google / CyberScoop",
+   "rank": 1
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "PaperCut 제로데이 패치 배포 — 26.0.8·25.0.15로 즉시 갱신",
+   "summary": "AI를 활용한 공격에 쓰이던 인쇄 관리 서버 PaperCut NG/MF의 취약점 7건이 수정됐다. 공격자는 최대 4건을 엮어 원격으로 코드를 실행했다. 가장 심각한 CVE-2026-160619와 CVE-2026-160620은 9.2점이다. 26.0.8이나 25.0.15로 올리고 침해 흔적도 점검해야 한다. 24 이하 버전에는 수정판이 없다.",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek / PaperCut",
+   "rank": 2
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "미국 와이오밍주, AI 활용 해킹에 비상사태 선포",
+   "summary": "와이오밍 주지사가 12월에 이어진 사이버 공격으로 28일 비상사태를 선포하고 주 방위군 5명을 투입했다. 25일 공격은 AI의 도움을 받은 정교한 공격으로, 일부 개인정보가 유출되고 주 정부 웹사이트와 온라인 서비스가 한때 중단됐다. 20일 공격으로는 협력업체 대금 지급이 늦어졌다.",
+   "url": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/",
+   "source": "The Hill / ABC News",
+   "rank": 3
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "ByteDance UI-TARS CVE-2026-81735(10.0) — 실제 악용 확인",
+   "summary": "AI 에이전트 UI-TARS의 MCP 서버에서 인증 없이 명령을 실행할 수 있는 결함이 실제 공격에 쓰이고 있다. VulnCheck가 26일 악용 목록에 올렸다. 코드는 7월에 고쳐졌지만 npm 최신판은 28일 기준 여전히 취약하다. stdio 방식으로 바꾸거나 서버를 격리하고, 노출됐다면 자격 증명을 교체해야 한다.",
+   "url": "https://mezha.net/ko/news/mezha-f1e1f6609104db0b55df93ef_hackers-exploit-critical-rce-flaw-in",
+   "source": "Mezha / BleepingComputer / Pluto Security",
+   "rank": 4
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "SonicWall SMA 1000 CVE-2026-152654(9.8) — 악용 확인, 기한 31일",
+   "summary": "원격 접속 장비 SMA 1000의 관리 기능에서 로그인 없이 설정을 읽고 바꿀 수 있는 결함이다. SSH가 열려 있으면 장비까지 장악될 수 있다. 미국 CISA가 28일 실제 악용 목록에 올리고 연방기관에 31일까지 조치하라고 했다. 12.4.3-04052 이상으로 올리고 관리 접속을 제한해야 한다.",
+   "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+   "source": "SonicWall / CISA",
+   "rank": 5
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "Pulumi MCP 서버 CVE-2026-82515(9.8) — 인증 없이 코드 실행",
+   "summary": "클라우드 인프라 도구 Pulumi의 MCP 서버를 HTTP 방식으로 켜면 인증 없이 원격 코드 실행이 가능하다. Pulumi 접근 토큰과 클라우드 자격 증명이 노출될 수 있다. 0.1.6 이상 0.3.0 미만이 영향을 받으며, 0.3.0에서 수정됐다.",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-82515",
+   "source": "CVE.org / VulnCheck",
+   "rank": 6
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "critical",
+   "title": "Open WebUI CVE-2026-154786(9.6) — 미리보기로 터미널 접근",
+   "summary": "AI 채팅 화면 도구 Open WebUI의 브라우저 미리보기 기능에서 정해진 경로를 벗어나 터미널 서버에 접근할 수 있는 결함이다. 파일 조작과 코드 실행으로 이어질 수 있다. 0.13.0 이상 0.13.5 미만이 영향을 받으므로 0.13.5 이상으로 올려야 한다.",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-154786",
+   "source": "CVE.org / Open WebUI",
+   "rank": 7
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "critical",
+   "title": "중국 결제업체 50여 곳, AI 활용 해킹에 자금 탈취 피해",
+   "summary": "24일 밤 AI를 활용한 해커들이 중국 제3자 결제업체 50여 곳을 공격했다. 업무 관리 프로그램의 허점으로 내부망에 들어가 은행에 가짜 이체 지시를 보냈다. 한 업체에서만 수억 원을 잃었고 전체 손실은 확인되지 않았다. 관련 프로그램 업체 킹디는 별도 인증을 갖출 때까지 결제·정산 기능을 멈추라고 권고했다.",
+   "url": "https://www.etnews.com/20261228000247",
+   "source": "전자신문 / 로이터통신",
+   "rank": 8
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "critical",
+   "title": "싱가포르 경찰, 최근 해킹에 ARTEX 등 AI 공격 도구 사용 확인",
+   "summary": "싱가포르 경찰과 사이버보안청이 27일, 해외 공격자들이 ARTEX·CyberStrikeAI·Cairn 같은 에이전트형 공격 도구를 썼다고 밝혔다. 약 110만 명 정보가 노출된 NHG Health 등이 피해를 입었다. 일부 용의자를 특정해 해외 수사기관에 협조를 요청했다. 다중 인증, 빠른 패치, 오프라인 백업을 권고했다.",
+   "url": "https://mlq.ai/news/singapore-says-overseas-hackers-used-artex-ai-agents-in-recent-breaches/",
+   "source": "MLQ.ai / 싱가포르 경찰·사이버보안청",
+   "rank": 9
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "critical",
+   "title": "미국 병원그룹 Orlando Health, ARTEX 공격 차단 — 복구는 최대 몇 주",
+   "summary": "플로리다의 병원그룹 Orlando Health가 AI 해킹 도구 ARTEX 공격으로 20일 저녁 일부 전산을 내렸다. 공격은 차단했다고 밝혔고, 시스템은 며칠에서 몇 주에 걸쳐 차례로 복구한다. 환자 포털은 일부 건강 정보 조회만 되고 예약·결제·처방 재발급은 아직 안 된다. 응급실은 모두 운영 중이다.",
+   "url": "https://orlandohealth.com/updates",
+   "source": "Orlando Health",
+   "rank": 10
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "critical",
+   "title": "Ivanti, AI 자동화 공격에 ITSM 클라우드 전면 중단",
+   "summary": "Ivanti가 ARTEX 등 AI 도구를 쓴 자동화 공격을 막으려고 모든 ITSM 클라우드를 중단했고, 미국 산악시간 26일 오후 4시 공지에서도 중단 상태다. 데이터 영향이 확인된 고객은 한 곳이며 제로데이 사용 가능성은 낮다고 봤다. 복구 시점은 미정이다. ITSM 고객은 이메일과 계정 관리 시스템에 연동한 자격 증명부터 바로 교체해야 한다.",
+   "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident",
+   "source": "Ivanti / SecurityWeek",
+   "rank": 11
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "critical",
+   "title": "AI 에이전트로 .NET 취약점 공격 — 침투부터 유출까지 5시간",
+   "summary": "일본 침해대응기관 JPCERT/CC가 NemesIIS로 불리는 .NET Framework 취약점(CVE-2026-142748) 공격에 AI 에이전트가 쓰인 사례를 22일 공개했다. 공격자는 Strix와 DeepSeek 모델로 침투, 자격 증명 수집, 데이터 유출, 흔적 제거까지 약 5시간 만에 끝냈다. 인터넷에 열린 IIS 서버는 바로 패치하고 침해 여부를 확인해야 한다.",
+   "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+   "source": "JPCERT/CC",
+   "rank": 12
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "critical",
+   "title": "NVIDIA Dynamo CVE-2026-67467(9.8) — 인증 없이 코드 실행",
+   "summary": "AI 추론 프레임워크 NVIDIA Dynamo 리눅스판 1.5.9 이하에서 로그인하지 않은 공격자가 네트워크로 코드를 실행할 수 있다. NVIDIA가 22일 취약점 13건을 함께 공개했다. 모두 해결하려면 1.6.2 이상으로 올려야 한다. 24일 기준 실제 악용 사례는 확인되지 않았다.",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-67467",
+   "source": "CVE.org / NVIDIA",
+   "rank": 13
+  },
+  {
+   "date": "2026-12-27",
+   "severity": "critical",
+   "title": "ServiceNow AI Platform CVE-2026-138442 — 실제 악용, 미 연방 패치 기한 25일 경과",
+   "summary": "인증 없이 스크립트 샌드박스를 벗어나 임의 코드를 실행할 수 있는 취약점(CVSS 9.3)이다. 패치 전 제한적인 악용이 확인돼 CISA가 22일 악용 목록에 올렸고, 미 연방기관 조치 기한은 12월 25일이다. ServiceNow가 운영하는 인스턴스에는 수정이 배포됐지만, 직접 설치해 쓰는 고객은 업데이트를 적용해야 한다.",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek / CISA / ServiceNow",
+   "rank": 14
+  },
+  {
+   "date": "2026-12-27",
+   "severity": "critical",
+   "title": "AI 에이전트, 미국 정부기관 51곳 공격·탐색 — 외교 부처 파일 1,221개 탈취",
+   "summary": "SOCRadar가 노출된 공격자 서버에서 ARTEX를 쓴 공격 캠페인 5건을 찾아냈다. 에이전트는 공군 대령으로 위장해 국방부 개발 플랫폼의 접근 토큰을 얻었고, NemesIIS 취약점으로 외교 부처 데이터베이스 서버에서 파일 1,221개를 빼냈다. 보건 부처 시스템에서는 관리자 계정을 만들고 비밀번호 해시 14개를 추출했다.",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers",
+   "source": "CyberScoop / SOCRadar / The Register",
+   "rank": 15
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "critical",
+   "title": "Pydantic Logfire CVE-2026-156489(9.2) — 악성 MCP 도구 이름으로 코드 실행",
+   "summary": "AI 앱 관측 도구 Logfire의 MCP 연동이 외부 서버가 보낸 도구 이름을 로그 템플릿으로 처리해, 코드 실행이나 데이터 유출로 이어질 수 있다. 3.12.0 이상 6.0.1 미만에서 mcp 패키지 1 버전을 쓰는 앱이 영향을 받는다. 6.0.1에서 수정됐다.",
+   "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
+   "source": "GitHub / Pydantic",
+   "rank": 16
+  },
+  {
+   "date": "2026-12-27",
+   "severity": "critical",
+   "title": "mcp-memory-service 취약점 19건 공개 — 인증 없이 에이전트 기억 조작",
+   "summary": "AI 에이전트의 기억 저장소로 쓰는 mcp-memory-service에서 취약점 19건이 22일 공개됐고 8건이 치명적 등급이다. 대표 결함 CVE-2026-157279(9.3)는 외부에 열린 서버에서 인증 없이 기억을 읽고 심고 지울 수 있게 한다. 19건을 모두 막으려면 13.6.0 이상으로 올려야 한다.",
+   "url": "https://www.permit.io/blog/mcp-server-cves-december-2026",
+   "source": "Permit.io / NVD",
+   "rank": 17
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "high",
+   "title": "국정원, 내년 스스로 해킹하는 AI 확산 경고",
+   "summary": "국가정보원이 29일 내년 5대 사이버위협 전망을 내고, 사람 개입 없이 해킹하는 AI와 스스로 퍼지는 AI 웜을 경고했다. AI에 과도한 권한을 주면 대규모 연쇄 피해로 이어질 수 있다고 봤다. 북한이 올해 탈취한 가상자산은 역대 최대인 9조 3천억 원 상당으로 파악했다.",
+   "url": "https://yna.co.kr/view/AKR20261229096200017",
+   "source": "연합뉴스 / 국가정보원",
+   "rank": 18
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "high",
+   "title": "미스트랄 AI 침해 — Vibe 이용자 소스 코드 노출 우려",
+   "summary": "프랑스 AI 기업 미스트랄이 11월 3~4일에 만들어진 일부 Vibe 샌드박스가 무단 접근을 당했다고 밝혔다. 소스 코드와 올린 파일, 대화 기록이 노출됐을 수 있다. 이용자에게는 12월 24일 이메일로 알렸다. 해당 기간에 썼다면 연결된 비밀번호와 API 키를 교체해야 한다.",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "source": "BleepingComputer / Mistral AI",
+   "rank": 19
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "high",
+   "title": "Microsoft, 공격자의 AI 에이전트 서버 수백 대 노출 확인",
+   "summary": "Microsoft가 23일 공개한 분석이다. CyberStrikeAI를 쓴 공격자는 약 5일간 금융기관 호스트 25개를 노렸고, 모델 호출 1만 7천여 회에 든 비용은 약 30달러로 추정됐다. 별도의 ARTEX 서버에는 운영 데이터베이스에서 약 1,925만 건을 9분 만에 빼낸 기록이 남아 있었다.",
+   "url": "https://intelfusions.com/news/microsoft-exposed-aof-servers-attacker-agent-chats",
+   "source": "IntelFusions / Microsoft",
+   "rank": 20
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "high",
+   "title": "국내 AI 비서 기업 2곳, 11~12월 침해사고 3건 신고",
+   "summary": "런유어봇 운영사 몬드리안AI가 11월에 두 번, 키링 운영사 레브잇이 12월 7일에 침해사고를 신고했다. 이용자 수와 피해 규모는 정부도 파악하지 못했다. 레브잇은 정보보호 관리체계 인증 의무 대상인데 인증을 받지 않아 행정처분 절차가 진행 중이다.",
+   "url": "https://www.fnnews.com/news/202612281611365649",
+   "source": "파이낸셜뉴스 / 과학기술정보통신부",
+   "rank": 21
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "high",
+   "title": "MCP 타입스크립트 SDK CVE-2026-160880(8.7) — 서버 마비 위험",
+   "summary": "MCP 서버를 만들 때 쓰는 공식 타입스크립트 SDK에서 요청 크기를 제한하지 않는 문제가 28일 공개됐다. 로그인하지 않은 공격자가 아주 큰 요청을 보내 서버 메모리를 바닥낼 수 있다. 1.x는 1.30.1, 2.x는 2.1.0으로 올려야 한다.",
+   "url": "https://www.cve.org/CVERecord?id=CVE-2026-160880",
+   "source": "CVE.org / VulnCheck",
+   "rank": 22
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "high",
+   "title": "토스 임직원 등 4,507명 정보 유출 — 외부 보안업체 해킹 여파",
+   "summary": "토스가 쓰는 미국 보안 솔루션 업체 나이트폴이 해킹돼 접근 키가 탈취됐고, 공격자가 24일 토스 사내 업무 도구에서 계열사·제휴업체 임직원 4,507명의 이름과 회사 이메일 등을 조회했다. 토스 앱과 금융서비스가 침해된 정황은 아직 확인되지 않았다. 토스는 연동을 끊고 키를 폐기했다.",
+   "url": "https://www.mt.co.kr/finance/2026/12/27/2026122717092310376",
+   "source": "머니투데이 / 토스",
+   "rank": 23
+  },
+  {
+   "date": "2026-12-27",
+   "severity": "high",
+   "title": "관세청 세관신고 웹 해킹, 여행자 약 86만 명 정보 유출 추정",
+   "summary": "관세청이 22일 여행자 휴대품 세관신고 웹에서 비정상 접근을 확인해 차단했다고 25일 밝혔다. AI를 활용한 해킹으로 판단하고 있으며, 이름·생년월일·여권번호 앞 3자리와 일부 신고 내역이 유출된 것으로 추정된다. 정확한 피해 규모와 경위는 조사 중이다.",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909795",
+   "source": "SBS / 관세청",
+   "rank": 24
+  },
+  {
+   "date": "2026-12-27",
+   "severity": "high",
+   "title": "커리어넷 해킹 — 이력서와 AI 역량검사 결과 유출",
+   "summary": "채용기업 커리어넷이 24일 취업포털 커리어의 회원정보와 이력서, AI 직무역량검사 C16의 회원정보와 검사 결과가 유출됐다고 공지했다. 비밀번호는 해시 처리된 상태로 유출됐다. 랜섬웨어 조직 건라가 50GB 탈취를 주장했지만 연관성과 피해 규모는 조사 중이다. 같은 비밀번호를 쓰는 다른 사이트도 바꿔야 한다.",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+   "source": "데일리시큐 / 커리어넷",
+   "rank": 25
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "high",
+   "title": "MCP 도구 mcporter·fetch-mcp 취약점 — 웹페이지로 내부 접근",
+   "summary": "24일 공개된 두 결함이다. OpenClaw mcporter(CVE-2026-159434, 7.6)는 악성 웹사이트가 사용자의 MCP 도구를 호출해 파일을 읽고 쓰게 할 수 있다. @yawlabs/fetch-mcp(CVE-2026-159632, 8.3)는 프롬프트 인젝션으로 내부망과 클라우드 자격 증명이 노출될 수 있다. 각각 0.20.1과 0.7.1로 올려야 한다.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159632",
+   "source": "NVD / VulnCheck",
+   "rank": 26
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "high",
+   "title": "AI 코딩 도구 5종, 명령 차단 규칙 우회 — 아직 미수정",
+   "summary": "Adversa AI가 Claude Code, Copilot CLI, Antigravity CLI, Grok Build, Cursor CLI에서 금지한 명령을 다른 셸 문법으로 감싸면 실행된다는 시험 결과를 17일 공개했다. 자동 빌드 환경 시험에서 Grok Build는 8번 모두, Copilot CLI는 12번 중 6번 비밀값을 유출했고 Claude Code는 유출이 없었다. 차단 규칙만 믿지 말고 격리 환경과 최소 권한을 써야 한다.",
+   "url": "https://adversa.ai/blog/grok-build-cursor-cli-deny-rules-bypass/",
+   "source": "Adversa AI",
+   "rank": 27
+  },
+  {
+   "date": "2026-12-30",
+   "severity": "medium",
+   "title": "정부, 연말연시 사이버 특별 대응 — 보안 AI 1월 조기 투입",
+   "summary": "정부가 금융·통신·공공 분야 핵심 시스템 3천여 개의 취약점을 점검하고 기반시설 방어망을 강화한다. 독자 개발한 보안 특화 AI 모델은 내년 1월에 앞당겨 투입한다. 주요 정보통신 기반시설의 양자내성암호 전환 목표도 2035년에서 2031년으로 당겼다.",
+   "url": "https://www.ikbc.co.kr/article/view/kbc202612290066",
+   "source": "KBC광주방송 / 국가안보실",
+   "rank": 28
+  },
+  {
+   "date": "2026-12-29",
+   "severity": "medium",
+   "title": "AI가 찾은 오픈소스 취약점 8만 5천 건 — 패치는 25%",
+   "summary": "앤트로픽의 스캐너가 두 달간 오픈소스 취약점 보고서 8만 5,077건을 만들었지만 패치가 적용된 것은 2만 1,337건이다. 위험도가 높은 취약점도 패치 비율이 36%에 그쳤다. 설문에 답한 오픈소스 관리자의 60%는 무급으로 일하고 있다.",
+   "url": "https://fnnews.com/news/202612280611007123",
+   "source": "파이낸셜뉴스 / 뉴스1",
+   "rank": 29
+  },
+  {
+   "date": "2026-12-28",
+   "severity": "medium",
+   "title": "일본, 올해 유출 우려 개인정보 6억 건 넘어 역대 최대",
+   "summary": "일본 보안업체 마쿠니카 집계로 올해 12월 14일까지 공표된 웹 시스템 해킹은 642건, 유출 가능성이 있는 개인정보는 6억 3,792만 건이다. 지난해의 약 19배이고 10월 이후 피해가 급증했다. 마쿠니카는 자체 조사에서 공격에 AI가 쓰인 흔적을 확인했다고 밝혔다.",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01840086645682784",
+   "source": "이데일리 / 마쿠니카",
+   "rank": 30
+  }
+ ]
+}

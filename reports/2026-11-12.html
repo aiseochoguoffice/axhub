@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 12</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 12일 (목)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>젠슨 황 엔비디아 CEO 전격 사임…CFO 콜레트 크레스 임시 경영</h3>
+    <p>두 차례 불륜과 중국 스파이 연루 의혹 조사 끝에 33년 만에 경영 일선에서 즉각 퇴진. 시총 4조 달러, 세계 AI 붐의 상징이던 기업이 창업자 없는 전환기에 들어갔다.</p>
+    <a class="src" href="https://theguardian.com/technology/2026/nov/12/nvidia-ceo-jensen-huang-resigns" target="_blank">The Guardian ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 IPO, 엔비디아 '100억 달러 확약'이 검증대로</h3>
+    <p>사상 최대 상장이 엔비디아 수장 경질로 새 변수를 만났다. 인수 확약과 AI 자금 순환 서사 전체가 투자자들의 재검토 대상이 됐다.</p>
+    <a class="src" href="https://bloomberg.com/news/articles/2026-11-12/nvidia-s-10-billion-anthropic-ipo-pledge-in-focus-with-ceo-exit" target="_blank">Bloomberg ↗</a>
+  </div>
+  <div class="item">
+    <h3>TSMC, 앤트로픽·오픈AI에 각각 5억 달러 투자 승인</h3>
+    <p>파운드리 1위 기업이 프론티어 모델 두 회사에 지분으로 참여. 공급망 동맹이 자본 동맹으로 번지며 '칩-모델 결속'이 한층 깊어졌다.</p>
+    <a class="src" href="https://www.techtimes.com/articles/330517/20261112/anthropic-openai-get-1b-investment-tsmc-how-will-this-affect-ai-industry.htm" target="_blank">Tech Times ↗</a>
+  </div>
+  <div class="item">
+    <h3>시민단체, AI 5사 상대 '신규 모델 동결' 소송 제기</h3>
+    <p>전직 뉴저지 연방 법무장관 출신이 주도하는 연합이 앤트로픽·구글·메타·오픈AI·xAI를 상대로 "파괴적 해를 막을 수 없다"며 개발 중단을 요구해 제소했다.</p>
+    <a class="src" href="https://washingtonexaminer.com/policy/technology/4801401/nonprofit-sue-five-ai-developers-freeze-new-models" target="_blank">Washington Examiner ↗</a>
+  </div>
+  <div class="item">
+    <h3>미국, 싱가포르 등 7개국으로 AI 칩 수출통제 확대 추진</h3>
+    <p>중국이 동남아 데이터센터 경유로 미국산 첨단 칩을 우회 도입하는 길을 막겠다며 수출허가 대상국을 늘리고 중국 측의 원격 접속 제한도 검토 중.</p>
+    <a class="src" href="https://biz.chosun.com/international/international_general/2026-11-12/FUWSGWQNP5EN7HTDWTWFBRZ6HQ" target="_blank">조선비즈 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>인텔, 국내 23개사와 'K-AI 풀스택 얼라이언스' 출범</h3>
+    <p>서울 AI 서밋에서 삼성전자·SK하이닉스·LG전자 등과 국산 서버 중심 생태계 구축에 합의. 소버린·피지컬 AI 등 5대 분야 전략을 공유하고 서울 AI 허브와 협약해 스타트업도 지원한다.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261112076500017" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성, 제미나이 탑재 AI 안경 '인텔리전트 아이웨어' 공개</h3>
+    <p>구글·젠틀몬스터·워비파커와 뉴욕에서 30종 라인업 공개. 41g 프레임에 번역·길안내·회의 요약을 담았다. 12월 10일 국내 출시, 젠틀몬스터 제품은 65만~70만원.</p>
+    <a class="src" href="https://view.asiae.co.kr/article/2026111221204271614" target="_blank">아시아경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>젠슨 황 퇴진에 재계 촉각…'깐부 신사업' 불확실, 공급은 차질 없을 듯</h3>
+    <p>삼성·SK·현대차·LG·네이버 등은 톱다운 협력 구도의 공백을 우려하면서도 GPU·HBM 공급망은 이미 굳어져 영향은 제한적일 것으로 관측.</p>
+    <a class="src" href="https://seoul.co.kr/news/economy/industry/2026-11-13/20261113003002" target="_blank">서울신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>K메모리, 납품처 확대 기회…AI 투자 둔화땐 수요위축 우려</h3>
+    <p>엔비디아 칩 독점이 약해지면 AMD·구글 등 다변화로 삼성·SK하이닉스 협상력이 커질 수 있다는 분석. 네이버는 서버 발주 협의, 현대차는 자율주행 일정 지연을 주시.</p>
+    <a class="src" href="https://mk.co.kr/news/business/12207213" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>GAIF 2026 개막…"이젠 AI가 업무까지 처리"</h3>
+    <p>이데일리 글로벌 AI포럼에서 KT가 '글로벌 AI 팩토리'를 주제로 지능형 인프라의 산업 재편을 발표. AI가 말을 넘는 도구가 아니라 사고와 발견의 주체로 이동 중이라는 진단이 이어졌다.</p>
+    <a class="src" href="https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04480486645645064" target="_blank">이데일리 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>정부, 8002억 투입해 2030년까지 국산 AI 반도체 10종 개발</h3>
+    <p>자율주행차·가전·로봇·방산에 탑재할 온디바이스 AI 칩을 수요기업-팹리스-파운드리-IP 공동개발 체계로 확보. 산업통상부가 로드맵을 발표하고 실증까지 연계한다.</p>
+    <a class="src" href="https://fnnews.com/news/202611121345227008" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>국가AI전략위, '국가 사이버복원력 TF' 출범</h3>
+    <p>AI로 공격이 자동화·고도화되자 사전 차단 중심에서 탈피. 전력·통신·금융 등 핵심 인프라가 해킹을 견디고 기능을 유지하는 '복원력' 중심으로 국가 보안체계를 재설계한다.</p>
+    <a class="src" href="https://joongang.co.kr/article/25478020" target="_blank">중앙일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부 첨단 GPU 71.7% 수도권 집중…영남권은 6.9%</h3>
+    <p>AI 산업 육성을 위해 정부가 확보한 GPU 배분부터 수도권 편중. AI 격차 해소가 지역 균형의 새 과제로 떠올랐다.</p>
+    <a class="src" href="https://kyongbuk.co.kr/news/articleView.html?idxno=4090693" target="_blank">경북일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>강진군, 전국 최초 공무원 'AI 활용 역량' 근평 반영</h3>
+    <p>AI 챔피언·경진대회 입상 가점과 직무평가 항목 신설로 근무성적평정에 AI 역량을 반영하는 제도 개편을 추진. 조직 전체의 디지털 전환을 인사제도로 끌어올린다.</p>
+    <a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20261112500125" target="_blank">서울Pn ↗</a>
+  </div>
+  <div class="item">
+    <h3>경기연구원 "19만5000대 CCTV + AI로 재난 대응 전환"</h3>
+    <p>경기 31개 시군 CCTV와 관측 인프라를 AI로 결합하면 예방부터 복구까지 맞춤형 대응이 가능하다는 분석 보고서 발간.</p>
+    <a class="src" href="https://kgnews.co.kr/news/article.html?no=919376" target="_blank">경기일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI 'GPT-6.1 Terra' 공개…빠른 업무형 모델</h3>
+    <p>상세한 시각 추론과 정확한 컴퓨터 조작, 자연스러운 글쓰기를 결합. GPT-5.6 Terra 대비 문서·컴퓨터 사용 같은 하루의 실무 작업 성능을 끌어올렸다고 밝혔다.</p>
+    <a class="src" href="https://openai.com/index/introducing-gpt-6-1-terra" target="_blank">OpenAI ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 판단 전용 '제미나이 Decision 1'과 API 출시</h3>
+    <p>예·아니오와 객관식처럼 정해진 선택지에만 답하는 초저가·초저지연 모델. 호출당 최대 1000개 질문을 처리하고 유료 이용 시 데이터가 학습에 쓰이지 않는다.</p>
+    <a class="src" href="https://siliconangle.com/2026-11-11/google-enters-the-decision-model-market-with-gemini-decisions-api" target="_blank">SiliconANGLE ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 딥마인드 '알파게놈 2'…세포 유형별 유전 변이 예측</h3>
+    <p>조직 전체가 아닌 개별 세포 유형 단위로 변이의 영향을 분석. 1억700만 개 세포 프로파일로 학습해 전작의 두 배에 가까운 질병 관련 유전자 변화를 찾아냈다.</p>
+    <a class="src" href="https://the-decoder.com/google-deepmind-shifts-genomics-ai-from-bulk-tissue-predictions-to-single-cell-type-resolution-with-alphagenome-2" target="_blank">The Decoder ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 초고속 경량 모델 '하이드로젠' 내부 테스트</h3>
+    <p>제미나이 4 시리즈의 플래시급으로 예상되는 속도 우선 모델. 내부 플랫폼 '제트스키'에서 테스트가 진행 중이며 출시가 임박했다는 관측이 나온다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=217308" target="_blank">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>테더, 기기에서 도는 8억 파라미터 에이전트 'QVAC 봇psy'</h3>
+    <p>스마트폰·PC에서 로컬 실행되며 여행 예약·일정 변경 같은 작업을 수행. 자체 테스트에서 두 배 이상 큰 경쟁 모델을 앞섰고 허깅페이스에 공개됐다.</p>
+    <a class="src" href="https://news.bitcoin.com/ko/technology/tedeo-geugeon-mot-haeyo-rago-malhaeya-hal-ttaereul-aneun-ai-reul-gaebalhaetda/" target="_blank">비트코인 뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 젠슨 황의 즉각 사임이 AI 판 전체를 흔들었다. 앤트로픽 상장 확약과 국내 '깐부' 협력까지 4조 달러 제국의 공백이 모든 계산서를 다시 쓰게 했고, TSMC의 양사 지분 투자는 그 불확실성 속에서도 결속을 택했다. 국내는 인텔의 K-AI 동맹과 삼성 AI 안경으로 '생태계·단말' 승부를 걸었고, 정부는 온디바이스 칩 10종과 사이버복원력 TF로 기반을 다졌다. 모델 판은 GPT-6.1 테라와 제미나이 Decision 1이 각자 '실무형'과 '판단 전용'이라는 새 서랍을 열었다.
+  </div>
+  <footer>생성: 2026-11-13 03:10 KST · 출처: 수집 자료 29건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

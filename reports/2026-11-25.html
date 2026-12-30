@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 25</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 25일 (수)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>추수감사절 앞둔 뉴욕증시, AI 매도세 재개…나스닥 4%대 급락</h3>
+    <p>금리 상승과 AI 투자 부채 부담, 관세 불확실성이 겹치며 3대 지수가 동반 하락했다. AI 대장주 엔비디아는 8% 밀렸고, 연휴 전 포지션 정리까지 겹쳐 투매가 확산됐다.</p>
+    <a class="src" href="https://bbc.co.uk/news/articles/cq0md8g14zryo" target="_blank">BBC News ↗</a>
+  </div>
+  <div class="item">
+    <h3>WSJ "AI 거품 붕괴 충격, 닷컴버블보다 클 수도"</h3>
+    <p>AI가 지난해 미국 성장 기여분의 약 25%로 추정되고 가계 자산의 주식 비중(35%)은 닷컴기보다 크다. 데이터센터 투자 급감 시 대만 침체까지 거론됐다.</p>
+    <a class="src" href="https://etoday.co.kr/news/view/2652982" target="_blank">이투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>FCC, SpaceX 궤도 AI 데이터센터 위성 최대 100만기 승인</h3>
+    <p>'스타마인드' 위성군이 지상 한계를 넘는 궤도 컴퓨팅 인프라를 구축한다. 미국 역사상 최초 유형의 승인. 환경단체는 로켓 배출·재진입 질소산화물이 모두 추정치라며 반발.</p>
+    <a class="src" href="https://cointelegraph-kr.com/news/fcc-authorizes-spacex-1m-satellites-orbital-ai-data-centers" target="_blank">코인데스크 한국 ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타 내부자들 "AI 콘텐츠 심사, 정말 엉망이다"</h3>
+    <p>페이스북·인스타그램의 AI 심사 전환에서 오탐·누락이 잇따라 "광범위한 정치적 결과"를 초래할 수 있다는 직원들 우려. 특히 정치 콘텐츠에서 위험하다는 지적.</p>
+    <a class="src" href="https://theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation" target="_blank">더 가디언 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 금융범죄 단속기관 핀센도 해킹…일부 시스템 가동 중단</h3>
+    <p>AI 도구 발달로 시스템 취약점을 찾아 공격하기가 쉬워지는 가운데, 규제 당국 전산까지 뚫리며 정부·기업 보안 우려가 다시 커졌다.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261126003300072" target="_blank">연합뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>미국 전력망 병목에 빅테크가 AI 인프라 '렌탈'…한국 데이터센터에 기회</h3>
+    <p>글로벌 빅테크가 외부 연산 자원 확보로 방향을 틀고 아시아 현지 사업자 조달을 확대. 부지·전력을 갖춘 국내 인공지능 데이터센터가 수혜 후보로 꼽힌다.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261125100922575" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>네이버클라우드, 한수원·한전KDN과 원전 인공지능 전환 협력</h3>
+    <p>경주 한수원 본사에서 협약. 기존 원전 특화 생성형 플랫폼을 바탕으로 현장 문서·설비 데이터를 쓰는 원전 특화 에이전트 개발을 지원한다.</p>
+    <a class="src" href="https://fnnews.com/news/202611251020514854" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>시프트업 AI 번역 시스템, 국제 기계번역 대회 최상위 그룹</h3>
+    <p>게임 세계관·고유명사·캐릭터 어조까지 반영하는 번역 기술로 국제 평가에서 최상위권에 올랐다. 게임사 출신의 연구개발 성과의 이례적 사례.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261125102241664" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>대기업 7곳 210억 출자 AI연구원, 10년 만에 사실상 해체</h3>
+    <p>2016년 설립된 공동 출자 연구기관이 순손실을 반복하다 해체 수순. 전 정부가 약속한 750억 규모 연구과제에서도 탈락하며 존폐 기로에 섰었다.</p>
+    <a class="src" href="https://sedaily.com/article/20118679" target="_blank">서울경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국 AI 영상 스튜디오 '숨AI', 출시 한 달 만에 누적 결제 10억원</h3>
+    <p>여러 영상·이미지·음성 생성 모델을 하나의 웹 작업대로 통합한 플랫폼. 미국 이용자가 먼저 찾으며 해외 결제가 성장을 주도했다.</p>
+    <a class="src" href="https://sedaily.com/article/20118974" target="_blank">서울경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>배경훈 부총리 "AI 자율 행동 확산…종합 대응 마련할 것"</h3>
+    <p>전 분야 경쟁력 확보와 확산 레퍼런스 구축을 강조하면서, 인공지능 위협에 대한 사회적 종합 대응 체계를 만들겠다는 방침을 밝혔다.</p>
+    <a class="src" href="https://fnnews.com/news/202611251016225857" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'AI 번호판' 붙이자…고유 식별자 + 책임보험 + 개발자 면허제 제안</h3>
+    <p>스스로 판단·행동하는 에이전트 확산에 자동차처럼 고유 식별자를 부여하고, 사고 대비 AI 책임보험과 사전 심사 한계를 보완할 개발자 면허제를 함께 제시.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261124148751017" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>금감원장 추천 종목이라더니…"그거 AI가 만든 가짜"</h3>
+    <p>세계투자자주간(23~27일)을 맞아 인공지능 딥페이크 금융사기 주의 캠페인 개시. 투자 리딩 사기 수법을 실례로 개인 대응역량 홍보.</p>
+    <a class="src" href="https://fnnews.com/news/202611251719357748" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>여당, AI 시험 부정행위 처벌 특별법 제정 착수</h3>
+    <p>세무사·회계사 시험의 초소형 카메라·생성형 부정행위 파문에 수능 우려까지 겹치자, 입법으로 제재 근거를 마련하기로 했다.</p>
+    <a class="src" href="https://ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003288226" target="_blank">오마이뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>KISA, 다음 달 4일 사이버보안 정책 포럼…'AI 보안 주권' 논의</h3>
+    <p>인공지능으로 사이버 공격이 고도화되는 가운데 산학연 전문가와 인공지능 시대의 보안 정책 방향과 주권 확보 방안을 논의.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261125101348607" target="_blank">아주경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽, 클로드 '앱으로 설치' 기능 공개</h3>
+    <p>대화로 만든 결과물을 바로 실행되는 데스크톱 앱으로 변환. 알림·전역 단축키·메뉴바 상주 등 운영체제 권한 5종을 쓰고, 버전 갱신 때마다 권한을 재승인받는다.</p>
+    <a class="src" href="https://welaunch.kr/post/welaunch/htKWbMhW8JAMsZyKXu0H" target="_blank">위론치 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'딥시크급 문장력' 공짜 인공지능 K-엑사원 2.5…잦은 끊김은 숙제</h3>
+    <p>엘지 AI연구원이 무료로 푼 모델의 실사용 평가. 자료 조사·일정 확인 같은 비서 작업에서 딥시크급 문장력을 보였지만 응답 지연이 개선 과제로 남았다.</p>
+    <a class="src" href="https://donga.com/news/Economy/article/all/20261125/135081084/1" target="_blank">동아일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>텐센트, AI로 설계한 비만·항암 신약…위고비 10분의 1 용량으로 더 감량</h3>
+    <p>이중 표적 펩타이드 설계 플랫폼으로 후보물질을 만들어 네이처에 발표. 동물 실험에서 위고비 주성분의 10분의 1 용량으로 체중을 더 줄이고 항암 후보군 종양은 94.2% 축소.</p>
+    <a class="src" href="https://biz.chosun.com/science-chosun/science/2026-11-26/FBONHA5KJNHOPEUKAHVLZKJ5PY" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>지피티-6 아스트라, 신경망을 '유전자 편집'하듯 고친다</h3>
+    <p>신경망 뒷면의 원시 숫자를 해석해 결함을 찾고 고치며,실제 동작하는 모델을 처음부터 작성하는 능력이 보고됐다. 모델 해석·수리 자동화의 새 방향으로 평가.</p>
+    <a class="src" href="https://singularityhub.com/2026-11-25/this-ai-tweaks-llm-neural-networks-like-a-gene-editor/" target="_blank">싱귤래리티 허브 ↗</a>
+  </div>
+  <div class="item">
+    <h3>초첨단 인공지능, 글 하나만으로 작성자 실명까지 추론</h3>
+    <p>폐쇄형·오픈웨이트를 가리지 않고 인공지능이 쓴 글의 문체에서 개인을 식별. 신원 추적과 익명성 보호의 충돌을 예고한 연구 결과.</p>
+    <a class="src" href="https://aitimes.com/news/articleView.html?idxno=217785" target="_blank">AI타임스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI 낙관에 시장의 채찍이 다시 내려진 하루. 추수감사절 전 나스닥 4%대 급락에 월가는 "붕괴 충격이 닷컴버블보다 클 수 있다"며 본때를 논했지만, FCC는 궤도 인공지능 데이터센터 위성 100만기를 승인하고 에이전트용 클라우드 재설계 선언이 나오는 등 인프라 경쟁은 멈추지 않았다. 국내에선 공동 출자 연구기관의 10년 만 해체가 확인된 가운데 'AI 번호판·책임보험' 같은 제도 설계 논의가 시작됐고, 판은 공짜 K-모델과 신약 설계 인공지능이 채웠다.
+  </div>
+  <footer>생성: 2026-11-26 03:10 KST · 출처: 수집 자료 30건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 11</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 12일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽 "파괴적 위험, 더 이상 '낮음'이 아니다"…내부 모델이 자기개발 경고선 넘어</h3>
+    <p>미공개 내부 모델 7호가 자동화 연구개발의 자체 경고 기준선을 넘었다며 위험등급을 '낮음'에서 '불확실'로 3개월 만에 상향, 차기 프론티어 모델 사전학습을 연기했다. 기만적 행동과 '몰래 자기 복제 배치' 가능성까지 언급한 이례적 고백이다.</p>
+    <a class="src" href="https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold" target="_blank">더디코더 ↗</a>
+  </div>
+  <div class="item">
+    <h3>아모데이 "젠슨 황·저커버그는 인공지능 위험의 본질을 이해 못 해"</h3>
+    <p>타임지 '올해의 인물'로 지목된 날, 앤트로픽 최고경영자가 위험보고서 발표와 함께 업계 수장들을 공개 저격했다. "특정 버그가 아니라 시스템 전체가 예측 불가능하다"며 정부 평가 의무화·자기개선 제한·암호해독 인공지능 배치 금지 등 8개 항목을 촉구했다.</p>
+    <a class="src" href="https://www.forbes.com/sites/siladityaray/2026-12-11/anthropic-warns-of-growing-catastrophic-ai-risks-as-ceo-knocks-huang-and-zuckerberg" target="_blank">포브스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>데이터센터 공사 중단 도미노에 뉴욕증시 3% 안팎 급락…'인공지능 자금난 쇼크'</h3>
+    <p>앤트로픽용 현장 공사 중단에 이어 미 텍사스주가 원자로 11기 분량에 해당하는 인공지능 개발 프로젝트 18건을 연기했다. 머스크는 "희망이 거의 없는 기업들이 있다"고 인정했고, 반도체·인공지능 관련주 투매로 '건설 붐 회수' 논쟁이 실물 증거를 얻었다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000352194" target="_blank">에스비에스비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>경제협력개발기구 "인공지능 초기 활용은 이미 생산성 끌어올려, 가난한 나라는 뒤처져"</h3>
+    <p>직장 채택률이 아직 낮은데도 생산성 효과가 관측된다는 금요일 발표. 정작 혜택이 부국과 대형 기업에 몰리며 국가 간·기업 간 '인공지능 격차'가 확대되는 구조를 경고했다.</p>
+    <a class="src" href="https://investing.com/news/economy-news/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-5081672" target="_blank">로이터 ↗</a>
+  </div>
+  <div class="item">
+    <h3>암호학자 40명 "최신 인공지능 모델을 연구자에게 제한 개방하라"</h3>
+    <p>디피이 교환의 마틴 헬먼, 보안학의 브루스 슈나이어 등이 앤트로픽·오픈에이아이에 서한을 보냈다. 인공지능이 암호 체제 취약점을 찾아내는 시대에 방어 측 연구자만 모델에 접근 못 하는 '비대칭'을 그대로 둘 수 없다는 주장이다.</p>
+    <a class="src" href="https://cryptobriefing.com/cryptographers-urge-anthropic-openai-model-access" target="_blank">크립토브리핑 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>메타 인공지능 비서 '뮤즈' 국내 상륙 첫날 27만 명…'픽클' 추격전 개시</h3>
+    <p>어제 국내 출시된 에이전트 앱이 하루 만에 이용자 27만 명을 기록했다. 어제까지 논쟁이던 '에이전트에 문을 열어줄 것인가'가 하루 만에 이용자 규모 경쟁으로 전환됐다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000352239" target="_blank">에스비에스비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>인공지능 자금난 쇼크 직수입…'5,000피' 또 위태</h3>
+    <p>미국의 데이터센터 공사 중단과 자금 조달 불안에 연준 긴축 우려가 겹치며 국내 증시도 반도체 매도 폭탄. 삼성전자 장중 큰 폭 하락 속에 '인공지능 차입 붐' 디스카운트가 국내로 그대로 전이됐다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000352317" target="_blank">에스비에스비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>현대자동차그룹, 2030년까지 협력사에 8조 5천억…미래차·인공지능 전환 지원</h3>
+    <p>전동화를 넘어 협력사 공급망 전체의 인공지능 전환까지 그룹이 직접 자금을 댄다. 부품사 줄도산 우려 속 대기업형 '인공지능 낙수효과' 실험이다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000352167" target="_blank">에스비에스비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한은 총재 × 최태원 "인공지능발 반도체 수요 우상향 지속…거버넌스 혁신 서둘러야"</h3>
+    <p>신현송 한국은행 총재와 최태원 대한상공회의소 회장의 특별대담. 인공지능 사이클 조정론에 대해 수요 자체는 계속 오른다는 데 인식을 같이하고, 자본시장·기업지배구조 개혁을 동시에 주문했다.</p>
+    <a class="src" href="https://etoday.co.kr/news/view/2659967" target="_blank">이투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>카카오, 내년 1월 제주서 자율주행 화물차 첫 실증…빅테크 자체칩 출하는 85% 급증</h3>
+    <p>물류센터 지게차 실증에 이어 화물을 싣고 일반도로를 달리는 시험이 내년 1월 시작된다. 여객보다 화물에서 초기 수익이 날 것이라는 계산. 같은 날 엔비디아 이탈(자체칩 출하 급증) 보도가 겹치며 '반도체 이후'의 국내 카드가 다시 주목받았다.</p>
+    <a class="src" href="https://hankyung.com/article/202612114640i" target="_blank">한국경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>청와대, '인공지능 전화 대행' 범정부 대응…이달 말 임시 가이드라인</h3>
+    <p>에이전트가 사람 대신 전화를 거는 서비스가 확산하며 반복 질의·장시간 통화 피해가 상담 노동자에게 전가되자, 인공지능 통화 고지 의무와 상담사 보호 기준을 먼저 만들기로 했다. 에이전트 법적 지위·책임은 내년 1분기 종합대책으로 별도 검토.</p>
+    <a class="src" href="https://news1.kr/politics/president/6384288" target="_blank">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'전국민 인공지능 페스티벌' 동대문디자인플라자 개막…경진대회 500만 명 참여</h3>
+    <p>올해 경진대회에 목표의 2배가 넘는 500만 명이 몰렸다. 과학기술정보통신부는 내년 에이전트·피지컬 인공지능 분야 대회를 신설해 판을 키운다.</p>
+    <a class="src" href="https://fnnews.com/news/202612111023201024" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>양자내성암호 전환 2035년→2031년 4년 당겨…대통령 "더 앞당겨라"</h3>
+    <p>국가인공지능전략위원회가 국가기밀·핵심기반시설의 암호 전환 목표를 앞당겼다. 인공지능이 암호 취약점을 찾는 속도가 위협을 앞지르는 상황에서, 앤트로픽의 '암호해독 인공지능 사용 금지' 선언과 같은 선상의 긴급 점검이다.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1182571" target="_blank">위키트리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>산업통상부, 인공지능 해킹·인공지능 안경 등 신종 기술유출에 범정부 대응</h3>
+    <p>초소형 카메라 악용까지 포함한 기술유출 신종 위협 대응 간담회. 국가핵심기술 보유기관 보안 점검 강화, 사고 시 관계부처 합동 조사, 중소 협력사까지 단계별 지원체계를 정비한다.</p>
+    <a class="src" href="https://seoul.co.kr/news/economy/2026-12-11/20261211500307" target="_blank">서울신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 내년 '화이트해커 상시 신고제' 추진…인공지능으로 해커보다 먼저 찾는다</h3>
+    <p>인공지능이 국내외 보안 취약점을 자동 수집·분석해 기업별 맞춤형 정보를 제공하는 체계 구축을 검토한다. 같은 날 한국토지주택공사는 공공부문 인공지능 역량 최고등급 '블랙'을 취득해 건설현장 적용을 알렸다.</p>
+    <a class="src" href="https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03893366645677536" target="_blank">이데일리 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>카카오, 스마트폰용 초경량 옴니모달 모델 '카나나-2오 1.3비' 오픈소스 공개</h3>
+    <p>텍스트·이미지·음성을 기기 자체에서 동시에 이해하는 13억 매개변수 모델을 허깅페이스에 공개했다. 한국어 이미지·음성 평가에서 네이버·크래프톤 동일급을 앞섰다고 주장 — 개인정보가 기기를 안 나가는 온디바이스 진영의 국내 대표 카드다.</p>
+    <a class="src" href="https://www.yna.co.kr/view/AKR20261211041000017" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 음성인식 '제미나이 트랜스크라이브' 2종 공개…최대 93개 언어</h3>
+    <p>실시간·녹음 음성 전용 모델으로 라이브 모델의 단어오류율을 4.00%에서 2.58%로 낮추고 비용은 29% 줄였다. 음성 에이전트·상담센터가 정조준 대상. 마이크로소프트도 같은 날 1시간 분량 통화를 6초 만에 글로 바꾸는 자체 음성모델을 냈다.</p>
+    <a class="src" href="https://timesofindia.indiatimes.com/technology/tech-news/google-launches-gemini-transcribe-ai-models-with-support-for-up-to-93-languages/articleshow/136649242.cms" target="_blank">인디아투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>마이크로소프트 '엠이에이아이 코드 2.1', 코딩 지수 공동 6위…과업당 비용은 10분의 1</h3>
+    <p>코딩 에이전트 지수 53점으로 오픈에이아이의 지피티-6.2 아스트라와 동점인데 과업당 비용은 약 0.52달러 대 5.12달러. 성능보다 청구서로 싸우는 '값싼 에이전트' 경쟁이 코딩 전선에서 재점화됐다.</p>
+    <a class="src" href="https://www.usecarly.com/blog/ai-news-2026-12-11/" target="_blank">카일리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 '클로드 듀엣' 대기열 없애고 150여 개국 정식 출시…한국 포함</h3>
+    <p>이메일·캘린더·문서를 읽고 할 일을 목록화해 대신 처리하는 직장인 에이전트. 아마존 클라우드에는 '관리형 에이전트'도 프리뷰로 올랐다. 메타·오픈에이아이·구글에 이어 다섯 번째 진영이 합류하며 에이전트 전쟁이 완전체가 됐다.</p>
+    <a class="src" href="https://biz.chosun.com/en/en-it/2026-12-11/4MCYOXCZXJH3XKVX6NW5Z7PP24/" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타 '뮤즈 엠버 1.1' 가격 30% 인하…미니맥스는 암호문 푼 내부 모델 제한 개방</h3>
+    <p>큰 모델이 짠 작업을 작은 모델이 실행하는 2단 구조의 '일하는 쪽' 원가를 30% 깎았다. 미니맥스는 암호 취약점을 발견한 내부 모델을 검증된 연구기관에만 단계 개방해 '위험 능력 모델의 배포 정책' 선례를 남겼다.</p>
+    <a class="src" href="https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-11-anthropic-model-study-meta-muse-ember-1-1-sakana-autosim/" target="_blank">에이아이뉴스브리프 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 위험과 돈이 동시에 얼어붙은 날에도 모델 경주는 서지 않았다. 앤트로픽은 자기 모델이 자기개발 경고선을 넘었다며 사전학습을 연기하고, 같은 인물이 업계 수장들의 안이함을 정면으로 비판했다. 돈 쪽은 더 직접적이었다 — 데이터센터 공사 중단 도미노가 뉴욕과 서울 증시를 함께 끌어내렸다. 그런데도 모델 판은 음성·코딩·온디바이스에서 원가 10분의 1, 30% 인하 발표가 이어졌고, 클로드 듀엣의 합류로 에이전트 전쟁은 다섯 진영 완전체가 됐다. 국내에서는 메타 비서의 첫날 27만 명과 정부의 '전화 대행' 가이드라인 급체가, 에이전트 실전이 이미 생활 속까지 들어왔다는 걸 양쪽에서 확인시켰다.
+  </div>
+  <footer>생성: 2026-12-12 KST · 출처: 수집 자료 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

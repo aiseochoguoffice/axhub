@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 17</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 17일 (화)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽 상장 카운트다운…청약 6배 초과, 공모가 상향 가능성</h3>
+    <p>희망 범위(70~78달러)를 웃도는 수요가 몰리며 공모가 상향 전망이 나왔고, 뉴스트리트가 두 번째 '매수' 리포트(목표가 105달러)를 보탰다. 내일(19일) 티커 'ANT'로 나스닥 첫 거래 — AI 거품론을 정면으로 테스트하는 역대급 상장이 오늘 밤 공모가를 확정한다.</p>
+    <a class="src" href="https://hankyung.com/article/202611173114i" target="_blank">한국경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 딥마인드 전략총괄도 앤트로픽행…이탈 인력 25%가 앤트로픽</h3>
+    <p>자스지트 세콘 CSO가 자리를 옮겼다. 최근 1년간 딥마인드 퇴직자의 25%가 앤트로픽, 21%가 메타, 14%가 오픈에이아이로 갔다. 노벨상 수상자에 이은 '전략 수장' 이탈로 AI 인재 전쟁이 새 국면으로.</p>
+    <a class="src" href="https://www.chosun.com/economy/tech_it/2026-11-17/G43TKMRXMMZWKMDGMMZDKNDBG4/" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>마이크로소프트, 자체 모델 7종 일괄 공개…오픈에이아이·앤트로픽 정면 저격</h3>
+    <p>이그나이트 2026에서 MAI 코드2·사이버2 플래시·이미지2.7 등 7종을 쏟아냈다. 코드2는 "클로드 오퍼스 5.5급을 비용 5%에", 사이버2 플래시는 사이버짐E2E에서 GPT-6 아스트라 추월을 주장했다. 모델 회사가 아니라 '가격표'로 판을 흔들겠다는 전략.</p>
+    <a class="src" href="https://zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite" target="_blank">지디넷 ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈에이아이, GPT-6.2 아스트라·솔 출시…'자기개선 높음' 넘은 첫 모델</h3>
+    <p>안전성 문제로 직전판을 접은 지 두 달 만의 재등판. 아스트라는 자체 준비성 체계의 자기개선 '높음' 임계점을 넘은 첫 배포 모델이 됐고, 솔은 사이버보안 '위중' 등급을 받았다. API는 20% 인하 — 다만 헤비유저들 사이 "사실상 쓸 수 없다"는 역풍도 함께.</p>
+    <a class="src" href="https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users" target="_blank">벤처비트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈에이아이 '데이브레이크', NATO 사이버 방어에 투입</h3>
+    <p>동맹의 디지털 인프라 보호용 사이버 보안 모델을 NATO에 공급한다. 챗봇을 넘어 방산·정부 시장으로 전선을 넓히는 오픈에이아이의 유럽 교두보.</p>
+    <a class="src" href="https://nationalinterest.org/blog/buzz/nato-now-using-openais-daybreak-ai-models-ps-111726" target="_blank">내셔널인터레스트 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>수능 D-2, 정부가 꺼낸 카드: 단추마다 스티커·안경 매 교시 검사·위급재난문자</h3>
+    <p>전 수험생의 안경·단추·옷깃을 검사하고 적발 시 10년 응시 제한에 형사 책임까지. 미제출 휴대전화 색출용으로 시험 당일 전국 위급재난문자까지 동원된다. 국가시험의 감시 수준이 하룻밤 새 격상됐다.</p>
+    <a class="src" href="https://www.bbc.com/korean/articles/cqx2xw3nw1j5o" target="_blank">BBC 코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"첨단이 달리는 AI 부정행위에 대책은 단추 스티커"</h3>
+    <p>전날 '공공 와이파이 차단'이 "LTE는 그대로"라는 논란을 부르자 하루 만에 초강수 연발. 속도전은 반갑지만, 하루 단위 발표가 이어지는 것 자체가 준비 부재의 방이라는 비판도 크다.</p>
+    <a class="src" href="https://hani.co.kr/arti/society/schooling/1287826.html" target="_blank">한겨레 ↗</a>
+  </div>
+  <div class="item">
+    <h3>국민의힘 "벌금형으로 끝난다"…교육부 장관 해임건의도 추진</h3>
+    <p>위계공무집행방해 적용의 한계, 응시 제한이 수능에만 한정되는 문제를 지적하며 공세 수위를 높였다. 세무사 자백 열흘 만에 정치권이 총력전 모드.</p>
+    <a class="src" href="https://www.asiae.co.kr/article/2026111717515684802" target="_blank">아시아경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>여당서도 '옆자리 수험생 감독' 법안…처벌 강화 입법 경쟁</h3>
+    <p>응시 제한 5년 강화에 포상금·감독관 보호를 더한 법안이 발의됐다. 처벌과 감시를 높이는 입법안들이 여야 가릴 것 없이 쏟아지는 국면.</p>
+    <a class="src" href="https://www.chosun.com/politics/assembly/2026-11-17/GT5G7S4I2NDGHEENAVV6EDE7FE/" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"AI 커닝 위협으로부터 연기해야"…고3 수험생, 헌재 가처분에 소송까지</h3>
+    <p>예정대로 수능을 치르는 건 위헌이라는 취지의 소송이 제기됐다. 시험 강행 vs 공정성 위협 — 사법부가 판단해야 하는 시험이 된 건 한국이 처음일 것이다.</p>
+    <a class="src" href="https://imnews.imbc.com/news/2026/society/article/6866558_36918.html" target="_blank">MBC ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>당정, 고등교육법 개정으로 처벌 대폭 강화…올해 수능부터 소급</h3>
+    <p>10년 응시 제한을 올해부터 소급 적용하고, 대학생 'AI 커닝'은 대학 퇴학까지 겨냥한다. 부정행위 의심 자료 제출을 AI 기업에 의무화하는 입법도 추진 — '포상금 1억'은 "취지 맞게 검토".</p>
+    <a class="src" href="https://view.asiae.co.kr/article/2026111810521900631" target="_blank">아시아경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>수능 당일 전국 위급재난문자…10초 경보음으로 몰래 소지 기기 색출</h3>
+    <p>시험 전과 도중 예고 없이 위급재난문자를 쏴 경보음을 울려, 미제출 스마트기기를 찾아내겠다는 발상. 수능에 위급재난문자가 동원된 건 처음이다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261118110856" target="_blank">지디넷 코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>서울시, 수능일 시험장 일대 공공와이파이 일시 중단 공식 안내</h3>
+    <p>시 자체 와이파이 인프라를 차단해 통신 경로를 원천 봉쇄한다. 정부 대책의 '와이파이 차단'이 지자체 실행 단계로.</p>
+    <a class="src" href="https://news.seoul.go.kr/gov/archives/582052" target="_blank">서울특별시 ↗</a>
+  </div>
+  <div class="item">
+    <h3>울산시교육청 복도 감독관 83명 증원…시·도별 감독 강화 확산</h3>
+    <p>시험장별 전담 요원과 정밀 탐지 장비를 배치했다. 교육청 단위별로 인력과 장비를 늘리는 움직임이 퍼지는 중.</p>
+    <a class="src" href="https://news1.kr/local/ulsan/6358180" target="_blank">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"현장에서 쓰이는 AI에 돈 댄다"…정부·서울대병원, 의료 AI 중매 나섰다</h3>
+    <p>서울대병원과 프리미어파트너스가 지역·필수·공공의료 현장의 AI 전환 수요를 찾아 투자로 연결하는 구조를 만들었다. 데모용이 아닌 투입용 의료 AI를 골라내겠다는 실험.</p>
+    <a class="src" href="https://fnnews.com/news/202611181503076547" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>마이크로소프트 MAI 7종 — 코딩·보안·이미지·음성·라우팅 한 번에</h3>
+    <p>코드2·코드2 플래시(코딩), 사이버2 플래시(보안), 이미지2.7 2종, 음성·전사, 모델 라우터까지. '벤치마크 우위'가 아니라 '태스크당 비용'으로 승부수를 걸었고, 플래시 계열은 즉시 M365·패브릭 IQ에 편입됐다.</p>
+    <a class="src" href="https://microsoft.ai/news/microsoft-ignite-2026" target="_blank">마이크로소프트 AI ↗</a>
+  </div>
+  <div class="item">
+    <h3>GPT-6.2 아스트라·솔, 깃허브 코파일럿 포함 전방위 등재</h3>
+    <p>전문의무 테스트에서 '클로드 페이블 5.2 대비 5.5점 우위·비용 5%'를 내세웠고 API는 20% 인하. 같은 날 마이크로소프트가 7종을 던진 터라, 이번 주 모델 전쟁은 ' 성능'보다 ' 청구서'로 판가름 나는 양상.</p>
+    <a class="src" href="https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available" target="_blank">깃허브 ↗</a>
+  </div>
+  <div class="item">
+    <h3>마이크로소프트, 13개 산업 단체와 'AI 투명성 이니셔티브' 발족</h3>
+    <p>모델 내부 동작과 에이전트의 자기 보고를 독립적으로 검증할 증빙 체계가 목표. 기업 AI의 감사·컴플라이언스 공백을 표준으로 메우겠다는 포석.</p>
+    <a class="src" href="https://news.microsoft.com/source/2026-11-17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/" target="_blank">마이크로소프트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 '제미나이4 네온' 포착…변종 라인업 확대 루머링</h3>
+    <p>아르곤(코딩·보안)·하이드로젠(속도)에 이은 세 번째 변종 정황이 사용자들 사이에서 제기됐다. 공식 확인 전 단계.</p>
+    <a class="src" href="https://nokiapoweruser.com/gemini-4-neon-spotted-google-ai-rumors" target="_blank">엔파워유저 ↗</a>
+  </div>
+  <div class="item">
+    <h3>모델 ML, 18개월 만에 기업가치 15억 달러…2억5천만 달러 유치</h3>
+    <p>은행·컨설팅·자산운용사에 개인 AI 에이전트를 배포해온 기업. 앤트로픽 상장 열기가 에이전트 스타트업 자금으로 번지는 흐름.</p>
+    <a class="src" href="https://generalatlantic.com/media-article/model-ml-raises-250-million-at-1-5-billion-valuation-18-months-after-launching-from-stealth" target="_blank">제너럴애틀랜틱 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 11월 17일, AI 판은 마이크로소프트와 오픈에이아이가 나란히 모델을 쏟아낸 '자체 무기 경쟁'으로 달아올랐다. 앤트로픽 상장은 청약 6배의 열기 속 전야를 맞았고, 딥마인드를 빠져나간 인재 4명 중 1명이 앤트로픽으로 향했다는 집계는 판세의 방향을 보여준다. 한국은 같은 날 국가시험에 스티커와 경보음을 붙였고, 처벌의 시간을 법 개정으로 늘렸다. 성능 전쟁이 가격표 전쟁으로, 감독의 전쟁이 입법의 전쟁으로 옮겨간 하루.
+  </div>
+  <footer>생성: 2026-11-18 15:45 KST (18일 새벽 작업 실패에 따른 지연 발행) · 17일~18일 오전 보도 포함 · 수집 자료 21건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

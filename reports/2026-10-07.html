@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 10. 7</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-size:13.5px; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 10월 7일 (수)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>스페이스X, 엔비디아 인공지능 칩 사려고 400억 달러 차입 추진</h3>
+    <p>은행과 자산운용사 피엠코 등에 자금을 요청. 모건스탠리는 2028년까지 인공지능 인프라에 1조5천억 달러의 외부 자금이 필요하다고 추산했지만, 대출자들과 투자자의 눈초리는 점점 까다로워지는 중.</p>
+    <a class="src" href="https://virginiabusiness.com/spacex-seeks-40-billion-financing-nvidia-ai-chips" target="_blank">버지니아 비즈니스(로이터) ↗</a>
+  </div>
+  <div class="item">
+    <h3>레이 달리오 "인공지능은 전형적 거품…터질 시점 가까워"</h3>
+    <p>브리지워터 창업자가 금리 상승과 부의 현금화 압력을 터지는 계인으로 지목. 빅테크가 수천억 달러 설비투자 재원을 부채로 돌리는 상황에서 나온 경고라 무게가 실린다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000338756" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>국제통화기금 총재 "인공지능은 세계경제의 희망이자 위험"</h3>
+    <p>국가 간 상대적 운명을 가르는 동력이라 평가하면서도, 성장을 떠받치는 힘이 인플레이션과 국채 금리를 함께 밀어 올리고 있다고 경고. 재정 결정 미룸을 멈추라고 각국에 촉구.</p>
+    <a class="src" href="https://www.cnbc.com/2026-10-07/economy-inflation-ai-trade-imf-iran-hormuz-trump-.html" target="_blank">시앤비씨 ↗</a>
+  </div>
+  <div class="item">
+    <h3>캘리포니아주, '인공지능 판단' 해고·징계 차단 입법 나서</h3>
+    <p>'지각 17번'을 인공지능이 골라 해고한 사례 논란이 방아쇠. 미국 기업 90%가 직원 감시·평가에 인공지능을 쓴다는 조사 속에, 최종 결정권은 사람에게 남기는 규제가 본격화.</p>
+    <a class="src" href="https://mk.co.kr/news/world/12170933" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 방송통신위, 인공지능 음성 '정치 자동전화' 규제 완화 검토</h3>
+    <p>11월 중간선거를 앞두고 자동응답전화에 인공지능 생성 음성을 허용하는 방안을 놓고 의견 수렴에 착수. 이르면 10월 말 표결 가능.</p>
+    <a class="src" href="https://apnews.com/live/trump-midterm-elections-news-updates-10-7-2026" target="_blank">에이피 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>7개월 만에 방한한 에이엠디 리사 수 회장…'엔비디아 대항' 개방 동맹 구축</h3>
+    <p>국내 신경망처리장치 기업들과 간담회를 열고 과기정통부 차관과 회동. 삼성·네이버 등과 협력을 넓혀 중앙처리장치·그래픽처리장치를 섞는 이기종 인공지능 컴퓨팅 연대를 만드는 구상.</p>
+    <a class="src" href="https://mk.co.kr/news/it/12170112" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>케이티 '모두의 인공지능', 이달 클로즈 베타…12월 전 국민 정식 서비스</h3>
+    <p>국내 인공지능 기업들과 함께하는 국민 서비스. 리벨리온의 국산 반도체 기반 추론 클러스터를 실제 서비스 환경에 적용해 국산 모델과 반도체를 함께 검증한다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000338681" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>금융권 인공지능 해킹, 발생 6일 만에 경찰 전담수사팀 20여 명 정식 착수</h3>
+    <p>중국에서 개발된 개방형 인공지능 보안 도구 '알텍스'로 추정되는 도구가 신한·국민 등 최소 7개 금융사 공격에 악용된 정황. 개인정보 약 6만8천 명 유출로 집계.</p>
+    <a class="src" href="https://ichannela.com/news/detail/000000554004.do" target="_blank">채널에이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한화 인공지능 에너지 관리 시스템, 패스트컴퍼니 '차세대 신기술' 선정</h3>
+    <p>데이터센터 전력 사용을 실시간 분석·최적화해 운영비를 줄이는 기술이 응용 인공지능 분야에 이름을 올렸다. 글로벌 인공지능 인프라 시장 공략에 탄력.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000338702" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>퓨리오사아이·캘리포니아대 버클리 "고대역폭플래시 얹으면 추론 작업시간 최대 86% 감소"</h3>
+    <p>인공지능 에이전트로 추론 문맥이 길어지는 시대, 가속기 주변 메모리 계층에 대용량 고대역폭플래시를 추가하는 시뮬레이션 논문. 작업시간과 에너지 효율이 모두 개선.</p>
+    <a class="src" href="https://biz.heraldcorp.com/article/10896047" target="_blank">헤럴드경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>과기정통부, 소규모 민간투자 소프트웨어 '패스트트랙' 첫 인정…인공지능 복지플랫폼</h3>
+    <p>20억 원 미만 사업에 민간이 먼저 제안하고 비용을 전부 투자한 뒤 운영 수익으로 회수하는 방식. 인공지능 기반 사회보장통합 개발플랫폼 구축 사업이 1호 사례가 됐다.</p>
+    <a class="src" href="https://www.news1.kr/it-science/cc-newmedia/6312769" target="_blank">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>에이엠디, 연내 한국에 '인공지능 우수 연구센터' 설립…정부 3대 메가프로젝트 협력</h3>
+    <p>리사 수 회장과 과기정통부 2차관 회동에서 수백 명 규모 연구 인력 확보 계획을 제시. 반도체·피지컬 인공지능·인공지능 데이터센터 3대 국가과제 참여 의사도 공식 전달.</p>
+    <a class="src" href="https://aitimes.com/news/articleView.html?idxno=216042" target="_blank">에이아이타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>과기정통부, 금융권 인공지능 해킹 현장조사 합류</h3>
+    <p>금융감독원의 요청을 받아 조사 인력을 지원하기로 했다. 조사는 금융당국 중심으로 진행되고 인력 구성·일정은 양측이 협의해 정한다.</p>
+    <a class="src" href="https://inews24.com/view/2012588" target="_blank">이뉴스24 ↗</a>
+  </div>
+  <div class="item">
+    <h3>행정안전부, '청년 공공 인공지능전환 서포터즈' 50명 출범</h3>
+    <p>청년들이 일상에서 겪는 공공서비스의 불편을 직접 찾아 인공지능으로 해결책을 만드는 실험. 우수 과제는 소관 부처와 연계해 실제 개선에 활용할지 검토.</p>
+    <a class="src" href="https://fnnews.com/news/202610071527491624" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중기부 인공지능전환 사업 19개 중 3개 실집행률 30% 미만</h3>
+    <p>국정과제인 전환 사업인데도 소상공인 인공지능 도우미 사업은 50억 원 중 14.7%만 집행. 사업에 속도를 내라는 지적이 이어졌다.</p>
+    <a class="src" href="https://biz.chosun.com/industry/business-venture/2026-10-07/X3X4XGR5QFAD5N2KWK5KNMBVDU" target="_blank">조선비즈 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>마이크로소프트, 2년 만의 윈도 행사에서 '인공지능 작업표시줄' 공개</h3>
+    <p>작업표시줄에서 코파일럿이 간단한 작업을 직접 수행하고, 엔비디아 알티엑스 스파크를 얹은 '서피스 랩탑 울트라'를 사티아 나델라와 젠슨 황이 함께 선보였다. 깃허브 하이드라퓨전은 윈도 현지 실행 인공지능 모델을 지원.</p>
+    <a class="src" href="https://xda-developers.com/microsoft-windows-surface-october-2026" target="_blank">엑스디에이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 제미나이 무료 요금제, 9일부터 대폭 하향</h3>
+    <p>무료 이용자의 일부 기능을 제한하는 개편. 빠르게 확장하는 인공지능 서비스의 비용 부담을 무료 구간에서 덜어내는 흐름이 뚜렷해졌다.</p>
+    <a class="src" href="https://www.digitaltrends.com/computing/geminis-free-tier-is-getting-a-major-downgrade-on-october-9/" target="_blank">디지털트렌드 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국, 한 달새 인공지능 모델 16개 출시…"속도조절 대신 가속 페달"</h3>
+    <p>딥시크·알리바바 등 10곳이 9월에만 16개를 냈다. 알리바바는 큐원의 매개변수를 2조4천억 개에서 5조~10조 개로 늘릴 계획이고, 중국 모델은 한 주간 62조 토큰을 처리하며 사용량에서 앞서 있다.</p>
+    <a class="src" href="https://ajunews.com/view/20261007102103987" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정책 바뀌면 다시 학습 없이 게시물 분류…경량 모델 '폴리시엘엠 1.7B' 공개</h3>
+    <p>17억 매개변수의 공개 가중치 모델이 콘텐츠 정책 문장을 그대로 입력받아 항목별 점수를 반환. 처리 속도 중앙값은 35밀리초로 제시됐다.</p>
+    <a class="src" href="https://tokenpost.kr/news/ai/419075" target="_blank">토큰포스트 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 인공지능 시장의 시선이 '돈과 규제'로 모인 하루. 스페이스X의 400억 달러 칩 차입에 브리지워터와 국제통화기금의 거품·인플레이션 경고가 겹치며 자금의 민낯이 드러났고, 캘리포니아는 인공지능의 해고 판단을 법으로 막고 미 방송통신위는 인공지능 정치전화 규제를 풀려는 상반된 흐름. 국내에서는 에이엠디의 경제 사절단 방한과 케이티 '모두의 인공지능' 베타 개시가 이어진 한편 금융권 인공지능 해킹 수사가 정식 출발. 모델 판은 마이크로소프트의 현지 실행 인공지능 강화와 중국의 한 달 16종 질주가 양극을 채웠다.
+  </div>
+  <footer>생성: 2026-10-08 03:00 KST · 출처: 수집 자료 24건 중 카테고리별 핵심 선별(19건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

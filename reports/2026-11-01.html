@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 1</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 1일 (일)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI·구글·MS, AI 학습 거부 통합 표준 도입</h3>
+    <p>주요 인공지능 기업이 웹사이트 운영자가 학습용 자료 수집을 한 번에 거부할 수 있는 공통 표준을 지원하기로 했다. 콘텐츠 보호와 데이터 확보의 줄다리기 끝에 업계가 하나의 정답지를 꺼내며 표준화 경쟁이 본격화됐다.</p>
+    <a class="src" href="https://biz.chosun.com/it-science/ict/2026-11-01/4K7YIHMU45EZ5JJWIPBUZVCQJU" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI, 12월부터 챗GPT·코덱스 사용량 한 독으로</h3>
+    <p>플러스·프로·비즈니스 요금제의 두 서비스 사용량을 토큰 기반 공용 풀로 합친다. 무거운 모델일수록 차감이 크고 즉답 채팅은 제외돼, 정액 무제한 시대가 저물 것이라는 진단이 따라 나온다.</p>
+    <a class="src" href="https://the-decoder.com/openais-upcoming-chat-and-work-merger-in-chatgpt-signals-the-end-of-all-you-can-prompt-pricing" target="_blank">더 디코더 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'현실 검증' 악몽…나스닥100 한 달 새 2,700조 증발</h3>
+    <p>인텔·알파벳 실적 쇼크에 인공지능 회의론이 겹치며 10월 한 달 나스닥100에서 약 2조 달러가 사라졌다. 수천억 달러의 투자가 약속한 이익으로 이어질지, 시장에서 처음으로 '회수' 단어가 본격적으로 거론되기 시작했다.</p>
+    <a class="src" href="https://mk.co.kr/news/stock/12192467" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 상장 임박…"'대박'보다 밸류에이션이 관건"</h3>
+    <p>블랙스톤이 자금조달을 조율 중인 앤트로픽의 기업공개가 역대급 규모가 될 전망이지만, 좋은 사업과 좋은 주식은 다르다는 경고가 나온다. 인공지능 2위 기업의 상장가가 업계 전체의 시험대가 된다.</p>
+    <a class="src" href="https://finance.yahoo.com/technology/ai/articles/anthropic-ipo-could-huge-spacex-152002873.html" target="_blank">야후 파이낸스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 우주 위성에서 인공지능 구동 성공…지상으로 시 한 편</h3>
+    <p>우주 데이터센터용 시제품 위성에서 인공지능을 실제로 돌려 지상으로 응답을 보내는 데 성공했다. 첫 응답은 우주를 소재로 한 짧은 시. 궤도 위성을 계산 기지로 쓰려는 경쟁의 출발 신호로 읽힌다.</p>
+    <a class="src" href="https://www.chosun.com/economy/tech_it/2026-11-01/STNKIPEXABE65EXWYSGA6G35FY" target="_blank">조선일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>SK텔레콤 'AX 혁신 2.0'…사내 인공지능 비서 1,500개</h3>
+    <p>'개인에서 조직으로, 편의에서 실용으로'를 내걸고 전사 전환을 한 단계 올린다. 직원 개인의 활용을 넘어 조직의 업무 과정과 협업 방식 자체를 인공지능 중심으로 다시 짜는 단계에 들어섰다.</p>
+    <a class="src" href="https://kmib.co.kr/article/20261101500800" target="_blank">국민일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>이재용 회장, 창립 57주년에 일본 패키징 연구거점행</h3>
+    <p>기념식 대신 요코하마 '어드밴스트 패키지 랩'을 찾아 9월 개소 두 달 만에 직접 점검했다. 인공지능 반도체 경쟁력의 병목으로 지목되는 첨단 패키징을 회장 직관 목록 최상단에 올린 셈.</p>
+    <a class="src" href="https://newspim.com/news/view/20261101000071" target="_blank">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>인공지능 에이전트 무장 해킹에 은행권 개인정보 유출 연쇄</h3>
+    <p>신한은행 고객 약 2만5천 명을 비롯해 KB국민은행·하나은행에서 인공지능을 동원한 침해로 개인정보가 유출됐다. 세계 최대 거래소 8조 원 해킹으로 열린 '대해킹 시대'가 국내 금융권 문턱까지 들어왔다.</p>
+    <a class="src" href="https://www.joongang.co.kr/article/25474774" target="_blank">중앙일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>SK하이닉스 인공지능 해커톤, 시스템 장애로 예선 중단</h3>
+    <p>채용 혜택까지 내걸어 열린 대회가 플랫폼 장애로 예선 도중 멈춰 섰다. 인공지능 인재 행사를 표방한 만큼 평가 인프라의 안정성 검증 없이 강행한 운영이 도마에 올랐다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000343476" target="_blank">SBS Biz ↗</a>
+  </div>
+  <div class="item">
+    <h3>30분 걸리던 계란 품질검사, 인공지능으로 11분</h3>
+    <p>축산물품질평가원이 개발한 등급판정 기계가 투광 영상으로 눈에 안 보이는 미세 균열까지 걸러낸다. 검사 시간이 3분의 1로 줄어 공공 인공지능의 현장 정착 사례로 주목받는다.</p>
+    <a class="src" href="https://fnnews.com/news/202611011817458884" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 공공 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>국민인공지능서비스혁신추진단장에 김세웅 전 카카오 부사장</h3>
+    <p>국민이 쓰는 공공 인공지능 서비스 개발을 총괄하는 정부 조직 수장에 민간 인공지능 조직 출신을 전진 배치했다. 관이 직접 만들기보다 민간의 만들던 방식을 옮겨 심겠다는 신호로 읽힌다.</p>
+    <a class="src" href="https://newspim.com/news/view/20261101000056" target="_blank">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>경기도, 글로벌 AI 허브 유치전 본격화…31개 시군 총결집</h3>
+    <p>정부가 추진하는 글로벌 인공지능 허브의 도내 유치를 위해 전문가·기업·31개 시군·공공기관 협력체계를 띄웠다. 허브 한 곳의 자리를 놓고 지자체 간 자리다툼이 서서히 달아오른다.</p>
+    <a class="src" href="https://ajunews.com/view/20261101132930608" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>천안·아산·원주 인공지능 특화도시, 법적 기반 발의</h3>
+    <p>'인공지능 도시'와 '도시데이터' 개념을 신설하고 학습 데이터 규제 완화, 데이터센터 전력 직거래, 전기차 양방향 충전을 허용하는 스마트도시법 개정안이 국회에 나왔다. 자율주행·드론·로봇을 도시 전체에서 실증하자는 판 깔기다.</p>
+    <a class="src" href="https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02000806645618496" target="_blank">이데일리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>인공지능 집적단지 지정한다면서 내년 예산은 '0원'</h3>
+    <p>기업·기관·인력을 한곳에 모으는 집적단지 조성을 내걸고도 내년 정부 예산안에 관련 예산이 한 푼도 반영되지 않은 것으로 확인됐다. 구호만 앞서고 지갑은 닫힌 정책의 전형이라는 비판.</p>
+    <a class="src" href="https://sedaily.com/article/20108746" target="_blank">서울경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>서울대 공대·서울시, 양재 AI 허브에 피지컬 인공지능 센터</h3>
+    <p>인간중심 피지컬 인공지능 연구 성과를 산업 현장과 시민 생활로 잇는 'H-PAIR' 센터가 양재 서울 인공지능 허브에 들어선다. 데이터센터 다음 단계로 실증 거점이 부상하는 흐름.</p>
+    <a class="src" href="https://koreasprint.com/news/articleView.html?idxno=22406" target="_blank">코리아스프린트 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>딥시크, 시키기 전에 일하는 '슈퍼 에이전트' 개방</h3>
+    <p>여러 작업을 동시에 수행하고 개발자 채팅을 지켜보다 스스로 문제를 찾아 제안하는 능동형 코딩 에이전트 원형을 공개했다. MIT 라이선스로 공개되자마자 깃허브 18.8만 개 스타를 돌파하며 클로드 코드·코덱스에 정면으로 도전장을 냈다.</p>
+    <a class="src" href="https://www.scmp.com/tech/article/3372884/deepseek-unveils-ai-super-agent-coding-race-openai-anthropic" target="_blank">사우스차이나모닝포스트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국 Kimi K3.1 Pro, 프론티어급 정면 도전</h3>
+    <p>최상위 폐쇄형 모델에 필적하는 성능이 확인됐다는 평가와 함께 중국 개방 모델의 추격이 다시 한 단계 올라섰다. 메타의 기기 내 인공지능, 구글의 대화형 인공지능 월드까지 주 후반 신작이 한꺼번에 몰렸다.</p>
+    <a class="src" href="https://theaiedge.substack.com/p/chinese-ai-model-kimi-k31-pro-rivals" target="_blank">디 에지 ↗</a>
+  </div>
+  <div class="item">
+    <h3>제미나이 4 탄소판 선두·지니어니 4 첫선·미스트랄 완전 개방</h3>
+    <p>주간 순위에서 구글의 새 정상 등극이 확인되고, 실시간 세계 시뮬레이션 모델 지니어니 4가 첫선을 보였다. 미스트랄은 대형 모델 가중치를 통째로 열어 프론티어와 개방형의 격차가 빠르게 좁혀지는 국면을 확인시켰다.</p>
+    <a class="src" href="https://dev.to/felipe0liveira/the-frontier-keeps-climbing-but-the-open-weight-gap-is-closing-fast-2k41" target="_blank">데브 커뮤니티 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 인터넷 없이 쓰는 '제미나이 라이브' 개발 중</h3>
+    <p>스마트폰에 탑재해 연결 없이도 실시간 음성 대화를 하는 오프라인 모드가 개발 중인 것으로 확인됐다. 온디바이스 음성 인공지능이 차세대 모바일 표준을 둘러싼 격전지로 이동하고 있다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=216841" target="_blank">AI타임스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 인공지능이 '값 고치는 날'을 맞은 하루. 나스닥 2,700조 증발과 오픈AI의 통합 사용량제로 무조건 정액·무한 확장 모델에 제동이 걸렸고, 학습 거부 통합 표준과 앤트로픽 상장 논쟁은 산업의 청구서와저작권 문제가 동시에 테이블에 오른 순간이었다. 그 틈을 딥시크의 능동형 에이전트와 중국 신모델들이 개방을 무기로 파고들었고, 국내에서는 은행권 인공지능 해킹 연쇄가 안전 경보를, 집적단지 예산 '0원'과 허브 유치 경쟁이 정책의 온도차를 드러냈다.
+  </div>
+  <footer>생성: 2026-11-02 03:05 KST(전일분 지연 발행) · 출처: 수집 자료 22건 중 카테고리별 핵심 선별(19건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

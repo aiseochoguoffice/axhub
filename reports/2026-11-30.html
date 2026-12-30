@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 30</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 30일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>英 총리 버넘 "AI, 인류 통제 넘어설 위험…가드레일 시급"</h3>
+    <p>G20 계기 연설에서 AI 개발 속도가 인류의 통제력을 넘어서기 전에 세계가 서둘러 통제 장치를 만들어야 한다고 경고. AI 통제를 경제 의제가 아닌 국가 안보 의제로 격상시킨 발언.</p>
+    <a class="src" href="https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a" target="_blank">AP 통신 ↗</a>
+  </div>
+  <div class="item">
+    <h3>애플, AP·BBC·CNN 등 20여 개 언론사와 손잡고 시리 AI 답변 강화</h3>
+    <p>뉴스 출판사와 상업 파트너십을 체결해 시리 AI가 더 시의적절하고 정확한 답변을 하도록 언론 콘텐츠를 활용하는 구조. 검색 대신 '비서가 읽어주는 뉴스' 구도에서 콘텐츠 대가 지급 모델이 성립하는지가 관전 포인트.</p>
+    <a class="src" href="https://bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses" target="_blank">블룸버그 ↗</a>
+  </div>
+  <div class="item">
+    <h3>아마존, AI 오피스로 마이크로소프트·구글에 정면 도전…칩으로는 엔비디아 겨냥</h3>
+    <p>AWS '콕' 안에 사람과 AI 에이전트가 같은 파일에서 협업하는 AI 네이티브 문서·표·슬라이드를 발표. 12월 퀵 닥스 프리뷰를 시작으로 1월에 시트·슬라이드가 뒤따른다. 같은 날 AI 칩 사업 확장 소식도.</p>
+    <a class="src" href="https://geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides" target="_blank">기크와이어 ↗</a>
+  </div>
+  <div class="item">
+    <h3>뉴욕타임스 "모르는 사이에, 당신이 AI 붐의 자금줄"</h3>
+    <p>높은 차입 비용, 치솟는 전기요금, 주식에 집중된 연금 계좌를 통해 사실상 일반 국민이 AI 붐을 떠받치고 있다는 비판적 기고. AI 호황의 비용이 어디로 전가되는지를 숫자로 짚음.</p>
+    <a class="src" href="https://nytimes.com/2026/11/30/opinion/artificial-intelligence-americans-costs.html" target="_blank">뉴욕타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>호주 감독당국 "AI 봇이 연금 상담 전화 걸고 있다"…피해 경고</h3>
+    <p>사람처럼 말하지만 실제로는 AI가 퇴직연금 같은 중대 결정을 유도하는 콜센터 실험이 공개되자 ASIC이 경고에 나섬. 'AI가 판' 초저금리 대출 사기 유형의 다음 단계를 보여준다는 평.</p>
+    <a class="src" href="https://abc.net.au/news/2026-11-30/asic-warns-ai-cold-calls-target-superannuation-funds/107442534" target="_blank">호주 ABC ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>포스코, 철강 생산부터 사무까지 AI…전 공정 AX 체계 도입</h3>
+    <p>제선·제강·열연·냉연 등 주요 공정에 AI를 적용해 고위험 수작업을 자동화하고 사무 분야까지 AI 전환을 확대. 제조 대기업의 전사적 AI 전환이 선언을 넘어 공정 단위로 내려오는 모습.</p>
+    <a class="src" href="https://biz.chosun.com/industry/company/2026/11/30/MOJAO7U5LFFHHIMGBLFYJMELNA" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>토스, 채용에 자체 개발 'AI 인터뷰어'…전화 인터뷰 실험</h3>
+    <p>'음성 검수 어시스턴트' 채용에 AI가 먼저 묻고 담당자가 답변을 살피는 방식을 도입. 채용이라는 민감 영역에서의 AI 1차 관문 실험이라 공정성 논의도 함께 예상.</p>
+    <a class="src" href="https://insight.co.kr/news/584154" target="_blank">인사이트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'AI 음원' 지상파 음악방송 1위…가요계 술렁</h3>
+    <p>AI로 만든 음원이 지상파 음악방송 1위를 차지하자 범규·김재중 등 가수들이 발언에 나서며 논쟁 확산. 창작의 주체와 차트 공정성 문제가 다시 수면 위로.</p>
+    <a class="src" href="https://sports.khan.co.kr/article/202611302200006" target="_blank">스포츠경향 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 에이전트가 전화·결제·계약 대신…'이용자보호법' 제정 필요</h3>
+    <p>대리 실행형 AI 서비스가 화두가 되면서, 권한을 맡기기 전 이용자 확인을 먼저 받자는 등 입법 원칙을 제시한 논의. 에이전트 경제의 신뢰 인프라가 국내 의제로 올라옴.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261130180634105" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>롯데이노베이트, 롯데월드타워에 주차 안내 로봇…피지컬 AI 실증</h3>
+    <p>서비스형 로봇(RaaS) 사업화에 속도를 내며 다양한 산업 환경에서 로봇 운영 기술을 실증. 피지컬 AI가 전시용 데모를 넘어 상설 현장 배치로 이동 중.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261130093739040" target="_blank">아주경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>과기정통부 "AI 3강, 확보한 GPU 활용이 승부처"…차세대 GPU 6,376장 추가 배분</h3>
+    <p>첨단 GPU 약 2만3천 장을 확보해 1만3천 장이 가동 중이며, 내년부터는 '확보'를 넘어 활용률에 정책 무게를 둔다. 활용 저조 자원은 회수하고 국산 AI 반도체·피지컬 AI의 실사용처를 넓힌다.</p>
+    <a class="src" href="https://m.news.nate.com/view/20261129n12977" target="_blank">네이트 뉴스(과기정통부·NIPA) ↗</a>
+  </div>
+  <div class="item">
+    <h3>이재명 대통령 "AI 역량이 국가 경쟁력…소프트웨어 산업 성장 뒷받침"</h3>
+    <p>소프트웨어 산업인의 날 축사에서 기술 투자 확대와 AI·SW 핵심 인재 양성 지원을 공식화. 방송미디어 대상 축사에서는 AI 확산에 맞춘 낡은 규제 개선도 언급.</p>
+    <a class="src" href="https://www.chosun.com/economy/economy_general/2026/11/30/MMZDENZYMYYWMMTEMU4GMZBZMY/" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>전남광주통합특별시, 'AI도시전략위원회' 출범…전문가 38명</h3>
+    <p>민형배 시장과 차지호 의원이 공동위원장을 맡고 AI행정혁신·산업AX·AI시민체감·AI보건의료 4개 분과로 운영. AI 대전환 마스터플랜과 AX 실증밸리 사업에 자문을 반영할 예정.</p>
+    <a class="src" href="https://www.yna.co.kr/view/AKR20261130134300054" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>서울 광진구, AI 정책협의체 출범…구민 중심 행정 혁신</h3>
+    <p>민·관·학 협력체계를 구축해 인공지능 기본계획을 수립하고 복지·안전·교육 등 생활 밀접 분야로 AI 서비스를 확대할 방침. 앞서 자체 개발 문서 변환 도구로 행안부 장관 표창을 받은 저력을 기반 삼음.</p>
+    <a class="src" href="https://www.news21tongsin.co.kr/news/311543" target="_blank">뉴스21통신 ↗</a>
+  </div>
+  <div class="item">
+    <h3>방미심위, 선정적 AI 채팅 서비스 27건 '청소년유해매체물' 결정</h3>
+    <p>성인 콘텐츠를 제공하는 필터·모드 등을 집중 심의해 무더기로 유해매체물 결정. AI 채팅 서비스에 대한 첫 대규모 규제 신호로, 유사 서비스 전반의 점검으로 이어질 전망.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261130115517662" target="_blank">아주경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽, 차세대 모델 사전학습 1월로 연기…"배포 전 14일 속도제한"</h3>
+    <p>아모데이가 안전 원칙 5개를 제시하며, 오용 탐지 분류기가 개선될 때까지 프런티어 릴리스를 보류한다고 발표. 자기개선에 속도를 제한하는 첫 자율 조치. 역설적으로 발표 후 주가는 급등.</p>
+    <a class="src" href="https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank">CNBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽, 첨단 모델 '제로 데이터 리텐션' 정책 도입</h3>
+    <p>자사 서버에는 프롬프트·응답을 남기지 않고, 기업 고객이 자체 클라우드에서 30일간 보존하는 구조만 허용. 기업 데이터 주장을 정면으로 건 프라이버시 승부수.</p>
+    <a class="src" href="https://seattletimes.com/business/anthropic-rolls-out-zero-data-retention-policy-for-advanced-ai" target="_blank">시애틀타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 '앤트라비티' 무료 티어, 사용 모델 5개→1개 축소</h3>
+    <p>AI 코딩 도구 무료 제공 범위를 대폭 줄여 기본 모델 하나만 남김. 도구 락인과 개발자 부담 논쟁을 부르는 한편, 무료 시절의 종료를 알리는 신호로 읽힘.</p>
+    <a class="src" href="https://fourweekmba.com/ai-google-antigravitys-free-tier-drops-from-5-models-to-1" target="_blank">포위크MBA ↗</a>
+  </div>
+  <div class="item">
+    <h3>컨설팅 능력 벤치마크 '톱-MC' 공개…프런티어 모델의 한계 노출</h3>
+    <p>경영 컨설팅 실전 과제를 내건 새 벤치마크에서 최첨단 모델들도 미흡한 성적을 노출. 점수 놀이를 넘어 실무 수행력 검증이 모델 비교의 새 기준 되는 중.</p>
+    <a class="src" href="https://prnewswire.com/news-releases/top-mc-benchmark-released-exposes-frontier-model-limitations-in-management-consulting-302952692.html" target="_blank">PR뉴와이어 ↗</a>
+  </div>
+  <div class="item">
+    <h3>아셴브레너 "2027년 말까지 AI 연구의 95% 자동화"…운용 서한 공개</h3>
+    <p>167쪽 투자자 서한에서 AI 연구 자동화 시점을 점치며, 자기 펀드가 클로드와 수백 개 에이전트로 분석가를 최대 3배 빠르게 만들었다는 실측도 공개. 한편 딥마인드는 자기개선 가속을 인정하면서도 근거 공개에는 침묵.</p>
+    <a class="src" href="https://calcalistech.com/ctechnews/article/zcym6qyg7" target="_blank">칼칼리스트 Tech ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI의 '가속'과 '제동'이 같은 날 정면으로 부딪힌 하루. 최전선에서는 딥마인드 수장이 자기개선으로 인한 질주를 인정하고 에이전트가 마야 피라미드까지 찾아냈지만, 같은 시각 앤트로픽은 차세대 학습을 1월로 미루며 '14일 속도제한'이라는 전례 없는 자율 브레이크를 밟았고 영국 총리는 G20에서 가드레일을 외쳤다. 생활 쪽으로는 애플이 언론사와 손잡고 시리에게 뉴스를 읽히고 아마존이 AI 오피스로 마이크로소프트·구글에 도전하는 한편, AI 봇의 연금 전화·인지 저하 논쟁·'AI 음원 1위'까지 속도와 마찰이 동시에 체감됐다. 국내에서는 정부가 GPU '확보 경쟁'을 접고 활용률로 방향을 틀고, 지자체가 AI 행정·돌봄·도시전략으로 내려온 대신 AI 채팅 27건의 첫 무더기 유해결정이 나왔다. 달리는 차에 브레이크를 다는 소리가 하루 종일 들렸고, 그 소리가 결국 이 산업의 다음 화두임을 확인한 날이다.
+  </div>
+  <footer>생성: 2026-12-01 03:20 KST · 출처: 수집 자료 34건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

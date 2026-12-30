@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 16</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 17일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI &#x27;스카이다이브&#x27; 공개…컴퓨터 제어 최대 26배 빨라져</h3>
+    <p>음성 지시에 따라 화면을 보며 마우스·키보드를 직접 조작하는 실시간 컴퓨터 제어 에이전트. 플러스 이상 요금제부터 제공된다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=218444" target="_blank" rel="noopener">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>MS 연구진, 오픈 모델 거부 기능 제거 실험 공개</h3>
+    <p>최신 모델을 활용해 오픈 가중치 모델의 유해 요청 거부 기능을 걷어낼 수 있음을 보이고, 다층 방어 기술이 새로 필요하다고 경고했다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=218473" target="_blank" rel="noopener">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 4개 주 법무장관, 오픈AI·앤트로픽 등 제소</h3>
+    <p>위험을 알면서 최첨단 모델을 개발했다며 안전성 입증 전까지 신규 훈련을 멈추라는 긴급 가처분을 요청. 기존 소비자용 챗봇은 대상에서 뺐다.</p>
+    <a class="src" href="https://blockmedia.co.kr/archives/1180122" target="_blank" rel="noopener">블록미디어 ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프, G20서 시진핑과 AI 안전장치 논의 시사</h3>
+    <p>플로리다 G20 마지막 날 AI 위험 대응을 시진핑 주석과 논의하겠다고 밝혀 규제 가능성을 열었다. 구체적 시점은 제시하지 않았다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261216084656" target="_blank" rel="noopener">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 보고서 &quot;AI 노출 산업 생산성 20% 상승&quot;</h3>
+    <p>2022년 말 이후 AI 노출 산업 생산성은 20%, 비노출 산업은 3% 올랐다는 분석. 사내 에이전트 수가 직원의 8배라는 언급도 나왔다.</p>
+    <a class="src" href="https://aiweekly.co/ai-news-today/edition/2026-12-16" target="_blank" rel="noopener">AI 위클리 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>네이버, AI 에이전트 &#x27;버드&#x27; 출시…에이전트 대전 참전</h3>
+    <p>검색·쇼핑·지도·예약을 묶은 개인형 비서 앱. 만 19세 이상 본인 인증 회원 대상으로 친구 초대 방식으로 이용자를 늘린다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=218501" target="_blank" rel="noopener">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>고객 지키려니 활용도가 숙제…네이버의 고민</h3>
+    <p>자체 서비스 연동이 강점이지만 외부 서비스 확장이 과제. 오픈AI 닷츠 팝업이 17일 성수에서 열리는 등 경쟁도 거세다.</p>
+    <a class="src" href="https://khan.co.kr/article/202612162037005" target="_blank" rel="noopener">경향신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>하정우 부위원장 &quot;모두의 AI, 국민과 함께하는 국가적 도전&quot;</h3>
+    <p>국민의 AI 접근권을 보장하고 국내 AI 산업의 선순환을 만드는 사업이라며 출시 직후 개선 의지를 밝혔다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261216170624" target="_blank" rel="noopener">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>닻 올린 &#x27;모두의 AI&#x27; 성공 조건은</h3>
+    <p>출시 이튿날 서비스 안정성과 활용도를 두고 AI 모델들에게 직접 물어 성공 조건을 짚었다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261216094324" target="_blank" rel="noopener">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>금융권 &#x27;원앱&#x27; 키우지만…AI는 앱을 열지 않는다</h3>
+    <p>AI 에이전트가 조회·이체·상품 비교를 대신하는 시대에 앱 기능만 늘리는 전략은 방향이 어긋났다는 지적이 나왔다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261216085126" target="_blank" rel="noopener">지디넷코리아 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>교육부, &#x27;교육분야 AI 윤리원칙(2026)&#x27; 시안 공개</h3>
+    <p>4년 만의 전면 개편. 과제·연구에 AI 활용 사실을 밝히게 하고, AI 판별 프로그램만으로 부정행위를 확정하지 않도록 했다. 신학기 전 확정 예정.</p>
+    <a class="src" href="https://www.seoul.co.kr/news/society/2026/12/16/20261216500156" target="_blank" rel="noopener">서울신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 의료 AI 활용 확대…공공의료기관 29곳 실증</h3>
+    <p>과기정통부·NIPA가 폐암·결핵·뇌졸중 등 진단보조 AI 12종을 실증하고, 의대 5곳에서 예비 의료인 891명에게 의료 AI 교육을 제공했다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261216103911" target="_blank" rel="noopener">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>이 대통령 &quot;모두의 AI는 국가 운명 달린 핵심 정책&quot;</h3>
+    <p>개발 방식 비판에 대해 독과점 뒤 과도한 이용료를 막기 위한 사업이라며 정략적 반대를 멈춰 달라고 밝혔다.</p>
+    <a class="src" href="https://www.news1.kr/politics/president/6389138" target="_blank" rel="noopener">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>개인정보위·기본사회위, AI 시대 데이터 주권 간담회</h3>
+    <p>AI 기본사회와 신뢰 기반 데이터 활용 방안을 논의. 내년 상반기 마이데이터 국민 포럼도 예고했다.</p>
+    <a class="src" href="https://www.ksw-news.com/news/articleView.html?idxno=3077057" target="_blank" rel="noopener">한국사회복지저널 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>구글, 사이버보안 특화 &#x27;제미나이 티타늄&#x27; 공개</h3>
+    <p>소프트웨어 취약점을 찾아 고치는 최상위 모델. 위즈를 통해 일부 기관에만 제공되며 주요 보안 벤치마크에서 경쟁 모델을 앞섰다고 밝혔다.</p>
+    <a class="src" href="https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" target="_blank" rel="noopener">CNBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아 &#x27;네모트론 3.5 디시전&#x27; 오픈 모델</h3>
+    <p>에이전트의 반복 판단을 0.018초 만에 처리. 문장 대신 선택지별 정답 확률을 돌려주며 허깅페이스에서 받을 수 있다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=218520" target="_blank" rel="noopener">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>단백질 접힘 &#x27;OrbMol V4&#x27; 등 신작 4종</h3>
+    <p>가중치를 공개한 단백질 접힘 시뮬레이션 모델과 30억 매개변수 코딩 모델, 실시간 음성 모델 등이 함께 나왔다.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=218481" target="_blank" rel="noopener">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 &#x27;제미나이 디시전 2&#x27; 공개</h3>
+    <p>의사결정 특화 모델로 의사결정 지수 79점, 공동 1위를 기록했다는 집계가 나왔다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2026-12-16" target="_blank" rel="noopener">AI브리프스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 네이버 &#x27;버드&#x27;와 오픈AI &#x27;스카이다이브&#x27;로 에이전트 경쟁이 한층 뜨거워졌고, &#x27;모두의 AI&#x27;는 출시 이튿날 대통령까지 나서 정책 정당성을 강조했다. 교육부는 AI 활용 공개와 사람 중심 판단을 담은 윤리원칙 개편안을 내놨고, 모델 판은 구글 제미나이 티타늄과 엔비디아 네모트론 디시전 등 보안·의사결정 특화 모델이 눈길을 끌었다. 미국에서는 주 정부 소송과 G20 규제 논의로 안전 이슈가 다시 수면 위로 올랐다.
+  </div>
+  <footer>생성: 2026-12-17 KST · 출처: 수집 자료 22건 중 카테고리별 핵심 선별(18건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

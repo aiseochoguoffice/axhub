@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 10. 23</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-size:13.5px; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 10월 23일 (금)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>바클레이즈, AI 확대 위해 5천 명 감원</h3>
+    <p>영국 바클레이즈 은행이 업무에 AI 도입을 늘리면서 약 5천 개의 일자리를 줄인다고 발표했다. 영국 은행 절반이 AI 지출을 늘릴 것이라는 설문도 나와 금융권의 AI발 구조조정이 본격화했다.</p>
+    <a class="src" href="https://www.bbc.com/news/articles/cm4g1p347qgxo" target="_blank">www.bbc.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI가 찾아낸 PHP 취약점, 전 세계 사이트 70% 위협</h3>
+    <p>프로그래밍 언어 PHP의 숨어 있던 취약점을 AI가 발견하면서 전 세계 웹사이트 약 70%에 영향을 줄 수 있는 위협이 드러났다. PHP 재단이 긴급 패치를 배포하고 각국에 업데이트를 권장했다.</p>
+    <a class="src" href="https://www.pbs.org/newshour/nation/ai-discovered-a-software-vulnerability-that-could-impact-70-of-websites-worldwide-the-rush-is-on-to-patch-it" target="_blank">www.pbs.org ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국 해커 조직, AI 동원해 글로벌 기업 침투</h3>
+    <p>마이크로소프트가 중국과 연결된 해커 조직이 AI를 활용해 전 세계 기업 침투에 성공했다고 보고했다. AI 기반 공격의 규모와 속도가 전통적인 방어 체계를 앞서고 있다는 경고이다.</p>
+    <a class="src" href="https://www.business-standard.com/technology/artificial-intelligence/chinese-linked-hackers-use-ai-to-compromise-firms-globally-microsoft-126102200170_1.html" target="_blank">www.business-standard.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 항소법원, 판사의 AI 환각 판결 뒤집어</h3>
+    <p>미시시피주 DEI 법인 지원을 막은 연방 지구 법원 판결을 항소법원이 뒤집었다. 해당 판사가 문서 작성에 AI를 썼다가 환각으로 존재하지 않는 판례를 인용한 것으로 드러났다.</p>
+    <a class="src" href="https://foxnews.com/live-news/ai-hallucination-appeals-court-mississippi-dei-law" target="_blank">foxnews.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아 젠슨 황, 유럽에 &quot;AI 인프라 가속&quot; 촉구</h3>
+    <p>베를린 GTC에서 젠슨 황 CEO가 유럽 각국의 AI 인프라 구축 속도가 느리다며 가속을 촉구했다. 같은 날 구글 TPU가 메타 데이터센터에 외부 고객 첫 판매로 등장하며 엔비디아 독점 구조 균열 조짐.</p>
+    <a class="src" href="https://foxnews.com/live-news/ai-tech-stocks-donald-trump-midterms-safeguards-regulations-october-22" target="_blank">foxnews.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>가디언, &quot;AI 안전 위한 글로벌 규제 추진은 전진해야&quot;</h3>
+    <p>미 현 정권이 장애물이지만 보호를 바라는 국민 요구가 결국 이길 것이라는 사설. 데이터센터 반대 시위속 글로벌 규제 공백을 장기간 경계해야 한다고 짚었다.</p>
+    <a class="src" href="https://theguardian.com/commentisfree/2026/oct/22/the-guardian-view-on-ai-safety-the-push-for-global-regulation-must-advance" target="_blank">theguardian.com ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>건국대, AI 부정행위 적발에 600명 대면 재시험</h3>
+    <p>건국대 한 교양과목 비대면 중간고사 AI 활용 부정행위 정황이 드러나 수강생 600여 명이 대면 재시험을 치르게 됐다. AI 평가 검증 수단을 둘러싼 대학가 논의가 확산됐다.</p>
+    <a class="src" href="https://www.mbn.co.kr/news/society/5226820" target="_blank">www.mbn.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>가천대 길병원, 국내 첫 &#x27;AI·로봇 스마트 정형외과&#x27; 추진</h3>
+    <p>진단부터 수술·재활까지 치료 전 과정 AI와 로봇으로 통합 관리하는 스마트 정형외과 구축을 국내 처음 추진. 환자별 정밀 의료체계를 표방.</p>
+    <a class="src" href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008811709" target="_blank">news.sbs.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 활용한 해킹 금융사 침투, 관할 공방 끝 경찰로</h3>
+    <p>AI를 동원한 해킹 공격으로 국내 주요 금융사가 뚫힌 사건의 관할을 둘러싼 경찰과 검찰의 혼선이 사건 발생 3주 만에 경찰로 최종 정리됐다.</p>
+    <a class="src" href="https://www.joongang.co.kr/article/25472413" target="_blank">www.joongang.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 투자 부담 부각에 미 기술주 야간 급락</h3>
+    <p>호실적에도 불구하고 미 빅테크의 AI 인프라 투자 규모가 부각되면서 기술주가 야간 급락했다. 나스닥 &#x27;AI 쇼크&#x27; 여파로 국내 시장도 동반 흔들렸다.</p>
+    <a class="src" href="https://chosun.com/economy/tech_it/2026-10-23/WCGWNJI5LJEBJGXKKFMOGPBTX4" target="_blank">chosun.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 에이전트 시대, &#x27;야생동물&#x27;식 무차별 해킹 경계</h3>
+    <p>정보를 찾고 프로그램까지 실행하는 AI 에이전트 비서 시대가 열리면서 사이버 공격도 인간 통제를 벗어날 수 있다며 실시간 탐지 체계 시급이라는 분석.</p>
+    <a class="src" href="https://chosun.com/economy/tech_it/2026-10-23/TDI3BPOUBZDA3PU3VBMOAWY7SE" target="_blank">chosun.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>&quot;AI가 가장 많이 인용한 언론은 매경&quot; 3개월 연속 1위</h3>
+    <p>3개 AI 모델 3분기 답변 분석 결과 언론 인용의 6%가 매경 콘텐츠로 집계됐다. AI 답변의 인용원을 둘러싼 매체간 경쟁이 새 지표를 형성했다.</p>
+    <a class="src" href="https://mk.co.kr/news/it/12184406" target="_blank">mk.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>대전 여고생들, 시의회에서 &quot;수행평가 AI 허용 되나&quot; 토론</h3>
+    <p>대전 서이여자고 학생 16명이 시의회 본회의장에서 수행평가의 AI 허용 범위를 둘러싼 찬반 토론. 교육 현장의 AI 규칙 정립이 공론의 장으로.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1168644" target="_blank">www.wikitree.co.kr ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지방자치 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>과기정 종합국감 프런티어 AI 4.7조 도마</h3>
+    <p>내년도 예산안 4조 7천억이 편성된 프런티어 AI 사업의 추진 경위와 출자 구조가 국감 마지막까지 여야 공방 대상이다. 사업 구도가 아직 미정이라는 지적에 대해 배경훈 부총리가 특혜가 아니라고 정면 반박.</p>
+    <a class="src" href="https://www.dailian.co.kr/news/view/1705473" target="_blank">www.dailian.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>기재부 차관 &quot;피지컬 AI 예산 3배 3.1조로&quot;</h3>
+    <p>정부가 내년도 피지컬 AI 예산을 올해의 3배가 넘는 3조 1천억원으로 늘리고 바이오·SMR 등 7대 시드 프로젝트에 AI를 접목한다며 반도체 다음 먹거리를 육성하겠다는 방침을 내놨다. AI 교육 예산은 2.1조원.</p>
+    <a class="src" href="https://news1.kr/economy/trend/6329603" target="_blank">news1.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, AI 데이터센터 인허가 묶어 풀고 주차 규제 완화</h3>
+    <p>AIDC 구축 과정의 걸림돌이던 인허가 지연과 획일적 건축 규제를 완화하고, 부품·솔루션 국산화 실증에 약 2천억원 투입. 지역 상생 담보 조건도 함께.</p>
+    <a class="src" href="https://www.dailian.co.kr/news/view/1705231" target="_blank">www.dailian.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>과기부 산하기관 15곳 비공개 PDF, AI에 그대로 노출</h3>
+    <p>검게 가린 줄 알았던 비공개 처리 PDF에서 개인정보와 평가 정보가 생성형 AI를 통해 그대로 드러나는 보안 취약점이 국감에서 질타됐다. 정부는 범부처 대책 마련 약속.</p>
+    <a class="src" href="https://mt.co.kr/politics/2026-10-23/2026102310380184837" target="_blank">mt.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>&quot;AI 둔갑 국가 R&amp;D&quot; 내년도 예산 4조 중 85건</h3>
+    <p>과기부 내년도 AI R&amp;D 예산 약 4조원 편성에서 실제 AI 개발·응용과 관련이 적어도 AI로 분류된 과제가 278건 중 85건으로 집계. 예산 누수 논의로 번지고 있다.</p>
+    <a class="src" href="https://mt.co.kr/tech/2026-10-23/2026102312324296628" target="_blank">mt.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>국가 AI 컴퓨팅센터 공공성 논란</h3>
+    <p>2.5조원 규모 국가 AI 컴퓨팅센터 사업의 공공지분을 51%에서 30% 미만으로 낮추었고, 원금·수익을 보장하던 구조가 사라진 진실이 국감에서 도마에 올랐다.</p>
+    <a class="src" href="https://mt.co.kr/politics/2026-10-23/2026102312290249154" target="_blank">mt.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>산업부 공공 AI칩 99.98%가 엔비디아…국산 우선구매 협약</h3>
+    <p>최근 2년여간 산업부 산하기관 구매 AI 가속기 191장 중 국산은 1장에 불과. 산업부가 다음 달 공공기관과 국산 AI 반도체 구매 확대 MOU 체결.</p>
+    <a class="src" href="https://m.sedaily.com/article/20105017" target="_blank">m.sedaily.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>행안부 &#x27;국정ON&#x27; 등 공공 AI 확산</h3>
+    <p>국회와 국무회의 발언을 실시간으로 정리하는 AI 서비스 국정ON을 비록해 중앙정부와 지방자치 행정 곳곳에 AI가 스며들고 있음. 지방자치 자율주행버스까지 확산.</p>
+    <a class="src" href="https://www.kmjournal.net/news/articleView.html?idxno=13925" target="_blank">www.kmjournal.net ↗</a>
+  </div>
+  <div class="item">
+    <h3>시립대·서울시 &#x27;2026 서울 빅데이터 포럼&#x27; 개최</h3>
+    <p>AI·빅데이터가 바꿀 미래도시와 피지컬 AI 발전 방향 논의. 서울특별시·서울연구원·서울AI재단 공동주관.</p>
+    <a class="src" href="https://fnnews.com/news/202610231549456552" target="_blank">fnnews.com ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽, 에이전트 앱 &#x27;클로드 듀엣&#x27; 공개</h3>
+    <p>메일을 읽고 쇼핑을 대신하는 능동형 AI 에이전트. 직장인과 중소기업을 대상으로 메타의 뮤즈(1천만 사용자)·오픈AI의 소비자 서비스와 직접 경쟁해 소비자 시장 안착을 노린다.</p>
+    <a class="src" href="https://247wallst.com/investing/2026-10-22/anthropic-launches-claude-duet-ai-agent-to-compete-with-meta-openai-in-consumer-market" target="_blank">247wallst.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 클라우드, 오픈AI GPT 모델 3종 프라이빗 프리뷰</h3>
+    <p>GPT-6 아스트라·GPT-6.1 솔·GPT-6.0 루나가 모델 가든에 등장. 통합 청구와 데이터 경계 관리, &quot;비즈니스 데이터로 모델을 학습하지 않는다&quot; 보장을 함께 내걸었다.</p>
+    <a class="src" href="https://helpnetsecurity.com/2026-10-23/google-cloud-openai-models-private-preview" target="_blank">helpnetsecurity.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>MS, 희귀질환·응급 진단 AI 공개…&quot;의사보다 최대 3.7배 정확&quot;</h3>
+    <p>마이크로소프트가 희귀질환과 응급 진단 상황에서 인간 의사보다 높은 정확도를 보이는 AI 진단 도구를 공개. 의료 AI 신뢰성 논의에 불을 댔다.</p>
+    <a class="src" href="https://nocutnews.co.kr/news/6596266" target="_blank">nocutnews.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 지미니 4 아곤 전면 공개 확산</h3>
+    <p>지미니 4 아곤이 개발자·기업·앱 사용자에게 넓게 제공됨. 앞둔 요금 체게 개편을 기축으로 오픈AI·앤트로픽과 가격 정면 격돌에 나섰다.</p>
+    <a class="src" href="https://techbullion.com/google-gemini-4-argon-work-impact-action/" target="_blank">techbullion.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 TPU, 메타 데이터센터에 첫 외부 판매</h3>
+    <p>AI 가속기 TPU가 외부 고객에게 처음 판매되어 메타 데이터센터에서 가동. AI 칩 시장에서 엔비디아의 지배에 균열이 생기고 있다.</p>
+    <a class="src" href="https://tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-for-ai-workloads-now-run-in-at-metas-data-centers-tpus-sold-to-external-customers-for-the-first-time-threaten-nvidias-market-dominance" target="_blank">tomshardware.com ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI가 만든 위협과 AI가 없애는 일자리가 같은 하루를 채웠다. AI가 찾아낸 PHP 취약점과 AI 동원 해킹이 안전 경보를 울리는 사이, 바클레이즈는 AI 확대를 이유로 5천 명 감원을 발표했다. 국감에서는 프런티어 AI 4.7조와 'AI 둔갑 R&D' 예산 논란이 달궜고, 모델 판에서는 구글 TPU의 첫 외부 판매로 엔비디아 구도가 흔들렸다.
+  </div>
+  <footer>생성: 2026-10-24 08:55 KST · 출처: 수집 자료 27건 중 카테고리별 핵심 선별 · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

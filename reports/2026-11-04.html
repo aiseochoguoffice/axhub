@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 4</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 4일 (수)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>미 중간선거 "AI 지진"…유권자, 데이터센터·빅테크에 투표로 반란</h3>
+    <p>민주당 약진의 배경에 데이터센터 건설 반발과 AI 우려가 자리했다는 분석. 재선에 성공한 조 오소프 상원의원도 승리의 연설에서 "실리콘밸리 거인들이 자기 벙커만 판다"고 비판했다.</p>
+    <a class="src" href="https://axios.com/2026-11-04/ai-data-center-election-slowdown" target="_blank">Axios ↗</a>
+  </div>
+  <div class="item">
+    <h3>선거 직후 미 AI 데이터센터 붐 '격변' 예고</h3>
+    <p>공화당 애보트 텍사스지사의 허가 중지에 이어, 30여 년 만의 민주당 텍사스 주지사로 당선된 지나 히노호사는 개발업체에 최악의 시나리오로 지목됐다.</p>
+    <a class="src" href="https://bloomberg.com/news/articles/2026-11-04/ai-data-center-boom-is-set-for-upheaval-after-us-election-rout" target="_blank">Bloomberg ↗</a>
+  </div>
+  <div class="item">
+    <h3>AMD 3분기 데이터센터 매출 97% 급증…구매 커밋 488억 달러</h3>
+    <p>데이터센터가 회사 매출의 64%로 인텔(44%)을 앞섰다. 오픈AI·메타와 지분 맞교환 칩 계약에서 발생한 10억 달러 분기 상각도 함께 공개됐지만 시간외 주가는 8% 올랐다.</p>
+    <a class="src" href="https://en.sedaily.com/international/2026-11-04/amd-data-center-share-hits-64-percent-vs-intels-44-percent" target="_blank">서울경제 영문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아, 중국 700억 달러 칩 주문 1%만 소화…클라우드엔 "51%는 중국 밖에서"</h3>
+    <p>알리바바·텐센트·바이트댄스의 RTX 프로 5500 주문 600만 개 중 인도 예상이 1% 수준이라는 보도. 엔비디아는 칩을 산 클라우드 파트너에도 중국 고객 제한 규칙을 적용해 공급자가 고객까지 고르는 구도다.</p>
+    <a class="src" href="https://forbes.com/sites/jonmarkman/2026-11-04/nvidia-tells-cloud-partners-to-sell-51-of-services-outside-china" target="_blank">Forbes ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI, 개발 도구 스타트업 '피에르' 인수…내부 보안 경고는 수년째</h3>
+    <p>코덱스 앱에 내장된 코드 저장·트리·diff 도구를 만든 회사을 품에 안았다. 한편 직원들이 임원 회의실 도청장치 발견 훨씬 전부터 보안 부실을 내부 경고해왔다는 증언도 보도됐다.</p>
+    <a class="src" href="https://streetinsider.com/Corporate+News/OpenAI+to+acquire+Pierre+Computer+Company+and+its+developer+tools/27287453.html" target="_blank">StreetInsider ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>현대제철, 생성형 AI 통합 플랫폼 '스틸-X' 가동…전사 AX 가속</h3>
+    <p>사내 문서와 데이터를 자산화해 통합 검색·분석과 각종 AI 서비스를 제공하는 플랫폼을 중심으로 전사 인공지능 전환에 속도를 낸다.</p>
+    <a class="src" href="https://biz.chosun.com/industry/company/2026-11-04/JIMJEPAOCBDCLNCSDQZIKJOU5I" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>카카오뱅크, 2028년까지 AI 기술에 2,700억원 투자</h3>
+    <p>데이터센터 운영과 기술 투자가 본격화하며 올해 비용 부담은 확대되지만, 2028년 이후 비용 절감 효과로 회수한다는 구상이다.</p>
+    <a class="src" href="https://newspim.com/news/view/20261104000553" target="_blank">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 반도체 '기판 대란'…수조원대 선점 경쟁에 웃는 삼성·LG</h3>
+    <p>첨단 패키지기판이 새 공급망 병목으로 부상했다. 인텔이 기판 물량 확보에 최대 8조원대 계약을 체결하는 등 부품 선점 경쟁이 치열해지면서 국내 기판 업계가 반사이익을 본다.</p>
+    <a class="src" href="https://joongang.co.kr/article/25475845" target="_blank">중앙일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성전자, AI 칩 수요 대응해 기흥캠퍼스 재편…2030년까지 20조 투입 예고</h3>
+    <p>반도체 사업의 출발지 기흥을 파운드리 중심으로 설계, 급증하는 AI 칩 주문을 소화할 첨단 생산라인을 국내에 추가한다.</p>
+    <a class="src" href="https://fnnews.com/news/202611042120579216" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>외국 기업 7곳, 한국 AI 데이터센터·반도체에 20억 달러 투자 신고</h3>
+    <p>AI 데이터센터·반도체·첨단소재·재생에너지 분야로의 투자로, 전체 신고액의 97%가 비수도권에 집중돼 AI 인프라의 지역 재편 신호로 읽힌다.</p>
+    <a class="src" href="https://aitimes.kr/news/articleView.html?idxno=42591" target="_blank">AI신문 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>국방부·산업부, 300억 투입 AI 군수지원 기술 개발…KAI도 293억 에이전트 착수</h3>
+    <p>군 장비의 고장 가능성을 예측하고 정비 시기와 부품 수요를 분석하는 기술에 양 부처가 공동 투자한다. 같은 자리에서 KAI는 무기체계 'RAM-C AI 에이전트' 개발 착수를 선언했다.</p>
+    <a class="src" href="https://shinailbo.co.kr/news/articleView.html?idxno=5079850" target="_blank">신아일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>지능정보사회진흥원·행안부, 공공부문 AI 서비스 지원사업 중간보고회</h3>
+    <p>올해 처음 추진된 공공부문 AI 서비스 지원사업의 진척을 관계기관과 함께 점검했다.</p>
+    <a class="src" href="https://nspna.com/country/?mode=view&newsid=834643" target="_blank">NSP나 ↗</a>
+  </div>
+  <div class="item">
+    <h3>산림청, 임업직불금 지급·심사에 AI 도입…24시간 챗봇</h3>
+    <p>전국 업무 담당자 170여 명 워크숍에서 디지털 시스템 활용 방안을 공유하며 직불금 업무에 AI를 전격 도입한다.</p>
+    <a class="src" href="https://businesskorea.co.kr/news/articleView.html?idxno=280458" target="_blank">비즈니스코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 국가 AI 전략 공유…반도체·AI 데이터센터·피지컬 AI 집중 육성</h3>
+    <p>혁신 생태계 구축과 산업·공공 분야 전환을 골자로 관계부처가 전략을 공유했다. 같은 날 기후에너지부도 산하기관 전자문서·배출량 조사 검증에 AI 활용을 시작했다.</p>
+    <a class="src" href="https://idsn.co.kr/news/view/1065603236395802" target="_blank">산업일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>참여연대 "파편 규제로는 AI 폐해 못 막아"…AI금지법 촉구</h3>
+    <p>인공지능기본법을 둘러싼 시민단체 비판이 거세지는 가운데, 국회 의원들과 함께 AI 금지·규제 입법을 촉구했다.</p>
+    <a class="src" href="https://newsclaim.co.kr/news/articleView.html?idxno=3081431" target="_blank">뉴스클레임 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>텐센트, 최강 모델 'HY4 프리뷰' 극저가로 공개</h3>
+    <p>오픈웨이트로 오픈AI·앤트로픽·딥시크·즈푸를 겨냥했다. 성능 대비 가격을 무기로 한 중국발 가격 파괴 라인의 최신 수다.</p>
+    <a class="src" href="https://propakistani.pk/2026-11-04/tencent-unveils-its-most-powerful-ai-model-at-extremely-low-cost/" target="_blank">ProPakistani ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국 메이퇀, 자영업자 특화 AI 모델 공개…1.6조 파라미터</h3>
+    <p>소상공인 경영 업무를 지원하기 위한 차세대 대형모델. 플랫폼 데이터와 결합한 수직 특화 모델 경쟁의 신호다.</p>
+    <a class="src" href="https://ajunews.com/view/20261104095702321" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"제미나이 4 카본, 앤트로픽 플래그십을 3분의 1 가격에 근접"</h3>
+    <p>센미애널리시스의 신규 요청형 벤치마크에서 구글 최신 모델이 앤트로픽 주력 모델에 근소한 차이로 뒤지면서 가격은 약 3분의 1로 집계됐다.</p>
+    <a class="src" href="https://benzinga.com/markets/tech/26/11/62873862/google-ai-cost" target="_blank">Benzinga ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽 '플래시프루브' 오픈소스 공개…'AI 스왑' 감지</h3>
+    <p>영지식증명으로 어떤 모델이 응답을 만들려번는지 암호학적으로 증명하는 기술. 가중치는 숨긴 채 출처만 검증해, 제공 모델을 슬쩍 바꾸는 행위를 잡아낼 수 있다.</p>
+    <a class="src" href="https://agentlocker.ai/news/anthropic-released-flashprove-an-open-source-system-using-ethereum-style-zero-knowledge-proofs-to-verify-which-ai-model-produced-a-response" target="_blank">에이전트로커 ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타, 뮤즈 스파크 업데이트로 AI 코딩 시장 진출</h3>
+    <p>앤트로픽·오픈AI 대비 "매우 공격적" 가격을 내세운 API 추격. 알렉산드르 왕이 주도하는 메타 AI 재건 노선의 첫 수익화 승부수다.</p>
+    <a class="src" href="https://petertheil.com/168281" target="_blank">피터 틸 블로그 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI가 미 중간선거의 핵심 쟁점으로 부상한 하루. 데이터센터 반발이 민주당 약진을 견인하며 미국발 인프라·규제 불확실성이 커진 반면, AMD의 97% 급증과 구글의 앤스로픽 임대 신용보강처럼 자금 흐름은 여전히 달렸다. 공급 쪽에서는 엔비디아가 중국 주문의 1%만 소화하며 고객까지 선별하는 파워를 과시. 국내는 철강·은행의 전사 AX와 국방·산림의 공공 AI 도입이 동시에 진행됐고, 모델 판은 텐센트·메이퇀의 저가 특화 모델과 '모델 출처 증명'이라는 새 신뢰 레이어가 달궜다.
+  </div>
+  <footer>생성: 2026-11-05 03:10 KST · 출처: 수집 자료 33건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

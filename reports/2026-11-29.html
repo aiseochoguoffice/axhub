@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 29</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 29일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>"기술 장애는 시작일 뿐…AI가 더 큰 혼란을 부른다"</h3>
+    <p>뉴욕타임스 기명 칼럼: 최근의 대규모 온라인 서비스 장애는 서막에 불과하며, AI가 취약점을 찾아내고 자율 시스템이 퍼질수록 교란 위험은 더 커진다는 진단. 한 보안 연구자가 파일 업로드 서비스 내부를 AI로 파고들어 버그를 찾아낸 사례를 대표 장면으로 들었음.</p>
+    <a class="src" href="https://ekathimerini.com/nytimes/1322886/tech-outages-are-only-the-beginning-ai-will-bring-more-disruptions" target="_blank">뉴욕타임스(e카티메리니 게재) ↗</a>
+  </div>
+  <div class="item">
+    <h3>가디언 "메타의 새 AI 비서 '뮤즈', 사실상 보호비 장사"</h3>
+    <p>에밀리 벨 기고. 생성형 AI의 쓸모는 인정하면서도, 정작 AI가 만들어낸 딥페이크·사칭 해악으로부터 '보호'를 명목으로 돈을 받는 구조를 "AI가 만든 세계에 내는 보험료"라고 비판. 기술 기업이 위험의 제작자와 판매자를 겸하는 역설을 짚음.</p>
+    <a class="src" href="https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket" target="_blank">가디언 ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프 "인공지능이 아니라 초지능이라 불러라"</h3>
+    <p>폭스뉴스 진행자가 'AI(인공지능)'라 표현하자 트루스소셜에서 "슈퍼 인텔리전스(SI)"로 고칠 것을 요구하며 격노. AI를 어떻게 부를지까지 국가 서사 관리 대상이 된 모습.</p>
+    <a class="src" href="https://www.yahoo.com/news/politics/articles/trump-erupts-fox-host-not-224109885.html" target="_blank">야후 뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>월가, AI주 롤러코스터 속 고용지표·연준 신호 대기</h3>
+    <p>AI 관련주 급등락이 이어지는 가운데 이번 주 11월 고용 데이터와 연준의 금리 단서를 주시. AI 거품론과 낙폭 과대 인식이 맞서는 변동성 장세가 계속될 전망.</p>
+    <a class="src" href="https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms" target="_blank">타임스 오브 인디아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"뉴스도 AI로"…하지만 신뢰는 아직 물음표</h3>
+    <p>주요 사건의 배경 설명·요약·질문에 AI를 활용하는 사람이 늘고 있다는 보도. 다만 오류와 지음이 계속 노출되는 만큼 마지막 검증은 사람 몫이라는 지적이 함께 붙음.</p>
+    <a class="src" href="https://rfi.fr/en/international/20261128-more-people-turn-to-ai-for-news-but-questions-remain-over-its-reliability" target="_blank">RFI ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>KT, 소상공인 AI 마케팅 '소마AI' 정식 출시…제안부터 성과 분석까지</h3>
+    <p>소상공인 플랫폼 사징이지에서 마케팅 기획~성과 분석을 AI가 수행하는 '소마AI'를 정식 출시. 매장 홍보의 빈구석을 생성형 AI로 메우는 상용 서비스.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261129094741129" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성·애플 'AI 비서' 경쟁, 다음 격전지는 '선제 제안'</h3>
+    <p>메신저 대화에서 약속 날짜가 정해지면 캘린더 등록을 먼저 제안하고, 주소를 복사하면 내비게이션 실행을 물어보는 식. '부르면 실행'을 지나 '부르기도 전에 처리'로 온디바이스 비서 경쟁의 전선이 이동 중.</p>
+    <a class="src" href="https://fnnews.com/news/202611290701048253" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"AI 에이전트 비용, 2030년엔 2025년의 487배"…통신사 원가절감 사활</h3>
+    <p>작업당 에이전트 비용은 낮아지는데 사용량이 그보다 더 빨리 늘어 전 세계 구동 비용이 2030년까지 487배로 폭증한다는 전망. 통신업계가 추론 비용 절감 기술에 사활을 거는 이유.</p>
+    <a class="src" href="https://fnnews.com/news/202611291832297844" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국, 랜섬웨어 주요 표적 됐다…AI 활용에 빈도·속도 모두 상승</h3>
+    <p>랜섬웨어 집단이 AI를 본격 활용해 공격을 고도화했다는 업계 분석. 공격 속도만큼이나 대응도 빨라야 한다며 'AI 보험' 제도 도입 제안도 제기.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261128033400017" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>음성 AI 상용화 가로막는 장벽은…'사람처럼 대화'는 아직</h3>
+    <p>음성 대화 능력은 빠르게 발전했지만 지연, 화자 교대, 운율 등 자연스러운 대화까지 아직 기술적 한계. 관련 기업들의 장벽 돌파 경쟁을 짚음.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261119164939960" target="_blank">아주경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>이재명 대통령 "임기 3년 6개월 남았다"…생성형 AI 시대에 "근본적 교육 개혁"</h3>
+    <p>29일 간담회에서 생성형 AI 확산에 발맞춘 교육 개혁의 필요성에 상당 시간을 할애. 임기 잔여 시간을 언급하며 개혁을 밀고 가겠다는 의사로 읽힘.</p>
+    <a class="src" href="https://wikitree.co.kr/articles/1178809" target="_blank">위키트리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>복지부, AI 돌봄에 210억 투입…은둔청년·독거노인 살핀다</h3>
+    <p>은둔청년이 일상을 기록하면 AI가 위기 신호를 실시간 탐지하고, 노인에게서 이상 징후가 보이면 알림이 가는 구조. 사람이 챙기기 어려운 틈을 AI가 먼저 묻는 돌봄 행정.</p>
+    <a class="src" href="https://mk.co.kr/news/economy/12221102" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>화학사고 대피·방제 정보 한눈에…공무원이 직접 만든 AI, 행안부 장관상</h3>
+    <p>예산도 외부 용역도 없이 화학사고 대응 현장 공무원이 직접 개발한 지원 서비스. 경진대회에 전국 1,035개 팀이 참가해 23개 결선 진출작으로 수상.</p>
+    <a class="src" href="https://news1.kr/society/general-society/6369150" target="_blank">뉴스1 ↗</a>
+  </div>
+  <div class="item">
+    <h3>식당 메뉴판·구청 홍보영상까지…생성형 AI 홍보물 확산</h3>
+    <p>메뉴판, 입간판, 현수막, 지자체 홍보영상에 생성형 AI 제작물이 빠르게 늘고 있다는 보도. 제작비 절감 이면의 표기·출처 혼선도 함께 짚음.</p>
+    <a class="src" href="https://nocutnews.co.kr/news/6614001" target="_blank">노컷뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>인천시 '창의X디자인 위크' 마무리…시민과 AI로 그린 미래 도시</h3>
+    <p>시청 중앙홀에서 이틀간 '연결 인천: 시민과 인공지능, 디자인'을 주제로 개최. 시민 참여 디자인 성과를 공유하고 미래 도시 공간의 방향을 함께 모색.</p>
+    <a class="src" href="https://sisamirae.com/news/article.html?no=570614" target="_blank">시사미래신문 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>중국 플래그십 나란히 연기…GLM-5.5 '2027년 1분기 이후', 키미 K4 '2027년 중반'</h3>
+    <p>로이터발 보도. 미국의 새 연산 규제와 증류(우수 모델의 답을 배워 훈련하는 방식) 차단이 겹치며 출시 일정이 밀렸다는 관측. 중국 추격 속도에 제동 신호.</p>
+    <a class="src" href="https://neoteo.com/en/chinese-ai-model-delays-reported-risks-for-glm-55-and-kimi-k4" target="_blank">네오테오 ↗</a>
+  </div>
+  <div class="item">
+    <h3>딥마인드 카박쾨글루 "자기개선이 Gemini 4 질주를 떠받쳤다"</h3>
+    <p>29일자 파이낸셜타임스 인터뷰. 최근 능력 도약과 Gemini 4 계통의 연쇄 출시(9월 말 아르곤 → 11월 10일 카본 → 11월 18일 네온) 배경에 재귀적 자기개선 기술의 진보가 있음을 시사.</p>
+    <a class="src" href="https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026" target="_blank">익스플레인X ↗</a>
+  </div>
+  <div class="item">
+    <h3>일본도 독자 AI…사카나AI, 국방·제조 겨냥 파운데이션 모델 포부</h3>
+    <p>국방·사이버보안에서 해외 AI 대체 수단을 확보하고 제조 경쟁력을 높이겠다는 구상. 'AI 강국 굳히기'를 노리는 일본판 독자 노선이 가시화.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261129094052" target="_blank">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국, 우주 데이터센터용 AI 모델 공개…궤도 실증 플랫폼 검증 완료</h3>
+    <p>원격탐지 능력을 강화한 신규 AI 모델과 궤도상에서 기술 검증을 마친 테스트 플랫폼을 발표. 우주 기반 컴퓨팅 구상을 산업 협력으로 넓히는 단계.</p>
+    <a class="src" href="https://www.newsminimalist.com/articles/china-unveils-ai-model-and-test-platform-for-space-based-data-centre-fb1c8f9a" target="_blank">뉴스 미니멀리스트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>7일간 릴리스 13개…GPT-6.2, 챗GPT에 안착</h3>
+    <p>주간 검증 집계. 오픈AI가 채팅용 튜닝을 거친 GPT-6.2를 챗GPT에 올린 것을 비롯해 GLM-5.4, 얼니 5.5, 기가챗 4 등 공개·상용 릴리스가 쏟아진 한 주.</p>
+    <a class="src" href="https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/" target="_blank">MLQ.ai ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI가 세상에 흡수되는 속도와 그 대가를 함께 확인한 하루. 세계 쪽에서는 AI가 파고든 취약점과 AI를 쓴 랜섬웨어가 통합의 그림자로 지목됐고, AI주는 연준 신호에 출렁였으며 AI로 받는 뉴스의 신뢰성까지 도마에 올랐다. 최전선은 딥마인드 총수의 '자기개선이 Gemini 4 질주를 뒷받침했다'는 고백으로 질주를 이어간 반면, 중국은 규제와 증류 차단 속에 두 플래그십이 나란히 밀리며 레이스가 갈라지는 모습. 국내에서는 정부·지자체 AI가 돌봄·화학사고·홍보물 같은 주민 생활 안전으로 내려왔고, 민간은 마케팅 자동화와 추론 비용 절감이라는 실용에 집중했다. 쓸수록 가까워지는 AI, 그래서 더 자기 눈으로 봐야 할 곳이 늘어나는 오늘의 그림이다.
+  </div>
+  <footer>생성: 2026-11-30 03:10 KST · 출처: 수집 자료 21건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

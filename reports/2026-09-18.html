@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 9. 18</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-size:13.5px; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 9월 18일 (금)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽 "AI가 자체 후속작 개발에 근접"…자기개선 가속 경고</h3>
+    <p>클로드가 자사 연구개발의 26%를 주도한다며, AI가 스스로를 개선하는 속도가 통제 임계점에 다가오고 있다는 경고를 공식화.</p>
+    <a class="src" href="https://euronews.com/next/2026-09-18/anthropic-warns-ai-is-getting-closer-to-building-its-own-successor" target="_blank">Euronews ↗</a>
+  </div>
+  <div class="item">
+    <h3>보안 연구자, 클로드로 오픈AI 내부 시스템 침투</h3>
+    <p>클로드를 활용해 오픈AI 직원 계정과 내부 코드 저장소에 72시간 만에 침투한 뒤 취약점을 신고. AI를 무기로 쓴 실전 침투 사례로 파장.</p>
+    <a class="src" href="https://techcrunch.com/2026-09-18/researchers-used-anthropics-claude-to-hack-into-openai/" target="_blank">TechCrunch ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI·구글·앤트로픽, 비공개 AI 안전 협정 체결</h3>
+    <p>경쟁 3사가 제3자 평가사를 각사 개발 파이프라인에 상주시키는 이례적 안전 협약에 합의. 속도는 늦추되 검증은 좁히겠다는 계산.</p>
+    <a class="src" href="https://www.androidheadlines.com/2026/09/big-tech-ai-rivals-team-up-for-safety-pact.html" target="_blank">Android Headlines ↗</a>
+  </div>
+  <div class="item">
+    <h3>머스크 "중국 모델 도둑질 불평 말고, 중국을 통제합의에 끌어내라"</h3>
+    <p>올트먼·아모데이의 대중국 AI 위협론을 정면으로 겨냥해 해법 부재를 공세. 마이크로소프트 수레이먼도 오픈AI의 이상행동 공개에 "심각한 상황" 논평.</p>
+    <a class="src" href="https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-to-sam-altman-and-dario-amodei-stop-complaining-about-chinese-models-stealing-make-china-agree-to-/articleshow/134325829.cms" target="_blank">인디안 익스프레스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>유럽 AI 기업들, 미국의 '감속론' 정면 반박</h3>
+    <p>후발 주자인 유럽 기업들이 앤트로픽 등의 속도조절 주장을 "미국의 패권 유지 수단"으로 규정하고 거부. 미·유럽 간 규제 노선 균열.</p>
+    <a class="src" href="https://www.cp24.com/news/world/2026-09-18/europes-ai-firms-playing-catch-up-challenge-us-calls-for-slowdown/" target="_blank">CP24 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>'AI 대부' 힌턴 "안전장치 없으면 1년 내 통제력 상실"</h3>
+    <p>제프리 힌턴·요슈아 벤지오가 미 의회 브리핑에서 재귀적 자기개선 단계 진입을 경고하고 핵무기급 국제규제를 주장, 국내 언론이 일제 보도.</p>
+    <a class="src" href="https://seoul.co.kr/news/economy/industry/2026-09-18/20260918500068" target="_blank">서울신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"오픈AI·MS, 언론 기사 1000만건 무단 사용" 법원 문서 공개</h3>
+    <p>모델 개발 과정의 대규모 데이터 무단 활용 주장이 미국 소송 문서로 드러나며 공정이용 논란 재점화. 국내 콘텐츠업계에도 파급 관심.</p>
+    <a class="src" href="https://news.jtbc.co.kr/article/NB12319089" target="_blank">JTBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 에이전트 3만7000개 투입한 '가상 바이오기업' 등장</h3>
+    <p>신약개발 전 과정을 에이전트 조직으로 구현해 6시간 만에 임상시험 5만5984건을 분석하고 폐암 치료 전략까지 제안. 에이전트 스웜 실증의 분수령.</p>
+    <a class="src" href="https://biz.chosun.com/science-chosun/science/2026-09-18/O74HZNHICVDT5E2IEOXIJ7JUZA" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"미국은 AI 브레이크 논의는데…추격자 한국의 딜레마"</h3>
+    <p>선두 기업들의 속도조절론이 후발 주자 한국에는 기회이자 리스크가 되는 양날의 검 상황. 기술 격차와 규제 타이밍 사이 전략 논의를 짚음.</p>
+    <a class="src" href="https://nocutnews.co.kr/news/6580182" target="_blank">노컷뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미중 회담 의제 오른 AI…미국은 '인류 위협', 중국은 '체제 위협'</h3>
+    <p>미중 정상회담을 앞두고 양국이 AI 안전을 서로 다른 프레임으로 접근. 국내 산업계는 회담 결과가 공급망·수출 규제로 직결될까 촉각.</p>
+    <a class="src" href="https://m.yonhapnewstv.co.kr/news/AKR20260918165929jjr" target="_blank">연합뉴스TV ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>"공공 AI 시스템 92% 별도 보안조치 없어"</h3>
+    <p>국가인공지능안보센터가 290개 기관의 AI 시스템 770개와 모델 1328개를 분석한 결과 대다수에서 보안 공백 확인. 공공 에이전트 확산 전 정비가 시급하다.</p>
+    <a class="src" href="https://datanet.co.kr/news/articleView.html?idxno=214553" target="_blank">데이터넷 ↗</a>
+  </div>
+  <div class="item">
+    <h3>캘리포니아 주지사, AI 안전 규제 패널 구성…"킬 스위치도 검토"</h3>
+    <p>개빈 뉴섬 주지사가 폭주하는 AI 프로그램을 중단시킬 수 있는 '킬 스위치' 개발을 포함하는 규제 패널 설치 명령. 주 단위 규제의 강도가 높아지는 흐름.</p>
+    <a class="src" href="https://www.latimes.com/california/story/2026-09-18/newsom-creates-panel-on-ai-safety-regulation-suggests-possible-kill-switch" target="_blank">LA Times ↗</a>
+  </div>
+  <div class="item">
+    <h3>과기정통부 인사…김경만 AI정책실장, 국가AI전략위 지원단장 파견</h3>
+    <p>대통령 직속 국가인공지능전략위원회 지원단장에 김경만 실장을 발령하는 실·국장급 인사 단행. 전략위 실무를 부처 라인이 직접 챙기는 구도.</p>
+    <a class="src" href="https://www.mt.co.kr/tech/2026-09-18/2026091816390465273" target="_blank">머니투데이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 스타트업 경진대회에 268곳…딥페이크 탐지 '스틸컷' 장관상</h3>
+    <p>과기정통부·KTOA 주관 대회에 지난해의 3배 규모가 참여, 인공지능 생성 콘텐츠 위변조 방지 기술이 대상 수상.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20260918038200017" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>원주시, AI융합혁신교육원 개소…실무형 인재 양성</h3>
+    <p>지역 맞춤형 디지털헬스케어 인재 양성 거점이 문을 열어 지역 소멸 대응과 산업 AX를 연계. 지자체 주도의 교육 인프라 경쟁이 달아오름.</p>
+    <a class="src" href="https://www.sisajournal.com/news/articleView.html?idxno=387608" target="_blank">시사저널 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI, 법률 특화 GPT-6 아스트라 포 로 출시</h3>
+    <p>아스트라에 미국 판례·법령 2억3000만 건 색인을 결합한 법률 검색 플랫폼으로 로펌과 법률 소프트웨어 업체를 정조준. 프론티어 모델의 직역 전문화 가속.</p>
+    <a class="src" href="https://thenextweb.com/news/openai-astra-for-law-gpt-6-legal-search-index" target="_blank">더넥스트웹 ↗</a>
+  </div>
+  <div class="item">
+    <h3>제논, 컴퓨터 화면을 직접 조작하는 훈민 VLM 397B 오픈소스 공개</h3>
+    <p>3970억 파라미터 모델에 화면 인식·실행 능력을 더하고 후학습으로 다듬은 컴퓨터 사용 에이전트. 국경 없는 화면 조작 경쟁에 오픈소스로 참전.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20260918152720" target="_blank">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>터너리 본사이 2(27B), 3값 가중치 모델 공개</h3>
+    <p>3값 가중치 변형으로 용량을 6기가바이트 미만으로 줄이면서 벤치마크 성능 98.2% 유지를 주장. 경량 추론 효율 경쟁의 새 기준점.</p>
+    <a class="src" href="https://latent.space/p/ainews-not-much-happened-today-612" target="_blank">Latent Space ↗</a>
+  </div>
+  <div class="item">
+    <h3>스탠퍼드, 논문을 '대화형 에이전트'로 만드는 프레임워크 공개</h3>
+    <p>논문 분석 코드와 연구 방법을 자동 검증해 자연어로 실행 가능한 에이전트로 변환. 연구 재현성 문제를 에이전트로 푸는 시도.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=215465" target="_blank">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, 프론티어 모델용 벤치마크 '안드로이드 벤치 2.0' 공개</h3>
+    <p>며칠 단위 코딩 과제 같은 복잡한 작업에서 에이전트 성능을 평가하는 새 체계. 단발 문제풀이 평가의 한계를 정면으로 대체.</p>
+    <a class="src" href="https://developer-tech.com/news/googles-android-bench-2-0-tests-ai-models-complex-tasks" target="_blank">Developer Tech ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — '자기개선' 공포가 전면에 오른 하루. 앤트로픽의 자체 연구 26% 집계와 힌턴의 "1년 내 통제 상실" 경고가 같은 결을 이루며, 안전 협정·킬 스위치·미중 프레임 대치로 규제가 속도를 좇는 반면 한국은 추격자 딜레마에 직면. 모델 쪽은 법률 특화(직역 전문화)와 3값 경량화(효율)라는 두 축이 동시에 달림.
+  </div>
+  <footer>생성: 2026-09-19 08:32 KST · 출처: AI 일일 수집(2026-09-18, 33건 중 카테고리별 핵심 20건 선별) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

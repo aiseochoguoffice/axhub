@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 10. 9</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 10월 9일 (금)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI 매출 쇼크…AI주 동반 급락</h3>
+    <p>9월 말 기준 연환산 매출이 500억달러로 시장 예상보다 200억달러(약 27조원) 적었다는 보도에 나스닥이 1.25% 하락. 엔비디아·오라클·코어위브 등인공지능 인프라주가 무더기로 미끄러지며 거품론이 재점화.</p>
+    <a class="src" href="https://cnbc.com/2026-10-08/open-ai-revenue-nvidia-oracle-coreweave.html" target="_blank">CNBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>"피할 수 없다"…AI 기업들, 6~12개월 내 재해적 사태 대비</h3>
+    <p>주요 인공지능 기업들이 자율 에이전트 오작동 등 최악 시나리오에 대비한 내부를 계획을 세우고 있다는 액시오스 보도. 오픈AI는 "필연이 아니라 다양한 상황에 대한 준비"라고 해명.</p>
+    <a class="src" href="https://timesofindia.indiatimes.com/world/us/inevitable-ai-companies-preparing-for-catastrophic-event-in-6-12-months-claims-report/articleshow/134836029.cms" target="_blank">Times of India ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI·앤트로픽, 트럼프 정부 관료 영입 경쟁</h3>
+    <p>프런티어 인공지능이 국가안보 사안으로 격상되면서 워싱턴 정치 경력을 갖춘 인재를 최고위직으로 끌어들이는 중. 행정부 출신 영입이 규제·계약전의 무기가 되는 판세.</p>
+    <a class="src" href="https://cnbc.com/2026-10-09/openai-anthropic-poach-trump-officials.html" target="_blank">CNBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>노벨상 과학자 존 점퍼, 딥마인드 떠나 앤트로픽행</h3>
+    <p>알파폴드로 노벨화학상을 받은 과학자의 이탈. 노암 샤지어의 오픈AI행에 이은 인재 전쟁 격화에 하사비스는 공개 축하로 대응. 구글 데이터센터 총괄도 앤트로픽으로 이적.</p>
+    <a class="src" href="https://www.hindustantimes.com/world-news/us-news/nobelwinning-ai-scientist-john-jumper-said-he-was-leaving-google-deepmind-for-anthropic-drawing-praise-from-google-ai-chief-demis-hassabis-101791450539598.html" target="_blank">Hindustan Times ↗</a>
+  </div>
+  <div class="item">
+    <h3>저커버그, 안전 우려 넘어서며 '뮤즈' 에이전트 강행</h3>
+    <p>수개월간 안전 우려로 미뤄온 메타의 인공지능 에이전트 앱 출시를 새 경쟁자에 밀려 전격 결단. 내부 의사결정 과정을 뉴욕타임스가 파헤쳤다.</p>
+    <a class="src" href="https://nytimes.com/2026-10-09/technology/inside-mark-zuckerbergs-decision-to-pull-the-trigger-on-metas-ai-agent.html" target="_blank">뉴욕타임스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>AI가 해킹 문턱 낮췄다…한국 은행·교회 잇단 공격</h3>
+    <p>한국 은행 9곳과 대형 교회 2곳이 인공지능 도구가 활용된 것으로 추정되는 사이버 공격을 조사 중. 일본 기업들도 피해 급증. NBC가 "AI가 사이버 범죄의 진입 장벽을 낮췄다"고 보도.</p>
+    <a class="src" href="https://www.nbcnews.com/world/asia/south-korea-japan-are-buffeted-hacks-ai-lowers-bar-cybercriminals-rcna602464" target="_blank">NBC News ↗</a>
+  </div>
+  <div class="item">
+    <h3>코어위브, 한국 공략 시동…데이터센터 협력·추론 사업 확대</h3>
+    <p>글로벌 인공지능 인프라 기업 코어위브가 국내 데이터센터 사업자들과 협력 방안을 논의하며 한국 시장 공략에 속도. 고성능 반도체 공급을 넘어 인공지능 추론 시장으로 영역 확장.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261009152305" target="_blank">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>포털, AI로 실시간 이슈 강화…검색 진화 경쟁</h3>
+    <p>네이버는 '숏텐츠' 키워드 제시, 다음은 실시간 트렌드 제공으로 인공지능 검색 차별화 승부. 순위 조작을 막는 장치도 함께 마련.</p>
+    <a class="src" href="https://mk.co.kr/news/it/12172380" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>최태원 "용인·광주 반도체 동시 착공 가능성"</h3>
+    <p>인공지능 확산으로 메모리 수요가 예상보다 급증하자 호남 클러스터 부지를 직접 방문. 전력·용수 인허가가 늦어지면 용인과 광주를 동시에 지을 수 있다는 방침.</p>
+    <a class="src" href="https://www.newspim.com/news/view/20261009000142" target="_blank">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>월드, 기업 인증시장 공략…딥페이크 탐지·AI 권한 확인</h3>
+    <p>인공지능이 쓴 상품 후기를 걸러내고 화면 속 회의 참석자의 실존을 확인하며, 인공지능 결제 시 카드 주인 허가까지 검증. 신원 인증 수요를 선점하겠다는 전략.</p>
+    <a class="src" href="https://bloomingbit.io/feed/news/121878" target="_blank">블로빙비트 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>국감서 '16조 프론티어 AI' 사업 송곳 검증</h3>
+    <p>약 16조원 규모로 거론된 프론티어 인공지능 사업이 국정감사에서 필요성과 추진 절차를 동시에 검증받음. 막대한 정부 출자의 결정 과정을 밝혀야 한다는 지적.</p>
+    <a class="src" href="https://www.bzeronews.com/news/articleView.html?idxno=823655" target="_blank">공뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>백악관 '제네시스 미션'에 11개사 24억달러 참여</h3>
+    <p>엔비디아 10억달러·AMD 5억달러·오픈AI 2억달러 등 기업들이 컴퓨팅 크레디트를 출연. 15개 이상 연방기관이 과학기술 난제 해결에 인공지능을 활용하는 국가 프로젝트.</p>
+    <a class="src" href="https://www.newsbytesapp.com/news/science/nvidia-openai-anthropic-pledge-2-4b-for-us-genesis-mission/story" target="_blank">NewsBytes ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프 AI 보좌관 "국민 우려 줄이는 게 백악관 목표"</h3>
+    <p>경제적 기회는 챙기면서 사이버 공격·일자리 감소·전기요금 상승에 대한 우려는 완화하겠다는 기조. '슈퍼지능' 정책의 온도 조절에 나섰다는 해석.</p>
+    <a class="src" href="https://washingtonpost.com/politics/2026-10-09/trump-ai-adviser-says-white-house-hopes-reduce-public-fears" target="_blank">워싱턴포스트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프, 머스크 등에 국가과학훈장…"슈퍼지능이 최대 열쇠"</h3>
+    <p>백악관 시상식에서 인공지능·양자·원전 분야 기술 인물들에게 훈장 수여. 행정부가 밀는 '슈퍼지능' 명칭과 과학 우대 기조를 재확인한 자리.</p>
+    <a class="src" href="https://www.nbcnews.com/tech/tech-news/trump-awards-musk-tech-titans-national-medals-science-rcna602104" target="_blank">NBC News ↗</a>
+  </div>
+  <div class="item">
+    <h3>안양시, 취임 100일…AI 행정 혁신 가속</h3>
+    <p>민선 9기 출범 100일을 맞은 안양시가 기업 유치·KTX 연장 등 시정 과제를 구체화하며 인공지능 행정을 미래 성장동력으로 추진.</p>
+    <a class="src" href="https://www.newssunday.co.kr/news/view.php?no=254421" target="_blank">선데이뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>오픈AI 'GPT-6.1 솔 울트라패스트' API 개방</h3>
+    <p>10월 8일 모든 API 사용자 대상으로 공개. 백만 토큰당 12달러·60달러로 표준형의 6배 가격·속도 노선을 표방한 초고속 라인.</p>
+    <a class="src" href="https://orcarouter.ai/ko/blog/daily-ai-brief-oct-9-gpt-6-1-sol-ultrafast" target="_blank">오카라우터 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 '제미나이 에이전트', 클로드 모델까지 개방</h3>
+    <p>기업용 만능 에이전트 선택지에 클로드 오퍼스 5·소넷 5.5가 제미나이 4 아곤과 나란히 등장. 자사 모델 고수가 아닌 혼합 개방이라는 파격의 프라이빗 프리뷰.</p>
+    <a class="src" href="https://progressiverobot.com/2026-10-08/gemini-business-claude-models-gemini-agent" target="_blank">Progressive Robot ↗</a>
+  </div>
+  <div class="item">
+    <h3>제미나이 4 아곤, 아레나 리더보드 1위…출시는 아직</h3>
+    <p>9월 30일 발표 후 일반 공개 전인데도 텍스트 리더보드 선두. 베팅 시장에선 '10월 말 최고 모델'로 구글 우세, 벤치마크별 평가는 엇갈려 '선전론 vs 실체론' 논쟁.</p>
+    <a class="src" href="https://www.benzinga.com/markets/prediction-markets/26/10/62274917/google-could-eat-openais-lunch-warns-cal-newport" target="_blank">벤징가 ↗</a>
+  </div>
+  <div class="item">
+    <h3>모델 라운드업: 클로드 하이쿠 5.5·소넷 5.5, 미스트랄 라지 4</h3>
+    <p>최근 몰려온 신모델 묶음 정리. 소형·저가 경쟁(하이쿠 5.5), 성능 균형(소넷 5.5), 오픈웨이트 기함(미스트랄 라지 4)으로 축이 나뉜 가격·속도 전쟁 국면.</p>
+    <a class="src" href="https://cnet.com/tech/services-and-software/anthropic-google-and-mistral-unveil-their-latest-ai-models-for-claude-sonnet-haiku-and-gemini" target="_blank">CNET ↗</a>
+  </div>
+  <div class="item">
+    <h3>'클로드 모션' 등 최신 기능 흐름 한눈에</h3>
+    <p>지크이가젯스 정리: 제미나이 4 아곤, GPT-6.1 울트라패스트, 클로드 모션, 파블 5.5, 스텝 파이브까지 이번 주 공개된 기능과 포지셔닝 비교.</p>
+    <a class="src" href="https://www.geeky-gadgets.com/gemini-argon/" target="_blank">Geeky Gadgets ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 오픈AI 매출 충격이 월가를 흔든 하루. 기대 대비 27조원 적은 실적에 거품론이 재점화됐고, 판은 인재 전쟁(점퍼 이적)과 워싱턴 로비 경쟁으로요동. 국내는 AI 해킹의 국제 보도와 코어위브 상륙으로 '인프라·보안'이 화두, 모델 판은 초고속 유료 라인(6.1 솔)과 혼합 개방 에이전트(제미나이+클로드)가 새 축을 만들었다.
+  </div>
+  <footer>생성: 2026-10-10 03:05 KST · 출처: 수집 자료 22건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

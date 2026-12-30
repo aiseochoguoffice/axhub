@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 1</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 12월 1일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>앤트로픽 "AI가 격자 암호의 14년 난제를 풀었다"…양자 내성 암호 이론적 약점 공개</h3>
+    <p>비공개 클로드 모델이 양자컴퓨터 대비 암호 체계의 수학 기반을 흔드는 이론적 지름길을 발견했다고 발표하자 '인터넷이 녹는다'는 공포가 확산. 다만 독립 검토에 나선 암호학자들은 "실전 위협은 아니다"라고 선을 그었고, MIT 테크놀로지 리뷰도 "사실 아직은 괜찮다"로 정리.</p>
+    <a class="src" href="https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers" target="_blank">가디언 ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트로픽, 개발 6주 중단…오픈AI도 '초지능 상한' 제안, 나란히 브레이크</h3>
+    <p>앤트로픽은 암호 돌파를 계기로 차세대 모델 사전학습을 1월로 미루고 오픈AI·구글에 동참을 촉구했다. 오픈AI는 챗GPT 공개 4주년(주간 활성 12억)에 "인간 통제를 벗어나는 초지능은 만들지 않겠다"며 안전성 입증 후 다음 단계로 가는 능력 상한 원칙을 제시. 영국 정부는 재귀적 자기개선에 대한 국제 공동대응을 추진.</p>
+    <a class="src" href="https://www.euronews.com/2026-12-01/openai-and-anthropic-call-for-limits-on-super-intelligent-ai" target="_blank">유로뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글·앤트로픽 AI, 시큐어부트를 우회하는 18년 된 UEFI 결함을 독립 발견</h3>
+    <p>두 회사의 AI 모델이 서로 독립적으로 18년간 숨어 있던 치명적 펌웨어 취약점을 찾아냈고 펌웨어 업데이트가 배포 중이다. 암호 난제에 이어 AI 자율 취약점 발견이 보안 산업의 전제조건을 바꾸는 중.</p>
+    <a class="src" href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html" target="_blank">더해커뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>트럼프, 엔비디아 지분 정부 취득 '진지하게 검토'…젠슨 황은 의회 출석</h3>
+    <p>인텔 지분 10% 확보에 이어 AI 칩 패권 기업 엔비디아에도 정부 지분 투입이 검토되고 있다는 보도. 같은 날 젠슨 황은 미 의회에 출석해 '중국 AI칩 우회수출' 의혹과 스파이 연계 의혹을 부인했다.</p>
+    <a class="src" href="https://fnnews.com/news/202612020156459161" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>오픈AI, 기업가치 낮춰도 200억달러 투자 유치 난항…'앤트로픽 IPO 여파'</h3>
+    <p>앤트로픽 IPO가 시장 기대보다 낮은 기업가치로 진행되며 AI 대형 투자 심리가 급격히 냉각. 목표액까지 낮췄던 오픈AI가 최대 피해자라는 평가가 나오는 한편, 아모데이는 AI 핫라인 지지와 대중 반도체 규제 강화를 함께 주장해 논란.</p>
+    <a class="src" href="https://aitimes.com/news/articleView.html?idxno=218001" target="_blank">AI타임스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>크래프톤, AI 신사업에 5,270억원 투자…음성 AI '브이몬스터'도 품에</h3>
+    <p>AI 퍼스트 전환 선언 이후 독자 AI 모델·피지컬 AI로 영역을 넓히는 크래프톤이 기업용 음성 AI 스타트업 투자 등 대규모 자금 투입으로 속도를 낸다. 게임회사의 AI 기업으로의 변신 실험.</p>
+    <a class="src" href="https://www.ajunews.com/view/20261201162311745" target="_blank">아주경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글·서울시향 손잡고 AI 음악 창작…12일 '서울의 고요한 밤' 세계 초연</h3>
+    <p>AI 기술과 전문 음악가의 창작 역량을 결합해 새로운 제작 방식을 모색하는 협력. 시민이 AI 기반 예술 창작을 직접 체험하는 생태계로 확장하는 실험 무대가 마련됐다.</p>
+    <a class="src" href="https://startupn.kr/news/articleView.html?idxno=60847" target="_blank">스타트업엔 ↗</a>
+  </div>
+  <div class="item">
+    <h3>공대생이 문학상 대상…숭실대 'AI 융합' 실험 통했나</h3>
+    <p>AI를 활용해 문학 작품을 쓰는 공모전에서 공과대학 학생이 대상을 차지. 'AI 음원 1위'로 달아오른 창작 논쟁이 문학과 공학의 경계까지 흔드는 모습.</p>
+    <a class="src" href="https://fnnews.com/news/202612011654065477" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'AI 커닝' 잡는 무선통신 탐지 기술…수능·자격시험 전면전 예고</h3>
+    <p>초소형 카메라와 AI를 결합한 시험 부정행위가 늘자, 무선 신호를 실시간 탐지·차단하는 기술이 개발돼 대학 논술시험에서 의심 신호를 잡아냈다. 시험장 보안의 새로운 축.</p>
+    <a class="src" href="https://biz.chosun.com/it-science/ict/2026-12-01/FMN7BEHZEVF3BPWJJIDQ77COJI" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>청와대, 등산화 연출론 반박…생성형 AI가 만들어 퍼진 허위 주장</h3>
+    <p>SNS에서 생성형 AI 답변을 근거로 '2018년 제품'이라는 주장이 퍼지자 청와대가 라벨 사진을 공개하며 공식 반박. AI 할루시네이션이 정치 논란을 증폭시키는 실례로 기록될 사건.</p>
+    <a class="src" href="https://news.jkn.co.kr/post/1138548" target="_blank">재경일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>'모두의 AI' 15일 출시…해외 유료 AI 90% 성능을 전 국민 무료</h3>
+    <p>국산 모델 기반 대국민 AI 서비스가 국무회의 보고와 함께 출시일을 확정했다. 공공·복지·쇼핑·교육·의료·부동산 등 46개 공공 서비스와 연계해 외산 의존을 낮추는 'AI 기본사회'의 첫 발.</p>
+    <a class="src" href="https://hani.co.kr/arti/politics/bluehouse/1289984.html" target="_blank">한겨레 ↗</a>
+  </div>
+  <div class="item">
+    <h3>이재명 대통령 "데이터 배당"…AI가 만드는 데이터의 대가 지급 제안</h3>
+    <p>국민이 AI를 이용하며 생산하는 데이터의 기여자에게 대가를 지급하는 구안을 제시하며 "정부 재정으로 하는 것이고 무료는 아니다"라고 전제. 이용 바우처 도입과 함께 데이터 경제의 배분 원칙 논의로 비화.</p>
+    <a class="src" href="https://khan.co.kr/article/202612012035025" target="_blank">경향신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>금융위, AI 산업·인프라에 매년 10조원 이상…망분리 규제도 완화</h3>
+    <p>국민성장펀드 5대 핵심대상에 AI를 올려 내년부터 연 10조원 이상을 공급하고, 금융권 AI 활용의 걸림돌이던 망분리·개인신용정보 규제를 손질. 자금과 규제를 함께 푸는 금융 AX 청사진.</p>
+    <a class="src" href="https://biz.chosun.com/stock/finance/2026-12-01/LUDJUA2AHJBTBPSAXJOD52OUEU" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>AI 에이전트가 결제·이체·상품 가입까지…금융위, 내년 실증 추진</h3>
+    <p>어제 '이용자보호법 필요' 논의가 나온 지 하루 만에, 정부가 에이전트의 지급·이체·금융상품 가입을 허용하는 제도 개선과 실증에 착수. 대리 실행형 금융의 합법 트랙이 열리나.</p>
+    <a class="src" href="https://fnnews.com/news/202612011834372705" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중기부 '소상공인 AI 도우미' 2일 시범…'○○동 상권 어때' 물으면 즉시 답변</h3>
+    <p>지원사업·상권·통계 정보를 대화형으로 안내하는 AI를 정부 관리 데이터 기반으로 구축해 시범 운영에 들어갔다. 같은 날 정부는 2030년까지 5조원 이상으로 중기 제조 AI 전환(1%→10%) 지원도 발표.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261201079600030" target="_blank">연합뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>아마존, 오픈웨이트 1조 파라미터 '에르고' 공개…딥시크·큐원 대항마 자처</h3>
+    <p>중국이 주도한 오픈웨이트 시장에 '미국 1위'를 표방한 1조 파라미터 모델로 출사표. SRAM을 결합한 자체 칩 '트레이니엄3SR'로 답변 속도를 높여 칩-모델 수직계열화를 내세움.</p>
+    <a class="src" href="https://biz.chosun.com/it-science/ict/2026-12-02/C2KQ5PNKTFBHJAD727SSCO3MPM" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아, 오픈웨이트 '네모트론 4' 시리즈 발표…네이버도 개발 참여</h3>
+    <p>GTC 워싱턴에서 멀티모달 오픈 모델 시리즈를 공개, 첫 모델 '슈퍼'는 2027년 초 출시 예정. 문서 분류·모델 선택용 80억 파라미터 선택형 모델은 12월 중순 배포를 예고했고 스페이스X와 우주 컴퓨팅 협력도 발표.</p>
+    <a class="src" href="https://www.tokenpost.kr/news/ai/447183" target="_blank">토큰포스트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 '제미나이 4 네온' 반등…오픈라우터 지출, 올해 처음 앤트로픽 추월</h3>
+    <p>11월 29일 개발자 지출이 구글 모델 합산에서 앤트로픽을 넘어서며 체감의 무게추가 이동 중. 두 프런티어 랩이 브레이크를 밟는 사이 구글은 속도·가격으로 파고드는 구도다.</p>
+    <a class="src" href="https://analyticsindiamag.com/ai-trends/gemini-neon-wins-over-developers-as-claude-comes-under-fire" target="_blank">애널리틱스인디아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>샤오미, 픽셀 단위 공간 인식 40억 파라미터 모델 '렌즈 제로' 공개</h3>
+    <p>이미지 속 물체의 위치와 윤곽을 픽셀 단위로 표시하는 소형 멀티모달 모델. 거대화 일변도 속에서 '작지만 정밀한 공간 이해'라는 다른 승부수를 던짐.</p>
+    <a class="src" href="https://www.aitimes.com/news/articleView.html?idxno=217991" target="_blank">AI타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글 딥마인드·몰레큘원, AI가 설계한 새 화학 공정을 31일 만에 실험 검증</h3>
+    <p>AI가 반응 설계부터 실험 프로토콜 작성까지 지원해 신공정 창출을 한 달여로 압축. 같은 주에 AWS는 AI 코드로 1분 만에 앱을 내놓는 '앰플리파이'를 공개하며 'AI가 만드는 실무 결과물'이 실용 영역으로 내려오는 중.</p>
+    <a class="src" href="https://digitaltoday.co.kr/news/articleView.html?idxno=719614" target="_blank">디지털투데이 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI가 스스로의 토대를 뚫고, 스스로에게 브레이크를 건 하루. 앤트로픽은 AI로 167년 수학 난제를 '몸풀기'로 풀더니 양자 내성 암호의 이론적 약점까지 건드렸고, 공포가 번지자 개발을 6주 멈추는 자율 브레이크를 밟았다. 오픈AI도 챗GPT 4주년에 '초지능 상한'을 제안하며 같은 방향을 가리켰고 영국은 국제 공동대응을 꺼냈다. 속도를 멈추지 않는 쪽의 반격도 뚜렷해서 아마존은 1조 파라미터 오픈웨이트 '에르고'를, 엔비디아는 '네모트론 4'(네이버 참여)를 내놓았고 제미나이 네온은 개발자 지출 1위로 반등했다. 국내에서는 '모두의 AI' 15일 출시와 대통령 '데이터 배당' 제안, 금융 당국의 10조원 지원·망분리 완화·에이전트 결제 실증이 한꺼번에 나오며 공공 영역이 가장 적극적이었다. AI가 여는 구멍과 AI가 조이는 나사가 같은 방향을 향하고 있다는 것을, 오늘 하루가 가장 선명하게 보여줬다.
+  </div>
+  <footer>생성: 2026-12-02 03:20 KST · 출처: 수집 자료 35건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

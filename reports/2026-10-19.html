@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 10. 19</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 10월 19일 (월)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>중국 성장률 재가속…AI 수출 붐이 내수 부진 상쇄</h3>
+    <p>3분기 성장률이 3년 만의 최저치에서 반등. AI 붐에 힘입은 반도체·장비 수출이 둔화된 내수를 대신 끌어올리는 구도가 뚜렷해졌다.</p>
+    <a class="src" href="https://www.bbc.com/news/articles/cm5yn098xz8lo" target="_blank">BBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 국토안보부, 연방 시스템서 '딥시크 전면 제거' 지시</h3>
+    <p>연방 민간기관 IT 시스템에서 중국 딥시크 제품과 이를 활용한 제3자 서비스를 모두 빼라는 지시가 19일(현지시간) 떨어졌다. 민감정보 이전 우려가 근거.</p>
+    <a class="src" href="https://newspim.com/news/view/20261019000087" target="_blank">뉴스핌 ↗</a>
+  </div>
+  <div class="item">
+    <h3>FT "10조 달러 쏟는다더니…미 AI 데이터센터 47곳 제동"</h3>
+    <p>미국에서 최소 47개 데이터센터 사업이 지연·철회·제동 상태. 계획된 사업 중 실제 실현 가능성은 35% 수준이라는 분석이 나왔다.</p>
+    <a class="src" href="https://hankyung.com/article/202610199761g" target="_blank">한국경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>WSJ "AI 과잉투자, 철도·인터넷의 역사 되풀이될 수 있다"</h3>
+    <p>미 AI 인프라 투자가 2032년까지 10조 달러에 달할 전망. 대규모 투자 후 기대 수익을 못 거둔 역사가 반복될 수 있다며 '투자해도, 멈춰도 위험한' 딜레마를 짚었다.</p>
+    <a class="src" href="https://fnnews.com/news/202610190510394204" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>나스닥 반등, 'AI 트레이드' 회복…코어위브엔 골드만 매수 추천</h3>
+    <p>급락 후 저가 매수로 반도체 지수 3.5%, 나스닥100 1.9% 상승. 다만 코어위브 채권의 정크 등급 근접 등 AI 차입 구조의 취약성은 여전한 리스크.</p>
+    <a class="src" href="https://www.bloomberg.com/news/articles/2026-10-18/stock-market-today-dow-s-p-live-updates" target="_blank">블룸버그 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>339조 국부펀드 KIC, 사내 AI 핵심 모델이 중국산</h3>
+    <p>문서 요약·번역은 물론 내부 자료 검색과 국회 답변까지 중국산 모델로 처리한 것으로 드러났다. 미 수출통제 대상 기관 모델을 쓴 이용자도 확인돼 보안 의식 논란이 커지고 있다.</p>
+    <a class="src" href="https://mk.co.kr/news/economy/12179264" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'말 안 하는 AI' 열풍…초저가·고속 '판단'으로 판 흔든다</h3>
+    <p>답을 만들어 말하지 않고 스팸 분류·우선순위 추리기 같은 판단만 수행하는 의사결정 AI를 미국 기업들이 잇따라 도입 중이다. 값싸고 빠른 이 모델을 국내 기업도 주시하고 있다.</p>
+    <a class="src" href="https://chosun.com/economy/tech_it/2026-10-19/YDI6BOLLDBAGXCMNB4L7A7B4QM" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"AI면 몸값 뛰던 시대 끝나나"…韓 AI 기업 상장 셈법 복잡</h3>
+    <p>오픈AI·앤트로픽의 기업공개를 앞둔 글로벌 기업가치 재평가 움직임이 국내 AI 기업들의 상장 전략에도 부담으로 작용하는 분위기다.</p>
+    <a class="src" href="https://fnnews.com/news/202610181206577818" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>머스크 "삼전·SK하이닉스 너무 비싸다"…中 메모리 활용 언급</h3>
+    <p>AI 급성장으로 메모리 공급 부족이 깊어지자 머스크 등 글로벌 빅테크 수장들이 중국산 반도체 활용 가능성을 공개적으로 거론하기 시작했다.</p>
+    <a class="src" href="https://www.wikitree.co.kr/articles/1167413" target="_blank">위키트리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>고팍스 계정 유출…AI 해킹 위협에 거래소 보안 시험대</h3>
+    <p>9개 계정 정보 유출 정황이 확인됐다. 주요 거래소는 공격 IP 차단과 실시간 모니터링에 더해 AI 기반 탐지·대응 자동화 강화에 나섰다.</p>
+    <a class="src" href="https://www.blockmedia.co.kr/archives/1153222" target="_blank">블록미디어 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 공공 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>행안부 '국정ON' 시범 운영…국회·국무회의 발언을 AI가 알림</h3>
+    <p>관심 있는 정책이나 기관이 언급되면 카카오톡으로 알림과 함께 발언 내용을 요약해 전달하는 AI 기반 국정 알림 서비스. 행안부 주무관이 직접 만든 도구에서 출발했다.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261019057300530" target="_blank">연합뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'AI 정부 실험실', 내년 6천 명 규모로 확대</h3>
+    <p>공무원이 행정 현장의 문제를 직접 AI로 해결하도록 돕는 실험실 프로그램의 참여 인원을 내년 6천 명 수준으로 늘리는 방안을 정부가 추진한다.</p>
+    <a class="src" href="https://news.jtbc.co.kr/article/NB12323599" target="_blank">JTBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>지방정부 AI 도입 길잡이 나왔다…지역정보개발원 AX 가이드 배포</h3>
+    <p>행정·민원, 재난·안전, 지역산업 등 5대 분야별 AI 서비스 유형과 도입 절차 담은 가이드를 전국 지방정부에 배포. 개별 사업이 아닌 종합 행정혁신 관점으로 설계했다.</p>
+    <a class="src" href="https://view.asiae.co.kr/article/2026101909251889154" target="_blank">아시아경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 제조 AI 상용화에 1,242억 원 투입…48개 과제 지원</h3>
+    <p>중소벤처기업부가 제조 현장의 화재·작업자 충돌 감지와 설비 이상 분석 등 AI 응용제품의 신속 상용화 과제를 본격 지원한다.</p>
+    <a class="src" href="https://m.sedaily.com/article/20103145" target="_blank">서울경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>이재명 대통령 "AI는 전 인류의 공공재"…세계은행 총재 접견</h3>
+    <p>아제이 방가 세계은행그룹 총재를 만나 AI·에너지 분야 협력을 논의하고, 개도국의 AI 역량 확대 필요성을 강조했다.</p>
+    <a class="src" href="https://biz.heraldcorp.com/article/10907104" target="_blank">헤럴드경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>미니맥스 'M3.1 Flash' 정식 출시…입력 100만 토큰에 0.15달러</h3>
+    <p>4,280억 파라미터 희소 혼합전문가(활성 230억)·100만 컨텍스트의 코딩·에이전트 모델. 리더보드를 휩쓴 정체불명 모델 '스페이스 버니'가 이 모델의 이전 빌드로 확인됐고, 가중치는 23일 공개 예고.</p>
+    <a class="src" href="https://www.marktechpost.com/2026-10-19/minimax-m3-1-flash-release/" target="_blank">마크테크포스트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>딥시크 V4.1-플래시-1017, MIT 라이선스 오픈웨이트 공개</h3>
+    <p>총 5,520억 파라미터에 입력 활성 80억·출력 160억의 초절약 구조. 100만 컨텍스트에 라이브 웹 서치·페치 기능을 더했고 허깅페이스에 공개됐다.</p>
+    <a class="src" href="https://llmgateway.io/timeline" target="_blank">LLM 게이트웨이 ↗</a>
+  </div>
+  <div class="item">
+    <h3>더블AI, '코드 실행 모델(CEM)' 신개념 발표</h3>
+    <p>지능을 코드와 실리콘 사이에 두는 새 모델 카테고리. 코딩 에이전트가 사용자를 대행한다면 CEM은 하드웨어를 대행하는 역할이라는 구상이다.</p>
+    <a class="src" href="https://finance.yahoo.com/technology/ai/articles/doubleai-unveils-first-ai-lives-130000566.html" target="_blank">야후 재무 ↗</a>
+  </div>
+  <div class="item">
+    <h3>미스트랄, 시계열 파운데이션 모델 '타임스트랄' 공개</h3>
+    <p>500만~2억900만 파라미터급 경량 패밀리로 예측·이상 감지를 겨냥. 파운데이션 모델 경쟁이 언어·이미지를 넘어 시계열 데이터로 확장되고 있다.</p>
+    <a class="src" href="https://matthewwilliamson657973.substack.com/p/the-brief-october-19-2026" target="_blank">더 브리핑 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI를 향한 시선이 '기술'에서 '장부'로 옮겨간 하루. FT의 데이터센터 47건 제동 집계와 WSJ의 과잉투자 경고, 차입 구조 취약성 지적이 하루에 몰렸고, 중국은 AI 수출로 성장률을 방어하며 온도 차를 드러냈다. 정부 쪽에서는 미국의 딥시크 퇴출과 한국의 'AI 정부 실험실' 확대가 같은 방향의 두 얼굴. 모델 판은 미니맥스·딥시크의 저가 오픈웨이트 경쟁이 식을 줄 모른다.
+  </div>
+  <footer>생성: 2026-10-20 03:10 KST · 출처: 수집 자료 26건 중 카테고리별 핵심 선별(19건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

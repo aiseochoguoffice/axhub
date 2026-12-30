@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 15</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 15일 (일)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>베선트 미 재무 "엔비디아 대수술 필요…외부 최고경영자 데려와라"</h3>
+    <p>젠슨 황 사임 직후 스콧 베선트 재무장관이 이사회에 외부 최고경영자 영입을 공개 요구했다. 대중 칩 유출 의혹 국면에서 행정부가 엔비디아 경영진 교체까지 입에 올린 것.</p>
+    <a class="src" href="https://cnbc.com/2026-11-15/bessent-nvidia-ceo-lutnick-megaspeed.html" target="_blank">시엔비씨 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"젠슨 황을 돌려놔라" 청원 24시간 만에 12만명, 머스크도 서명</h3>
+    <p>황 복귀를 요구하는 공개 서한에 머스크와 앤드리슨 등 거물들이 가세했다. "소명 기회 없이 쫓겨났다"는 옹호 진영과 권력 남용을 지적하는 여성 창업자들의 비판이 정면 충돌.</p>
+    <a class="src" href="https://hankyung.com/article/202611156861i" target="_blank">한국경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔트로픽 기업공개, 침체의 AI 주식 판을 뒤흔들 승부수</h3>
+    <p>19일 상장을 앞둔 엔트로픽에 약 6배 초과청약이 제기됐다는 보도. 데이터센터 한 기와에 300억 달러가 드는 시대에 자금조달 능력이 곧 전력이라는 업계의 계산이 걸린 이벤트.</p>
+    <a class="src" href="https://cnbc.com/2026-11-15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html" target="_blank">시엔비씨 ↗</a>
+  </div>
+  <div class="item">
+    <h3>비영리 4곳, 5개 AI 연구소에 "최강 모델 개발을 멈춰라" 소송</h3>
+    <p>샌프란시스코 법원에 엔트로픽·오픈에이아이·구글·메타·스페이스엑스의 현재 이상 시스템 구축 금지를 청구한 63쪽 소장. 원고들은 "진짜 동결엔 정부 검사가 필요하다"고 주장.</p>
+    <a class="src" href="https://decrypt.co/383270/openai-anthropic-google-ai-giants-lawsuit-development-freeze" target="_blank">디크립트 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'AI 곡괭이' 종목들 휘청…데이터센터 관련주 5천600조원 증발</h3>
+    <p>AI 붐을 타고 급등했던 인프라 대장주들에서 대규모 시가총액이 증발했다. 캐터필러·오클로 급락 등 '곡괭이와 삽' 투자 열풍에 균열이 가시화되는 신호.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261115040400009" target="_blank">연합뉴스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>세무사 수석 "챗GPT로 시험 봤다" 자백·자수</h3>
+    <p>초소형 카메라와 생성형 AI로 부정행위를 한 올해 세무사 수석 합격자가 혐의를 인정하고 경찰에 자수했다. 챗GPT 부정행자에 벌금 300만원이 내려진 해외 선례도 함께 회자.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000346502" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>산업인력공단 "고소하고 합격 취소 추진"…회계사 시험으로도 불똥</h3>
+    <p>부정행위 적발된 세무사 합격자의 취소 절차를 공식화한 한편, 회계사 1차 시험에서도 유사한 커닝 자백이 나오면서 금융당국까지 조사 범위가 번지는 중이다.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000346500" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>KAIST, 입술만 보고 무슨 말인지 읽는 AI 개발</h3>
+    <p>소리 없이 화자의 입술 움직임만으로 발화를 문자로 바꾸는 기술. 시끄러운 현장과 보조공학, 국방 영역까지 활용 폭이 넓은 무성 음성 인식의 진전.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000346477" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"미국 AI 투자 열풍, 2028년 꺾일 수 있다…반도체 수출 충격 대비를"</h3>
+    <p>빅테크의 AI 투자 증가세가 꺾이는 전환점이 2028년으로 지목됐다. 대미 AI 의존도가 높은 한국 반도체 수출이 정격 타격을 받을 수 있다는 경고.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000346462" target="_blank">에스비에스 비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>11만원짜리 장비에 뚫린 국가시험…AI에 초토화된 시험장</h3>
+    <p>초소형 카메라와 무선 송신기 조합의 저가 장비가 감독관 두 명을 동시에 속였다. 고가 차단 장비 없는 국가자격시험의 구조적 허점이 이번 사건으로 적나라하게 드러났다.</p>
+    <a class="src" href="https://mk.co.kr/news/it/12209436" target="_blank">매일경제 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>청와대, 전수조사 카드 빼들었다…수능 D-4 '열화상 카메라' 주문</h3>
+    <p>정책실장 주재 긴급대책회의에서 전체 국가자격시험의 AI 활용 의심사례 전수조사를 결정. 조직적 부정행위는 전담팀 수사로 전환하고, 수능엔 열감지 카메라 활용을 지시했다.</p>
+    <a class="src" href="https://khan.co.kr/article/202611151702021" target="_blank">경향신문 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부 "연내 방지책 마련"…전파탐지기·전담 감독위원 확대</h3>
+    <p>고용노동부·산업인력공단 합동 태스크포스를 꾸려 시험장 감독 기준을 손질한다. 세무사 수석에겐 합격 취소와 5년 응시 제한을 동시에 추진.</p>
+    <a class="src" href="https://biz.chosun.com/policy/policy_sub/2026-11-15/FPZZ7DWL7RCQNDXGVDH2JW4Y74" target="_blank">조선비즈 ↗</a>
+  </div>
+  <div class="item">
+    <h3>전국민 무료 '모두의 AI' 12월 출시…공공데이터 접근 기준은 숙제</h3>
+    <p>과기정통부 지원 아래 에스케이텔레콤·케이티·카카오가 주도하는 국민 AI 비서의 공식 출시가 예고됐다. 개인 정보와 공공데이터 접근 권한 기준 정비가 관건.</p>
+    <a class="src" href="https://fnnews.com/news/202611151918122241" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>외부 용역 없이 AI 시스템 개발…경기도의 행정 혁신 실험</h3>
+    <p>수억 원대 정보기술 용역에 의존하던 관행을 깨고 실무 공무원이 AI와 직접 협업해 만든 업무 시스템을 현장에 투입한다. 광역단체 첫 블랙아이스 AI 분석시스템도 같은 날 공개.</p>
+    <a class="src" href="https://nocutnews.co.kr/news/6606897" target="_blank">노컷뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>세종시, 학회 무대서 '인공지능 정부' 비전 제시</h3>
+    <p>공무원이 직접 AI를 개발해 행정에 적용하는 인공지능 전환의 현황과 전략을 학계·중앙부처 앞에서 발표했다. 자치구들의 규제 컨설팅·체납 관리 AI 확산과 맞물리는 흐름.</p>
+    <a class="src" href="https://joongdo.co.kr/web/view.php?key=20261115010004920" target="_blank">중도일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>구글 '제미나이 4 하이드로젠' 주력 등판, 플래시 체계 종료</h3>
+    <p>기본 고사고 설정에서 전작 대비 2.5배 빨라지고 터미널 벤치 4.1 점수가 18.2%에서 57%로 뛰었다. 날조 주장은 5분의 1 이하로 줄었다는 게 구글의 설명.</p>
+    <a class="src" href="https://www.ninezenith.com/en/insights/daily-ai-20261115.html" target="_blank">나인제니스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>딥마인드 '지니어 4' 공개…실시간 대화형 세계모델</h3>
+    <p>사용자 행동에 환경이 즉시 반응하는 인터랙티브 시뮬레이션을 지원. 게임·로봇 학습의 훈련장을 대체할 구글 세계모델 라인의 최신 버전.</p>
+    <a class="src" href="https://www.ninezenith.com/en/insights/daily-ai-20261115.html" target="_blank">나인제니스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>싱킹머신스 '잉클링 2 스몰' 오픈웨이트 공개</h3>
+    <p>아파치 2.0으로 총 5940억·활성 170억 파라미터의 혼합전문가 모델과 이미지 입력을 풀었다. vLLM·SGLang 연동으로 자체 호스팅과 미세조정 길이 열렸다.</p>
+    <a class="src" href="https://www.aiimpacthub.com/ai-news/2026-11-15" target="_blank">에이아이 임팩트 허브 ↗</a>
+  </div>
+  <div class="item">
+    <h3>클로드 코드 '코드 모드' 실험…도구 호출을 자바스크립트로 묶는다</h3>
+    <p>모델이 직접 코드를 작성해 여러 도구 호출을 한 번에 실행하는 방식. 화제가 된 '37% 절감' 수치는 별개 출처라는 검증 반론도 나왔다.</p>
+    <a class="src" href="https://i10x.ai/news/claude-code-code-mode-javascript-tool-calls" target="_blank">아이텐엑스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>유럽 개방형 AI '유로파', 공개 슈퍼컴에서 1조 파라미터 훈련 시험</h3>
+    <p>이탈리아 도민이 유럽연합의 위탁을 받아 공공 슈퍼컴에서 약 1조 파라미터급 모델 훈련을 가동했다. 집행부가 요구한 최소치(4000억)의 두 배를 넘긴 규모.</p>
+    <a class="src" href="https://maccus.fr/en/eu-open-ai-model-europa/" target="_blank">마쿠스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 11월 15일, AI 세계는 '돈'과 '속임수' 두 전선에서 동시에 요동쳤다. 미국은 황 없는 엔비디아를 두고 재무장관과 이사회가 충돌했고 데이터센터 관련주는 수천조 원을 토해냈으며, 엔트로픽의 상장은 이 시장의 마지막 승부수가 됐다. 한국에서는 11만 원짜리 장비가 국가시험 전체를 무너뜨렸고 청와대까지 전수조사로 대응에 나섰다. 그사이 구글은 제미나이 4 하이드로젠과 지니어 4를 연달아 던지며 모델 경쟁의 페이스를 올렸다.
+  </div>
+  <footer>생성: 2026-11-16 03:20 KST · 출처: 수집 자료 26건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

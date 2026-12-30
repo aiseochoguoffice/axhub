@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 11. 13</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 11월 13일 (금)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>젠슨 황 엔비디아 CEO 전격 사퇴…AI 붐의 얼굴이 사라졌다</h3>
+    <p>불륜 스캔들이 정치 문제로 번지며 CEO 자리에서 물러남. AI 붐을 이끈 상징적 인물의 실각에 공급망·거버넌스 혼란 우려가 확산. 뉴욕타임스는 "미국 경제를 떠받친 투자 서사의 얼굴"이었다고 평가.</p>
+    <a class="src" href="https://www.bbc.com/news/articles/cq5y13819gpjo" target="_blank">BBC ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 시민단체, AI 공룡 5곳 제소…"개발·배포 동결하라"</h3>
+    <p>온라인 안전·소비자 감시 단체 연대가 주요 AI 기업 5곳을 상대로 모델 학습과 배치를 멈춰달라고 법원에 청구. "파국적 리스크"를 근거로 든 이례적 가처분 성격의 소송.</p>
+    <a class="src" href="https://www.aljazeera.com/news/2026/11/12/us-nonprofits-sue-tech-giants-to-halt-ai-development" target="_blank">알자지라 ↗</a>
+  </div>
+  <div class="item">
+    <h3>중간선거를 뒤덮을 뻔한 AI 딥페이크, 결국 '밈'이 됐다</h3>
+    <p>연구자들이 우려했던 조직적 허위조작 대신 황당한 밈이 쏟아진 선거 시즌. 디스인포메이션 대응 설계 자체가 재평가 국면에 들어갔다.</p>
+    <a class="src" href="https://www.nytimes.com/2026-11-12/technology/artifical-intelligence-fakes-midterm-memes.html" target="_blank">뉴욕타임스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>"2026년, AI가 수학을 뒤집었다…다음은 과학 전체"</h3>
+    <p>사이언티픽 아메리칸이 올해를 수학계가 AI로 근본 전환을 맞은 해로 규정. 물리학 등 다른 기초과학이 다음 순서일 수 있다는 진단.</p>
+    <a class="src" href="https://www.scientificamerican.com/article/ai-is-disrupting-math-is-science-next" target="_blank">사이언티픽 아메리칸 ↗</a>
+  </div>
+  <div class="item">
+    <h3>황의 몰락, 미·중 AI 경쟁을 다시 열다</h3>
+    <p>스트레이츠타임스는 엔비디아 위기가 오히려 서측 AI 주도권을 굳힐 기회가 될 수 있다는 분석과 함께, 스캔들 이면의 공급망·규제 지형 재편을 짚었다.</p>
+    <a class="src" href="https://www.straitstimes.com/opinion/emperor-huangs-downfall-may-blow-us-china-ai-race-wide-open" target="_blank">스트레이츠타임스 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>"깐부를 잃었다"…위태로워진 AI 동맹</h3>
+    <p>황 사퇴로 공급망 생태계가 대혼돈에 빠지면서 수백 조 원을 투자한 삼성·SK 반도체와 피지컬 AI 전략에도 비상이 걸렸다.</p>
+    <a class="src" href="https://www.chosun.com/economy/tech_it/2026-11-14/RRGOXOHB3ZFPFLZBWS5WDSZ75Q" target="_blank">조선일보 ↗</a>
+  </div>
+  <div class="item">
+    <h3>65만 원 삼성 AI 안경, 예약판매 수 시간 만에 '품절 돌풍'</h3>
+    <p>삼성전자·구글·젠틀몬스터가 손잡은 AI 안경이 한미 동시 사전예약 시작 몇 시간 만에 주요 제품이 동남. 웨어러블 AI 대중화의 분수령이라는 평가.</p>
+    <a class="src" href="https://www.mk.co.kr/news/business/12208151" target="_blank">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>코스피 장 초반 3% 급등해 5500선 터치…마감은 0.98% 하락</h3>
+    <p>엔비디아발 AI 투자 불안이 지속되는 가운데 외국인이 매도로 돌아서며 상승분을 고스란히 반납.</p>
+    <a class="src" href="https://www.industrynews.co.kr/news/articleView.html?idxno=89521" target="_blank">인더스트리뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>유통가 AI 실전 돌입…원료 개발부터 장바구니까지</h3>
+    <p>검색창 대신 AI에 조건을 설명하고 비교·추천·결제까지 마치는 구매가 네이버플러스 스토어 등에서 빠르게 확산. 제조 원료 단계 AI 활용도 본격화.</p>
+    <a class="src" href="https://polinews.co.kr/news/articleView.html?idxno=748444" target="_blank">폴리뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>26년 차 중소 소프트웨어 기업, 포스코 전사 AI 포털 뚫었다</h3>
+    <p>케이엠에스랩이 기업용 AI 사업 성과로 CES 2027 혁신상 수상과 함께 대형 그룹 전사 시스템을 수주. 중견 정보기술 기업의 AI 전환 사례.</p>
+    <a class="src" href="https://ddaily.co.kr/page/view/2026111315040598960" target="_blank">디지털데일리 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>국가AI전략위, 엔비디아 경영진 교체에 긴급 점검회의</h3>
+    <p>최고경영진 교체에 따른 글로벌 AI 산업환경 변화에 대응, 국내 AI 산업과 공급망에 미칠 영향을 논의.</p>
+    <a class="src" href="https://www.fnnews.com/news/202611131510288841" target="_blank">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부 "한국 대상 GPU 26만장 공급은 유지"…국산 AI반도체 병행 검토</h3>
+    <p>황 사임에도 엔비디아와 긴급회의를 열어 기존 협력 사업을 예정대로 추진하기로 확인. 국산 AI 반도체 활용 방안도 함께 검토.</p>
+    <a class="src" href="https://daily.hankooki.com/news/articleView.html?idxno=1425139" target="_blank">데일리한국 ↗</a>
+  </div>
+  <div class="item">
+    <h3>2천857억 차세대 지방행정 시스템에 AI 코딩 공식 도입</h3>
+    <p>행정안전부가 대규모 공공정보화 사업에서 처음으로 AI 코딩을 개발체계로 요구. 공공 소프트웨어 개발방식의 전환 신호.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261113134630" target="_blank">지디넷코리아 ↗</a>
+  </div>
+  <div class="item">
+    <h3>서울시 자체 AI 행정지원, 공무원 80%가 안 쓴다</h3>
+    <p>20억 원을 들인 서비스 이용률이 18.9%에 그쳐 시의회에서 "메타버스 실패의 반복"이라는 지적이 제기됐다. 내년 예산 확대 계획에 제동론.</p>
+    <a class="src" href="https://newdaily.co.kr/site/data/html/2026-11-13-2026111300063.html" target="_blank">뉴데일리 ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국, 기후총회의 '안탈리아 인공지능 서약' 동참</h3>
+    <p>COP31 의장국 튀르키예가 추진한 서약에 우리나라가 동참을 결정. 기후·AI를 묶은 국제 규범 논의에 공식 합류.</p>
+    <a class="src" href="https://www.segye.com/newsView/20261113515454" target="_blank">세계일보 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>구글, '제미나이 4 하이드로젠' 공개…빠르고 싼 일꾼 모델</h3>
+    <p>카본·아르곤에 이은 저가·고속 모델로 에이전트 작업과 일상 업무를 겨냥. 100만 컨텍스트, 입력 100만 토큰에 1.50달러, 최대 2.5배 빠른 응답을 내세우며 검색·앱·개발도구에 전역 배포.</p>
+    <a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen" target="_blank">구글 공식 블로그 ↗</a>
+  </div>
+  <div class="item">
+    <h3>하이드로젠, 검색 AI 모드 기본 모델로 즉시 승격</h3>
+    <p>출시 이틀 만에 모든 이용자의 기본 모델이 되고 가장 어려운 요약 질문까지 담당. 핵심 업데이트와 겹쳐 체감 영향이 즉각 커졌다.</p>
+    <a class="src" href="https://searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096" target="_blank">서치엔진저널 ↗</a>
+  </div>
+  <div class="item">
+    <h3>'한 문장도 못 쓰는' 판단 전용 모델 등장</h3>
+    <p>구글의 신규 결정 인터페이스는 텍스트 생성 없이 한 번에 최대 1천 개 닫힌 선택지에 점수를 매기는 저지연·저비용 구조. 의사결정 자동화 전용 설계.</p>
+    <a class="src" href="https://thenewstack.io/google-gemini-decisions-api" target="_blank">더 뉴 스택 ↗</a>
+  </div>
+  <div class="item">
+    <h3>클로드 페이블 5.2 주간 지수 1위…오픈AI는 사이버 모델 잠금</h3>
+    <p>앤트로픽 모델이 주간 AI 지수 정상에 오른 가운데, 오픈AI는 사이버보안 모델을 검증된 사용자에게만 개방하며 안전 문턱 높이기 경쟁이 본격화.</p>
+    <a class="src" href="https://pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model" target="_blank">PYMNTS ↗</a>
+  </div>
+  <div class="item">
+    <h3>코딩 에이전트가 일하다가 모델을 바꾼다…19% 더 빨라져</h3>
+    <p>제미나이 4 계열이 조정자 기능으로 하이드로젠과 카본을 작업 중간에 자동 전환. 할당량 절감 속 에이전트 코딩 완료 속도를 19% 끌어올렸다.</p>
+    <a class="src" href="https://thenewstack.io/gemini-4-hydrogen-orchestrator" target="_blank">더 뉴 스택 ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 젠슨 황의 몰락이 AI 세계를 관통한 하루. 한국 정부는 즉각 점검회의로 GPU 26만장 공급 유지를 확인하며 안심을 팔았고, 구글은 그 공백을 제미나이 4 하이드로젠의 즉시 승격으로 채웠다. 한편 미국 법정은 개발 동결 요구 소송으로, 국제무대는 기후 AI 서약으로 규합의 축을 옮기는 중이다.
+  </div>
+  <footer>생성: 2026-11-14 03:10 KST · 출처: 수집 자료 31건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>

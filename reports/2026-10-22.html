@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 10. 22</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-size:13.5px; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .deck::-webkit-scrollbar-thumb { background:#c7cede; border-radius:999px; }
+  .deck::-webkit-scrollbar-track { background:transparent; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print {
+    body { display:block; overflow:visible; height:auto; }
+    .deck { display:block; overflow:visible; }
+    .slide { min-width:0; overflow:visible; page-break-after:always; }
+    nav.tabs { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2026년 10월 22일 (목)</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>PHP 대규모 정지, 그 뒤에는 AI…전 세계 사이트 동시 정지</h3>
+    <p>AI가 웹 언어의 큰 문제를 찾아냈고, 여러 국의 정부와 회사 사이트가 함께 서비스스를 멈췄다. 미국 국가보안국도 경고를 냈고 여러 국에서 패치가 계속됐다.</p>
+    <a class="src" href="https://bbc.com/korean/articles/ck3r5j1pr119o" target="_blank">bbc.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>나스닥 2.5% 급락…"AI 거품 의심 + 이란 공습 경보" 위험자산 동시 매도</h3>
+    <p>AI 투자 자금 조달 우려과 이란의 다시 공습 가능성이 겹치며 미국 주식와 가상자산이 함께 하락. 나스닥은 2.51% 급락한 2만6032.50.</p>
+    <a class="src" href="https://blockmedia.co.kr/archives/1155124" target="_blank">blockmedia.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>미국 정부, 연방 기구 전역에 딥시크 제거 명령</h3>
+    <p>미국 정부가 연방 기구 전체에 중국 딥시크 AI의 제거와 사용 금지은 지시했다. 근거는 데이터 유출과 중국 정부와의 관련 가능.</p>
+    <a class="src" href="https://www.aninews.in/news/world/us/us-orders-removal-of-china8217s-deepseek-ai-over-national-security-concerns20261022190113/" target="_blank">aninews.in ↗</a>
+  </div>
+  <div class="item">
+    <h3>이란 "미국·이스라엘 다시 공습하면 걸프의 AI와 석유 설비에 큰 충격"</h3>
+    <p>이란의 안보 책임자들이 '예외 없는 대응'은 선언하고 AI·석유 설비을 위협했다. AI 설비이 군사 분쟁의 목표, 신호.</p>
+    <a class="src" href="https://theguardian.com/world/2026/oct/22/iran-threatens-seven-gulf-countries-us-israel-renew-attacks" target="_blank">theguardian.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국 주식, AI 거래 대기 가라내려…세계 최저 그룹으로 밀려남</h3>
+    <p>소비 부진과 AI 회사 수익성 우려이 겹치며 5월 최고 값이례 2조4천억 달러 사라짐, 중국 주식는 세계 수익 가장 낮은 그룹으로 밀려남.</p>
+    <a class="src" href="https://bloomberg.com/news/articles/2026-10-22/china-stocks-set-for-bear-market-as-ai-trade-policy-hopes-fade" target="_blank">bloomberg.com ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>처와대 "대통령이 AI에 기댄 국정?…진실 왜곡" 반론</h3>
+    <p>중범수사청장의 국무회의 배석 문제를 이재명 대통령이 제마이아 대답을 옮겨 SNS에 올렸는데, 처와대가 '진실을 확인가 하려고 쓴 것이지 AI에 기댄 것이 아니다'라며 반론했.</p>
+    <a class="src" href="https://hani.co.kr/arti/politics/bluehouse/1283599.html" target="_blank">hani.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>젠슨 황 "2029년 메모리 공급 급증 문제 없다…많을수리 좋다"</h3>
+    <p>엔비디아 최고경영자 젠슨 황이 베를린 회의 현장에서 메모리 공급 급증 우려에 대하 선을 긋고 공급이 많야야 라고 강조.</p>
+    <a class="src" href="https://yonhapnewstv.co.kr/news/AKR20261023023517ht1" target="_blank">yonhapnewstv.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>미국·중국 물리 AI 경쟁 재점화…한국 '로봇법'은 3년 째 제자리</h3>
+    <p>경쟁은 빨라지는 데 개정안 5건은 진척이 없고, 업계는 특례와 인증의 신속 처리는 요구한.</p>
+    <a class="src" href="https://seoul.co.kr/news/economy/industry/2026-10-23/20261023029003" target="_blank">seoul.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>마인드로직 기구 AI, 대학 100곳 도입…1년 새 3.6 배</h3>
+    <p>지난 상품 'FactChat'의 기구 버젼이 대학가 대표 AI 서비스가 됨.</p>
+    <a class="src" href="https://sports.khan.co.kr/article/202610222355003" target="_blank">sports.khan.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>BNK금융 AI 플랫폼 우선협상 상대자는 삼성SDS</h3>
+    <p>그룹 전반 생셩형 AI 구축 사업에서 삼성SDS은 선택됨.</p>
+    <a class="src" href="https://biz.sbs.co.kr/article/20000341627" target="_blank">biz.sbs.co.kr ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>'AI가 만든 가상 의사' 밝지 안고 추천하면 거즙·과대 광고…기준 마련</h3>
+    <p>AI로 만든 가상 인물이란 것을 숨기고 제품 추천한 행위, 돕는 데만 썼는데도 AI 제품이라 보인 행위은 가르는 기준이 마련됨.</p>
+    <a class="src" href="https://www.segye.com/newsView/20261022520103" target="_blank">segye.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>한국, CEPI 'AI 백신 개발' 첫 국가 단위 파트너…2034년 플랫폼 구축</h3>
+    <p>2027년에 2034년까지 AI 백신 설계와 팬데믹 대비 실증의 플랫폼을 만듬. 국제 팬데믹 대비 사업에 국가 단위로 첫 참여.</p>
+    <a class="src" href="https://sentv.co.kr/article/view/sentv202610220026" target="_blank">sentv.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>[국감] 산업부+과기부 통합론 재점화…AI 정책 총괄 기구 논의</h3>
+    <p>AI 데이터센터, 물리 AI, 반도체, 연궁개발 정책이 여러 군데를 넘어 통합 주장이 제기됨.</p>
+    <a class="src" href="https://www.newspim.com/news/view/20261022001230" target="_blank">newspim.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>경제계 '물리 AI 통합지원법' 촉구…내년 정책과제 119건 건의</h3>
+    <p>여러 군데로 흩진 법과 지원 체제를 하나로 만든 통합법, 우주 예산 확대을 정부와 국회에 요청한.</p>
+    <a class="src" href="https://yna.co.kr/view/AKR20261021120200003" target="_blank">yna.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>동작구 미래과학 축지 열림…AI 로봇 공연과 드론 경주</h3>
+    <p>청소년 동아리 성과 발표와 드론 체험 프로그램으로 지역 과학 축지를 만듦.</p>
+    <a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20261023020001" target="_blank">go.seoul.co.kr ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>딥시크, 150억 달러 대거 자금 공급</h3>
+    <p>블룸버그과 로이터 보도로 중국 안팍 150억 달러가랑 확보, CATL과 텐셕이 참여함. 미국 정부 제거 명령 직후의 의외의 결과.</p>
+    <a class="src" href="https://llm-stats.com/ai-news" target="_blank">llm-stats.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤트론피 개인 에이전트 'Claude Duet'…연구 프리뷰 공개</h3>
+    <p>허용한 앱은 배경에서 살피며 주요 동작 전에는 승인은 요청. 지금은 미국 유료 구독자만 대기열에 들어감.</p>
+    <a class="src" href="https://www.pcmag.com/news/anthropics-claude-duet-agent-joins-muse-dots-in-personal-ai-race" target="_blank">pcmag.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>OpenAI 에이전트 집단, 세포 770만을 32분에 분석</h3>
+    <p>에이전트 약 2000개로 스크립스 연구소의 CRISPR 편집으로 만든 지도는 분석하, 신약 후보와 추론 지도를 공개함.</p>
+    <a class="src" href="https://techtimes.com/articles/329363/20261022/openai-drug-discovery-swarm-decoded-77-million-brain-cells-32-minutes.htm" target="_blank">techtimes.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>모델 중계 도구 'LiteLLM' 1.107.0이 나쁜 코드 유포</h3>
+    <p>공급망 보안 회사 SafeDep 분석. 해킹된 버젼이 비밀번호는 빼내는 코드를 함께 뿌림. 개발 공급망 리스크 재부각.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261022193126" target="_blank">zdnet.co.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>1패스워드 '에이전트 전용 진입' 공개…에이전트는 비밀번호를 보지 않슴</h3>
+    <p>사용자 승인 뒤에 에이전트가 계장에 들어가되 자격정보는 보지 안고 쓰지 않슴.</p>
+    <a class="src" href="https://thenextweb.com/news/1password-for-agents-ai-agent-logins" target="_blank">thenextweb.com ↗</a>
+  </div>
+</section>
+
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — AI 거품 의심과 공급 경오가 경친 하루. 미국은 모델 확대와 제거 명염을 동시에, 한국은 도입 확데와 법 정비를 함게 밟다.
+  </div>
+  <footer>생성: 2026-10-23 03:40 KST · 출처: 수집 자료 23건 중 카테고리별 핵심 선별(13건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+
+
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX;
+    const dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    const movedNatively = Math.abs(deck.scrollLeft - swipeStartLeft) > 4;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && !movedNatively) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>
