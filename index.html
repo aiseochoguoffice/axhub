@@ -261,23 +261,28 @@ main{max-width:1080px;margin:0 auto;padding:8px 20px calc(120px + env(safe-area-
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const pad=n=>String(n).padStart(2,'0');
-const now=new Date(), today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+function getKstTodayIso(){
+  const k=new Date(Date.now()+9*3600e3);
+  return `${k.getUTCFullYear()}-${pad(k.getUTCMonth()+1)}-${pad(k.getUTCDate())}`;
+}
+const today=getKstTodayIso(), [todayY,todayM]=today.split('-').map(Number);
 const WD=['일','월','화','수','목','금','토'];
 const D={reports:[],events:[],hol:{},sec:{issues:[],ours:[]}};
 const dday=d=>Math.round((new Date(d)-new Date(today))/864e5);
 
-let latestBriefDate='';
 function fmtBriefDate(iso){
   if(!iso)return '';
   const p=iso.split('-');
   if(p.length!==3)return iso;
-  const d=new Date(+p[0],+p[1]-1,+p[2]);
-  return `${p[0]}.${p[1]}.${p[2]} (${WD[d.getDay()]})`;
+  const wd=new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay();
+  return `${p[0]}.${p[1]}.${p[2]} (${WD[wd]})`;
 }
-function setBriefBadge(iso){
-  const el=$('#brief-badge'), txt=fmtBriefDate(iso||latestBriefDate);
+function setBriefBadge(){
+  const el=$('#brief-badge'), txt=fmtBriefDate(getKstTodayIso());
   el.innerHTML=txt?`<i></i>${esc(txt)}`:'';
 }
+setBriefBadge();
+setInterval(setBriefBadge,60000);
 
 let viewerPushed=false;
 function closeViewer(fromPop){
@@ -286,7 +291,6 @@ function closeViewer(fromPop){
   $('#vframe').src='about:blank';
   document.body.style.overflow='';
   document.body.classList.remove('viewing');
-  setBriefBadge(latestBriefDate);
   if(viewerPushed&&!fromPop){viewerPushed=false;try{history.back()}catch(e){}}
   else viewerPushed=false;
 }
@@ -309,7 +313,6 @@ const calc=d=>hol(d)?' sun':wdc(d);
 
 function openItem(title,url,dateStr){
   if(/^https?:/.test(url)){window.open(url,'_blank','noopener');return}
-  if(dateStr)setBriefBadge(dateStr);
   $('#vframe').src=url;
   $('#viewer').classList.add('on');
   $('#totop').classList.remove('show');
@@ -329,8 +332,6 @@ function renderNews(){
   const r=D.reports;
   if(!r.length){$('#feature').innerHTML='<div class="card empty">아직 발행된 브리핑이 없어요</div>';return}
   const f=r[0], fd=new Date(f.date);
-  latestBriefDate=f.date;
-  if(!$('#viewer').classList.contains('on'))setBriefBadge(latestBriefDate);
   $('#feature').innerHTML=`<div class="feature" id="feat"><span class="badge-live"><i></i>${f.date===today?'오늘 발행':'최신 브리핑'}</span>
     <h3>${fd.getMonth()+1}월 ${fd.getDate()}일 ${WD[fd.getDay()]}요일${hol(fd)?` · ${esc(hol(fd))}`:''}<br>AI 데일리 브리핑</h3><p>글로벌 · 대한민국 · 공공 AI 소식을 한 번에</p>
     <span class="go">브리핑 읽기<svg class="i"><use href="#i-arrow"/></svg></span></div>`;
@@ -395,7 +396,7 @@ function deadlines(e){
 function renderDue(){
   const list=[];
   D.events.forEach(e=>{const h=deadlines(e).filter(x=>x.date===today);if(h.length)list.push({e,time:h.map(x=>x.time).sort().pop()})});
-  const c=new Date(),hm=`${pad(c.getHours())}:${pad(c.getMinutes())}`;
+  const c=new Date(Date.now()+9*3600e3),hm=`${pad(c.getUTCHours())}:${pad(c.getUTCMinutes())}`;
   list.forEach(x=>{x.time=x.time.padStart(x.time?5:0,'0');x.over=!!x.time&&x.time<=hm});
   list.sort((a,b)=>a.over-b.over||(a.time||'99').localeCompare(b.time||'99'));
   $('#due-count').textContent=list.length?`${list.length}건`:'';
@@ -408,7 +409,7 @@ function renderDue(){
 function evCard(e){const d=new Date(e.date),n=dday(e.date),el=document.createElement('article');el.className='card ev';
   el.innerHTML=`<div class="dt"><small class="${calc(d)}">${WD[d.getDay()]}</small><b class="${calc(d)}">${d.getDate()}</b></div><div class="tx"><h3>${esc(e.title)}</h3>${e.summary?`<p>${esc(e.summary)}</p>`:''}<span class="dday${n>=0&&n<=7?' soon':''}">${n===0?'오늘':n>0?'D-'+n:'종료'}</span></div>`;
   el.onclick=()=>openItem(e.title,e.url);return el}
-let calY=now.getFullYear(),calM=now.getMonth(),selDay=today;
+let calY=todayY,calM=todayM-1,selDay=today;
 function renderCal(){
   $('#cal-title').textContent=`${calY}년 ${calM+1}월`;
   const g=$('#cal-grid');g.innerHTML=WD.map((w,i)=>`<div class="wd${i===0?' sun':i===6?' sat':''}">${w}</div>`).join('');
