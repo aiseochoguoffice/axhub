@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "plans": [
+    {
+      "id": "plan-2026-12-31-1",
+      "service": "ChatGPT Plus",
+      "tag": "chatgpt",
+      "title": "사용량 한도 유료 리셋 테스트",
+      "summary": "일부 Plus 사용자 대상으로 주간 사용량 한도를 즉시 초기화할 수 있는 8달러 추가 결제 버튼 테스트 중",
+      "badge": "테스트 중",
+      "date": "2026-12-31",
+      "url": "https://www.digitaltoday.co.kr/en/view/92917/openai-tests-paid-reset-option-for-chatgpt-plus-usage-limits"
+    },
     {
       "id": "plan-chatgpt-reset-1229",
       "service": "ChatGPT Plus",
@@ -98,9 +108,9 @@
       "api_url": "https://open.hasa.re.kr",
       "api_label": "개발키 발급",
       "api_base": "https://open.hasa.re.kr/v1",
-      "note": "공공 AI 모델 서빙 플랫폼 베타 무료 개방(OpenAI 호환). 무료 개발키 하루 300건·실증키 500건 호출 지원.",
+      "note": "2027-01-01부터 개발키 일 호출 한도 300건, 실증키 500건으로 조정 적용 예정",
       "added": "2026-12-17",
-      "checked": "2026-12-30"
+      "checked": "2026-12-31"
     },
     {
       "key": "upstage-solar-mini-4-5",
