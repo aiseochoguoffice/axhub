@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "plans": [
     {
       "id": "plan-2026-12-31-1",
@@ -108,9 +108,9 @@
       "api_url": "https://open.hasa.re.kr",
       "api_label": "개발키 발급",
       "api_base": "https://open.hasa.re.kr/v1",
-      "note": "2027-01-01부터 개발키 일 호출 한도 300건, 실증키 500건으로 조정 적용 예정",
+      "note": "2027-01-01부터 개발키 기준 일 성공 호출 300건으로 한도 조정 적용",
       "added": "2026-12-17",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "key": "upstage-solar-mini-4-5",
