@@ -397,11 +397,20 @@ $('#vframe').addEventListener('load',()=>{try{const doc=$('#vframe').contentDocu
   .slide{padding-top:14px!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22px);mask-image:linear-gradient(to bottom,transparent 0,#000 22px)}`;doc.head.appendChild(st)}catch(e){}});
 
 let shown=8;
+function addDaysIso(iso,n){
+  const [y,m,d]=iso.split('-').map(Number);
+  const dt=new Date(Date.UTC(y,m-1,d+n));
+  return `${dt.getUTCFullYear()}-${pad(dt.getUTCMonth()+1)}-${pad(dt.getUTCDate())}`;
+}
+function parseIsoLocal(iso){
+  const [y,m,d]=iso.split('-').map(Number);
+  return new Date(y,m-1,d);
+}
 function renderNews(){
   const r=D.reports;
   if(!r.length){$('#feature').innerHTML='<div class="card empty">아직 발행된 브리핑이 없어요</div>';return}
-  const f=r[0], fd=new Date(f.date);
-  $('#feature').innerHTML=`<div class="feature" id="feat"><span class="badge-live"><i></i>${f.date===today?'오늘 발행':'최신 브리핑'}</span>
+  const f=r[0], pubIso=f.date<today?addDaysIso(f.date,1):f.date, fd=parseIsoLocal(pubIso);
+  $('#feature').innerHTML=`<div class="feature" id="feat"><span class="badge-live"><i></i>${pubIso===today?'오늘 발행':'최신 브리핑'}</span>
     <h3>${fd.getMonth()+1}월 ${fd.getDate()}일 ${WD[fd.getDay()]}요일${hol(fd)?` · ${esc(hol(fd))}`:''}<br>AI 데일리 브리핑</h3><p>글로벌 · 대한민국 · 공공 AI 소식을 한 번에</p>
     <span class="go">브리핑 읽기<svg class="i"><use href="#i-arrow"/></svg></span></div>`;
   $('#feat').onclick=()=>openItem(f.title,f.url,f.date);
