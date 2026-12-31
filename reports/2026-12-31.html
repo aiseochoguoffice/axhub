@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2026. 12. 31</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print { body { display:block; overflow:visible; height:auto; } .deck { display:block; overflow:visible; } .slide { min-width:0; overflow:visible; page-break-after:always; } nav.tabs { display:none; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2027년 1월 1일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>삼성 계정, 아마존 Bedrock AgentCore 기반 멀티에이전트 AIOps 구축</h3>
+    <p>삼성 계정 SRE 팀이 아마존 Bedrock AgentCore를 활용해 멀티에이전트 운영 자동화를 구현했다. 이 시스템은 전 세계 약 21억 명의 사용자를 연결하는 통합 인증 시스템을 서비스한다. AWS는 실무 활용 사례와 자율성 확장 내용을 담은 사례 연구를 2부로 나누어 발표했다.</p>
+    <a class="src" href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AWS AI Blog ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타 AI 책임자, AI가 인간 대체할 것이라 주장</h3>
+    <p>메타의 최고 AI 책임자인 알렉산더 왕은 비공개 행사에서 AI가 인간 노동자를 대체하고 기업가들을 쓸모없게 만들 것이라고 말했다. 그는 AI가 인간보다 돈을 버는 능력과 비즈니스 구축 능력이 더 뛰어날 것이라고 주장했다. 또한 소수의 AI 연구소가 글로벌 경제를 통제하며 인간 사회와 경제를 공동화시킬 것이라는 우려를 표했다.</p>
+    <a class="src" href="https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html" target="_blank" rel="noopener">inquirer.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>엔비디아 시장 지배력 약화 및 구글 AI 칩 추격</h3>
+    <p>젠슨 황 CEO의 개인적 논란과 정치적 문제 속에 엔비디아의 AI 시장 지배력이 흔들리고 있다. 구글은 자체 AI 칩 생산량을 확대하여 내년에는 엔비디아와 비슷한 수준의 생산량을 맞출 계획이다. 메타는 Crux AI가 보유한 구글 TPU 칩의 2027년 용량 대부분을 임대하기로 합의했다.</p>
+    <a class="src" href="https://finance.yahoo.com/news/nvidias-grip-ai-market-loosens-170325560.html" target="_blank" rel="noopener">finance.yahoo.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>메타, 에이전트 실행용 경량 모델 Muse Ember 출시</h3>
+    <p>메타 슈퍼인텔리전스 랩이 도구 호출, 코딩 하위 작업, 문서 파싱 등에 최적화된 경량 모델 Muse Ember를 출시했다. 입력 토큰 100만 개당 10센트의 가격으로 앤스로픽의 Haiku나 오픈AI의 Luna보다 저렴하며 딥시크 V4.1 플래시와 경쟁 가능한 수준이다. 텍스트, 이미지, 오디오를 모두 처리할 수 있어 별도 모델 없이 스크린샷이나 음성 메모 작업이 가능하다.</p>
+    <a class="src" href="https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution?stream=top" target="_blank" rel="noopener">techcrunch.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국, 계층적 거버넌스 담은 AI 법안 초안 제출</h3>
+    <p>중국 전국인민대표대회 상무위원회는 2026년 12월 28일 인공지능법 초안을 제출하고 첫 심의에 들어갔다. 해당 초안은 AI에 대한 계층적 및 분류적 거버넌스 메커니즘 구축을 제안하며, 보안 의무 불이행으로 인한 위험 발생 시 법적 책임을 명확히 규정했다. 이는 중국 AI 산업이 체계적인 관리 단계로 진입하고 있다는 신호로 해석된다.</p>
+    <a class="src" href="https://eu.36kr.com/en/p/4135813416264451" target="_blank" rel="noopener">eu.36kr.com ↗</a>
+  </div>
+</section>
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>LG전자, CES 2027서 AI 통합 전장 솔루션 &#x27;LG 온스파이어&#x27; 공개</h3>
+    <p>LG전자가 내년 1월 CES 2027에서 AI 중심 자동차 시대를 겨냥한 통합 전장 솔루션 &#x27;LG 온스파이어&#x27;를 선보인다. 인지, 고성능 컴퓨팅, 통신, 디스플레이, AI 에이전트의 5대 영역을 통합하며 마스터 에이전트가 운전자 의도와 상황에 맞춰 차량 기능을 유기적으로 작동시킨다. 엔비디아, 퀄컴, 구글 등 글로벌 기술 기업과 협력을 확대해 완성차 업체의 시스템 통합 부담을 줄일 계획이다.</p>
+    <a class="src" href="https://www.lge.co.kr/story/newsroom/236277" target="_blank" rel="noopener">LG전자 ↗</a>
+  </div>
+  <div class="item">
+    <h3>카카오, AI 에이전트 안전 기준 &#x27;SPIRIT&#x27; 및 &#x27;NORMA&#x27; 도입</h3>
+    <p>카카오가 AI 에이전트의 권한과 행동 범위를 제한하는 새로운 윤리 원칙 &#x27;SPIRIT&#x27;과 이행 체계 &#x27;NORMA&#x27;를 마련했다. 결제, 계약 체결, 데이터 삭제 등 되돌리기 어려운 작업 수행 시 반드시 사람의 승인을 거치도록 의무화했다. 아동 보호 범위를 확대하고 AI 기본법에 대응해 고영향 AI 여부 및 생성물 표시 등을 점검하는 체크리스트를 서비스에 적용하고 있다.</p>
+    <a class="src" href="https://zdnet.co.kr/view?no=20261231125628" target="_blank" rel="noopener">ZDNet korea ↗</a>
+  </div>
+  <div class="item">
+    <h3>국내 통신 3사 및 IT 기업, 2027년부터 AI 사업 수익화 본격화</h3>
+    <p>SK텔레콤, KT, LG유플러스는 내년 울산, 부천, 파주 등에 AI 데이터센터(AIDC)를 순차 가동하며 B2B 사업에 주력한다. KT는 향후 5년간 AIDC 사업에 5조 원을 투자하며, LG유플러스는 파주 AIDC 구축에 2조 1379억 원의 추가 투자를 승인했다. 네이버는 AI 브리핑 검색 광고를 도입해 클릭당 단가를 30% 높였으며, 카카오는 AI 에이전트 기반 구독료와 수수료를 통해 2028년 손익분기점 도달을 목표로 한다.</p>
+    <a class="src" href="https://www.g-enews.com/article/IT-Science/2026/12/2026123010070618093d7a510102_1" target="_blank" rel="noopener">글로벌이코노믹 ↗</a>
+  </div>
+  <div class="item">
+    <h3>망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정 및 200억원 유치</h3>
+    <p>망고부스트가 외국계 기업 최초로 국민성장펀드로부터 200억 원 규모의 간접투자를 승인받았다. 지난 10월 출시한 AI 추론 서비스 &#x27;망고 인퍼런스&#x27;와 인프라 판매를 통해 두 달 만에 매출 100억 원을 돌파했으며, 내년 매출 목표는 1천억 원이다. 내년 1분기 완공 목표로 서울 강남에 1메가와트 규모의 AI 팩토리를 구축하고 온프레미스 사업을 확대할 계획이다.</p>
+    <a class="src" href="https://zdnet.co.kr/view?no=20261231121320" target="_blank" rel="noopener">ZDNet korea ↗</a>
+  </div>
+  <div class="item">
+    <h3>LG, 미국 저전력 AI 반도체 스타트업 &#x27;시마AI&#x27; 투자 단행</h3>
+    <p>LG테크놀로지벤처스가 미국 저전력 AI 반도체 기업 시마AI의 1억 5000만 달러 규모 시리즈C 투자에 참여했다. 시마AI는 10와트 미만의 전력으로 대규모언어모델을 처리하는 &#x27;모달릭스&#x27; 등 저전력 기계학습 시스템온칩 기술을 보유하고 있다. LG는 이를 로봇 사업과 접목할 계획이며, 엔비디아 기술과 LG 계열사 부품을 결합한 이족보행 로봇을 내년 1분기에 공개할 예정이다.</p>
+    <a class="src" href="https://www.asiatoday.co.kr/kn/view.php?key=20261227010010644" target="_blank" rel="noopener">아시아투데이 ↗</a>
+  </div>
+</section>
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>행안부, 1527억원 투입해 차세대 지방행정시스템 구축</h3>
+    <p>행정안전부가 1527억원 규모의 차세대 지방행정공통시스템 구축 사업 입찰을 공고했다. 전국 243개 지방정부 인프라를 16개 광역시·도 단위 클라우드 네이티브 환경으로 통합하고 마이크로서비스 아키텍처(MSA) 방식을 도입한다. AI 코딩을 기본 적용하며 RAG 기반 지능형 검색 서비스와 AI 정부 실험실을 통해 공무원이 직접 서비스를 개발하는 체계를 마련한다.</p>
+    <a class="src" href="https://zdnet.co.kr/view/?no=20261230165341" target="_blank" rel="noopener">ZDNet korea ↗</a>
+  </div>
+  <div class="item">
+    <h3>행안부 인공지능정부실, 2027년 5725억원 규모 사업 발주</h3>
+    <p>행정안전부 인공지능정부실이 2027년 총 74개 사업에 약 5725억원을 투입한다. 디지털 보안 및 재해복구 분야에 2827억 4000만원, 공공 AI 분야에 1119억 6000만원이 배정되었으며 신규 구축 사업 예산 비중은 52.3%에 달한다. 특히 203억원을 투입해 민원·혜택 서비스 500종과 복합 민원 30종을 연계하는 AI 통합 민원 플랫폼을 구축할 계획이다.</p>
+    <a class="src" href="https://itdaily.kr/news/articleView.html?idxno=243802" target="_blank" rel="noopener">itdaily.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, 내년 첨단 GPU 3만 3000장 전략적 배분</h3>
+    <p>과학기술정보통신부는 내년에 B200 기준 총 3만 3000장의 GPU를 배분한다. 프론티어 AI 개발에 8000장, 독자 AI 모델 개발에 5000장, 정부 AI 사업에 1만 장, 산·학·연에 1만 장을 지원한다. 중소·스타트업의 월 자부담금은 B200 기준 80만원에서 50만원으로 약 38% 인하하며, 2028년까지 첨단 GPU 5만 장 이상 확보를 추진한다.</p>
+    <a class="src" href="https://www.korea.kr/news/policyNewsView.do?newsId=148979053" target="_blank" rel="noopener">korea.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>과기정통부, 고영향 AI 신뢰성 검·인증 활용안내서 발간</h3>
+    <p>과학기술정보통신부는 2026년 12월 30일 기업의 자율적인 AI 신뢰성 확보를 위한 고영향 인공지능 신뢰성 검·인증 활용안내서를 발간했다. 위험관리 및 이용자 보호방안 등 주요 책무 중심의 세부 검·인증 기준을 마련했다. 금융, 채용, 의료기기, 에너지, 먹는물, 기타 안전 등 6개 분야의 시범 검·인증 사례를 제공한다.</p>
+    <a class="src" href="https://eiec.kdi.re.kr/policy//materialView.do?depth1=&amp;depth2=&amp;device=&amp;num=292354&amp;pg=1&amp;pp=20&amp;search_txt=&amp;topic=&amp;type=A" target="_blank" rel="noopener">eiec.kdi.re.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부, AI 기반 민원 창구 디지털화 및 자동 알림 도입</h3>
+    <p>정부는 차세대 지방행정시스템을 통해 민원실 창구를 디지털화하여 종이 신청서 대신 디지털 화면 작성을 도입한다. AI가 제출 서류를 판독해 누락 사항을 안내하고, 국민비서와 문자메시지를 통해 민원 처리 상황을 자동으로 알린다. 방문 신청만 가능했던 민원은 정부24와 연계해 온라인으로 처리할 수 있도록 개선하며 2028년부터 3단계에 걸쳐 순차 개통한다.</p>
+    <a class="src" href="https://www.yna.co.kr/view/AKR20261223050200530" target="_blank" rel="noopener">yna.co.kr ↗</a>
+  </div>
+</section>
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>아마존, 오픈웨이트 추론 모델 &#x27;Amazon Ergo&#x27; 출시</h3>
+    <p>아마존이 기업용 에이전트 및 소프트웨어 개발에 최적화된 오픈웨이트 모델 Amazon Ergo를 출시했다. DeepSWE 벤치마크에서 74.2점을 기록하며 2위를 차지했고, 미국 오픈웨이트 모델 중 7개 코딩 벤치마크 모두 1위를 기록했다. 자체 테스트 결과 GPT-5.5와 Opus 4.8 등 이전 세대 폐쇄형 모델보다 뛰어난 성능을 보였다.</p>
+    <a class="src" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">aboutamazon.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>앤스로픽, Claude Opus 5.6 및 Sonnet 5.6 공개</h3>
+    <p>앤스로픽이 Claude Opus 5.6과 Sonnet 5.6 모델을 출시했다. Opus 5.6은 Artificial Analysis Intelligence Index에서 65점을 기록해 이전 최고점인 Fable 5.2보다 3점 높았으며, 작업당 비용은 절반 이하로 낮췄다. FrontierCode 2.0에서는 57.6%의 성능을 측정했다.</p>
+    <a class="src" href="https://aibriefs.news/card/03be6583-a47f-4906-a68d-bb520b857e05" target="_blank" rel="noopener">aibriefs.news ↗</a>
+  </div>
+  <div class="item">
+    <h3>Agnes-AI, Agnes 3.1 Pro 및 Flash MoE 모델 출시</h3>
+    <p>Agnes-AI가 멀티모달 MoE 모델인 Agnes 3.1 Pro와 Agnes-flash-3.1을 출시했다. Agnes 3.1 Pro는 총 파라미터 약 147B개 중 토큰당 약 8.3B개가 활성화되는 구조다. 함께 출시된 Agnes-flash-3.1은 총 42B 파라미터 중 4.4B개가 활성화되는 희소 MoE 시각-언어 모델이다.</p>
+    <a class="src" href="https://aibriefs.news/card/99243b9f-2ad3-46a1-b88f-52fbd849e07c" target="_blank" rel="noopener">aibriefs.news ↗</a>
+  </div>
+  <div class="item">
+    <h3>OpenBMB, 풀듀플렉스 멀티모달 모델 MiniCPM-o 5.5 출시</h3>
+    <p>OpenBMB가 35B-A3B 규모의 MoE 모델인 MiniCPM-o 5.5를 출시했다. 이 모델은 시각, 실시간 오디오, 음성 생성, 추론 및 도구 호출 기능을 하나로 통합했다. 풀듀플렉스 상호작용을 통해 모델이 말하는 도중에도 사용자의 말을 계속 듣고 응답 도중 중단될 수 있다.</p>
+    <a class="src" href="https://aibriefs.news/card/1cd4a932-c47c-40b0-b343-724fb240047f" target="_blank" rel="noopener">aibriefs.news ↗</a>
+  </div>
+  <div class="item">
+    <h3>문샷 AI, Kimi K3.2 Flash 출시 및 벤치마크 1위 달성</h3>
+    <p>문샷 AI가 1M 토큰 컨텍스트 윈도우와 네이티브 이미지 및 비디오 입력을 지원하는 Kimi K3.2 Flash를 출시했다. 가격은 입력 1M 토큰당 0.30달러, 출력 1M 토큰당 1.20달러이며 캐시 입력은 0.006달러다. Agent Arena 오픈웨이트 지수에서 1245점을 기록하며 1위에 올랐다.</p>
+    <a class="src" href="https://aibriefs.news/card/cc9e8abd-0585-4e72-93c3-ef751b2990cf" target="_blank" rel="noopener">aibriefs.news ↗</a>
+  </div>
+</section>
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 인공지능 기술이 단순한 모델 경쟁을 넘어 실질적인 수익 창출과 실행 중심의 에이전트 생태계로 빠르게 전환되고 있다. 글로벌 기업들은 경량 모델과 전용 칩 개발로 효율성을 높이고 있으며, 국내 기업과 정부는 통합 솔루션 구축과 대규모 인프라 투자를 통해 산업 전반의 디지털 전환을 가속하고 있다. 기술적 고도화와 더불어 안전 기준 마련과 거버넌스 구축이 핵심 과제로 부상하며 인공지능의 일상화 단계에 진입했다.
+  </div>
+  <footer>생성: 2027-01-01 KST · 출처: 수집 자료 86건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX, dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && Math.abs(deck.scrollLeft - swipeStartLeft) <= 4) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>
