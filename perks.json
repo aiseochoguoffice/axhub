@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "plans": [
+    {
+      "id": "plan-2027-01-02-1",
+      "service": "ChatGPT Plus",
+      "tag": "chatgpt",
+      "title": "Adobe 플러그인 이용 크레딧 제공",
+      "summary": "미국 내 Plus 및 Pro 구독자가 Adobe 플러그인 오퍼 수락 및 조건 충족 시 250 크레딧(10달러 상당) 제공",
+      "badge": "한정 수량",
+      "date": "2027-01-02",
+      "url": "https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions"
+    },
+    {
+      "id": "plan-2027-01-02-2",
+      "service": "ChatGPT Plus",
+      "tag": "chatgpt",
+      "title": "미국 대학생 4개월 무료 구독",
+      "summary": "미국 내 학위 수여 기관의 풀타임/파트타임 대학생 및 대학원생 대상 ChatGPT Plus 4개월 무료 제공",
+      "badge": "2026 백투스쿨",
+      "date": "2027-01-02",
+      "url": "https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students"
+    },
     {
       "id": "plan-2026-12-31-1",
       "service": "ChatGPT Plus",
@@ -95,9 +115,9 @@
       "api_url": "https://docs.exaone.ai",
       "api_label": "API 키 발급",
       "api_base": "https://api.exaone.ai/v1",
-      "note": "API 키 발급만으로 별도 비용 없이 사용 가능(OpenAI 호환). 비상업 이용 한정, 기본 하루 100회 한도.",
+      "note": "K-EXAONE 2.5 버전 API 무료 공개 확인",
       "added": "2026-12-10",
-      "checked": "2026-12-30"
+      "checked": "2027-01-02"
     },
     {
       "key": "gb-open-ai-hub",
