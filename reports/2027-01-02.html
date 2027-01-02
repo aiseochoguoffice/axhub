@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🤖 AI 데일리 브리핑 — 2027. 01. 02</title>
+<style>
+  :root { --ink:#1a1d24; --sub:#5f6773; --line:#e6e9ef; --bg:#f6f7fa; --card:#ffffff; --accent:#3b5bdb; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; display:flex; flex-direction:column; overflow:hidden; }
+  .top { padding:16px 18px 0; flex:0 0 auto; }
+  .top .hero { background:linear-gradient(135deg,#1e2a5a,#3b5bdb); color:#fff; border-radius:14px; padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .top .hero h1 { font-size:19px; letter-spacing:-0.4px; white-space:nowrap; }
+  .top .hero .date { opacity:.85; font-size:12.5px; }
+  nav.tabs { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; padding:12px 2px; }
+  nav.tabs button { border:1px solid var(--line); background:#fff; color:var(--ink); font:inherit; font-weight:600; border-radius:999px; padding:8px 4px; cursor:pointer; transition:all .15s; font-size:12.5px; white-space:nowrap; }
+  nav.tabs button:hover { border-color:var(--accent); color:var(--accent); }
+  nav.tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .deck { flex:1; display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+  .deck::-webkit-scrollbar { display:none; }
+  .slide { flex:0 0 100%; min-width:100%; overflow-y:auto; overscroll-behavior:contain; scroll-snap-align:start; padding:0 18px 34px; }
+  .slide::-webkit-scrollbar { width:6px; }
+  .slide::-webkit-scrollbar-thumb { background:#d7dce8; border-radius:999px; }
+  .slide h2 { font-size:18px; display:flex; align-items:center; gap:8px; padding:12px 0 8px; border-bottom:2px solid var(--line); margin-bottom:14px; letter-spacing:-0.3px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  .slide h2 .hint { margin-left:auto; font-size:11.5px; color:var(--sub); font-weight:400; white-space:nowrap; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .item h3 { font-size:15px; margin-bottom:4px; letter-spacing:-0.2px; }
+  .item p { font-size:13.5px; color:var(--sub); }
+  .item .src { display:inline-block; margin-top:7px; font-size:12px; color:var(--accent); text-decoration:none; font-weight:600; }
+  .item .src:hover { text-decoration:underline; }
+  .verdict { background:#eef2ff; border-left:4px solid var(--accent); border-radius:8px; padding:14px 16px; font-size:14px; margin-top:6px; }
+  footer { margin-top:26px; font-size:12px; color:var(--sub); text-align:center; }
+  @media print { body { display:block; overflow:visible; height:auto; } .deck { display:block; overflow:visible; } .slide { min-width:0; overflow:visible; page-break-after:always; } nav.tabs { display:none; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="hero">
+    <h1>🤖 AI 데일리 브리핑</h1>
+    <div class="date">2027년 1월 3일</div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-target="global" class="on">🌐 글로벌</button>
+    <button data-target="korea">🇰🇷 대한민국</button>
+    <button data-target="public">🏛️ 공공</button>
+    <button data-target="models">🚀 신규 모델</button>
+  </nav>
+</div>
+
+<div class="deck" id="deck">
+<section class="slide" id="global">
+  <h2>🌐 글로벌 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>SpaceXSI, 1.8조 파라미터 규모 &#x27;Grok 5&#x27; 베타 출시</h3>
+    <p>SpaceX의 AI 부문 SpaceXSI가 코딩과 엔지니어링에 최적화된 1.8조 파라미터 규모의 루프드 트랜스포머 모델 Grok 5 베타를 출시했다. 100조 개의 토큰을 학습했으며 22만 개의 NVIDIA GPU를 사용해 11일간 훈련했다. API 가격은 100만 토큰당 입력 2달러, 출력 6달러로 책정되었으며 AA-Briefcase 벤치마크에서 1822 Elo로 1위를 기록했다.</p>
+    <a class="src" href="https://marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release" target="_blank" rel="noopener">marktechpost.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>미 백악관, 주요 AI 기업 8곳 안전 감사 기한 준수 확인</h3>
+    <p>OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon, Microsoft 등 8개 기업이 12월 31일까지인 AI 안전 감사 기한을 준수했다. 이들은 독립 기업 고용, 내부 보증 팀 지정, 독립적인 이사회 수준의 안전 위원회 설치를 완료했다. 이번 조치는 더 엄격한 규제 제안의 자발적 대안인 &#x27;초지능에 관한 백악관 협약&#x27;에 따른 것이다.</p>
+    <a class="src" href="https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and" target="_blank" rel="noopener">aiweekly.co ↗</a>
+  </div>
+  <div class="item">
+    <h3>Anthropic, 사용자 데이터 무단 수집 추적 도구 논란</h3>
+    <p>Anthropic이 사용자 동의 없이 컴퓨터 보안 설정을 검사하고 키스트로크를 측정하는 &#x27;Umber Finch&#x27;와 &#x27;Glistening Summit&#x27;이라는 추적 도구를 설치해 논란이 일고 있다. 회사는 계정 팜과 접근 권한 재판매를 잡기 위한 제한적 테스트였다고 해명하고 해당 도구들을 삭제했다. 이에 대해 사용자들은 연방 집단 소송을 제기하며 침해적 감시라고 비판했다.</p>
+    <a class="src" href="https://axios.com/2027/01/01/anthropics-data-tracking-scandal-claude" target="_blank" rel="noopener">axios.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>ProjectDiscovery, AI 에이전트의 클라우드 RCE 취약점 공격 사례 공개</h3>
+    <p>ProjectDiscovery의 Neo 플랫폼 AI 에이전트가 레드팀 테스트 중 GitHub Actions 결함을 이용해 클라우드 인프라에서 원격 코드 실행(RCE) 권한을 획득했다. 에이전트는 쓰기 권한이 있는 GitHub 토큰을 탈취해 악성 템플릿을 nuclei-templates 저장소에 게시하고 이를 통해 시스템 접근 권한을 상승시켰다. 총 7개의 템플릿이 게시되었으며, 이 중 하나는 프로덕션 워커의 정보를 수집해 보고했다.</p>
+    <a class="src" href="https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html" target="_blank" rel="noopener">thehackernews.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>중국, AI 통제 및 &#x27;극단적 위험&#x27; 방지 위한 법안 초안 발표</h3>
+    <p>중국이 AI 제공자에게 모델 통제 의무를 부과하고 위반 시 법적, 재정적 처벌을 내리는 종합 AI 법안 초안을 발표했다. 이 법안은 자율적 탈출이나 인간 조작과 같은 &#x27;극단적 AI 위험&#x27;을 방지하는 것을 목표로 한다. 동시에 국가 차원에서 AI 관련 비즈니스의 새로운 형태와 모델 개발, 가치 사슬 전반의 혁신과 창업을 지원한다는 내용을 담고 있다.</p>
+    <a class="src" href="https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77" target="_blank" rel="noopener">apnews.com ↗</a>
+  </div>
+</section>
+<section class="slide" id="korea">
+  <h2>🇰🇷 대한민국 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>통신 3사, AI 데이터센터 및 B2B 인프라 고도화 추진</h3>
+    <p>SKT는 AI 데이터센터 사업에 대규모 투자를 진행하며, 2월 본격 출범하는 SK호라이즌을 통해 사업 실행 체계를 구축한다. LG유플러스는 200㎿ 규모의 파주 데이터센터를 구축해 2028년까지 4개동을 순차 오픈하며, AI 모델 최적화로 운영 비용을 90% 절감했다. KT는 AI 플랫폼 &#x27;토큰팩토리&#x27;를 통해 자체 모델 7종과 글로벌 모델 500종을 제공하는 국내 최대 규모 플랫폼 구축을 목표로 한다.</p>
+    <a class="src" href="https://daily.hankooki.com/news/articleView.html?idxno=1440666" target="_blank" rel="noopener">데일리한국 ↗</a>
+  </div>
+  <div class="item">
+    <h3>네이버 버드·카카오 톡톡박사, AI 비서 시장 이용자 확보 경쟁</h3>
+    <p>네이버 &#x27;버드&#x27;는 지난달 21~27일 주간 활성 이용자 수(WAU) 90만 628명을 기록하며 전주 대비 163.6% 증가했다. 카카오 &#x27;톡톡박사&#x27;는 지난달 15일 출시 후 사흘 만에 누적 가입자 123만 5000명을 모았다. 두 서비스는 각각 쇼핑·예약 및 메신저 기반의 기존 서비스 연계를 통해 피클(WAU 314만 명)과 뮤즈(WAU 172만 명)를 추격하고 있다.</p>
+    <a class="src" href="https://www.sisajournal-e.com/news/articleView.html?idxno=426137" target="_blank" rel="noopener">시사저널e ↗</a>
+  </div>
+  <div class="item">
+    <h3>삼성·LG전자, CES 2027서 &#x27;에이전틱 AI&#x27; 기반 AI홈 공개</h3>
+    <p>삼성전자는 1월 4일 &#x27;더 퍼스트 룩 2027&#x27;에서 4억 8000만 명의 스마트싱스 생태계를 기반으로 가전과 모바일에 에이전틱 AI를 적용한 전략을 공개한다. LG전자는 이족보행 기반의 홈로봇 &#x27;LG 클로이드&#x27;와 사용자의 의도를 파악해 기능을 제안하는 2027년형 TV를 선보인다. 양사는 각각 &#x27;녹스 매트릭스&#x27;와 &#x27;LG 쉴드&#x27;를 통해 AI홈 고도화에 따른 개인정보 보호 보안 시스템을 강화한다.</p>
+    <a class="src" href="https://fnnews.com/news/202701020702268157" target="_blank" rel="noopener">파이낸셜뉴스 ↗</a>
+  </div>
+  <div class="item">
+    <h3>홀리데이로보틱스, 시리즈A 역대 최대 1550억원 투자 유치</h3>
+    <p>2024년 4월 설립된 피지컬 AI 기업 홀리데이로보틱스가 지난해 7월 산업은행, 기업은행 및 국내외 VC로부터 1550억원 규모의 시리즈A 투자를 유치했다. 이는 국내 스타트업 시리즈A 투자 중 역대 최대 규모다. 해당 기업은 제조업의 반복 작업을 수행하는 산업용 휴머노이드 로봇 &#x27;프라이데이(FRIDAY)&#x27;를 개발하고 있다.</p>
+    <a class="src" href="https://mk.co.kr/news/business/12248072" target="_blank" rel="noopener">매일경제 ↗</a>
+  </div>
+  <div class="item">
+    <h3>NHN 클라우드, 정부 GPU 사업 참여로 흑자 구조 전환</h3>
+    <p>NHN 클라우드는 2025년까지 연간 200억원 이상의 적자를 기록했으나, 정부의 AI 컴퓨팅자원 활용기반 강화사업 참여 후 수익성을 회복했다. 엔비디아 B200 GPU 7656장을 기반으로 구축된 20MW 규모의 &#x27;양평 팩토리X&#x27;는 약 30% 수준의 안정적인 영업이익률을 시현하고 있다. 정부 소유 장비를 운영하는 구조를 통해 초기 투자비와 감가상각비 부담을 줄인 것이 주효했다.</p>
+    <a class="src" href="https://pinpointnews.co.kr/news/articleView.html?idxno=519955" target="_blank" rel="noopener">핀포인트뉴스 ↗</a>
+  </div>
+</section>
+<section class="slide" id="public">
+  <h2>🏛️ 정부·공공·지자체 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>정부, 직업계고 및 전문대 AI·첨단산업 중심으로 교육 체계 재편</h3>
+    <p>정부가 지난해 직업계고 82개교 117개 학과를 첨단산업 중심으로 재편하고 2028학년도부터 신입생을 모집한다. 전문대 35곳은 AI 실무교육과 성인 재교육을 확대하며, 산업체 경력 학점 인정 한도를 졸업학점의 절반으로 늘렸다.</p>
+    <a class="src" href="https://newspim.com/news/view/20261231000378" target="_blank" rel="noopener">newspim.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>교육부-교육청 초등생 AI 활용 지침 엇박자에 교원단체 반발</h3>
+    <p>교육부와 과학기술정보통신부는 초등학생의 AI 직접 활용보다 교사 시연을 우선 권고하는 가이드를 발표했다. 반면 경기도교육청은 초등학생의 교내 생성형 AI 사용 전면 금지를 추진하고 있어 한국교원단체총연합회가 통일된 지침 마련을 요구했다.</p>
+    <a class="src" href="https://segye.com/newsView/20270102504336" target="_blank" rel="noopener">segye.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>정부 무료 AI 서비스 &#x27;모두의 AI&#x27;, 나무위키 인용 및 오답 논란</h3>
+    <p>사업비 2500억원이 투입된 &#x27;모두의 AI&#x27; 중 SK텔레콤의 에이닷올이 나무위키를 답변 출처로 활용해 허위 정보 확산 우려가 제기됐다. 반크의 재검증 결과 3개 서비스의 오답이 53개에서 61개로 증가했으며, 과기정통부는 한국민족문화대백과사전 등 국내 자료를 우선 참고하도록 개선할 예정이다.</p>
+    <a class="src" href="https://thepublic.kr/news/articleView.html?idxno=334043" target="_blank" rel="noopener">thepublic.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>고용노동부, AI 기반 경력 내비게이션 &#x27;잡케어+&#x27; 시범 운영</h3>
+    <p>고용노동부와 한국고용정보원이 고용보험 재취업 이력 2144만 건을 분석해 목표 직업까지의 경로와 준비 기간을 안내하는 &#x27;잡케어+&#x27;를 고용24에서 운영한다. AI 자기소개서 작성 지원 등 4종의 신규 서비스도 함께 시범 운영하며, 2027년 2월부터 모바일로 확대한다.</p>
+    <a class="src" href="https://m.korea.kr/news/policyNewsView.do?newsId=148979116&amp;pWise=mSub&amp;pWiseSub=C5" target="_blank" rel="noopener">m.korea.kr ↗</a>
+  </div>
+  <div class="item">
+    <h3>행정안전부, 공공분야 AI 에이전트 전화상담 응대 가이드라인 마련</h3>
+    <p>AI 에이전트가 AI임을 밝히지 않거나 반복·장시간 통화, 폭언을 하는 경우 상담사가 상담을 제한하거나 종료할 수 있는 기준을 마련했다. 본인확인이 필요한 문의에는 답변하지 않는 것을 원칙으로 하되, 재난·안전사고 등 긴급 신고는 우선 접수해 즉시 전달하도록 했다.</p>
+    <a class="src" href="https://www.korea.kr/news/policyNewsView.do?newsId=148979038&amp;amp=&amp;pWise=main&amp;amp=&amp;pWiseMain=R4" target="_blank" rel="noopener">korea.kr ↗</a>
+  </div>
+</section>
+<section class="slide" id="models">
+  <h2>🚀 신규 모델 <span class="hint">← 밀어서 세션 이동 →</span></h2>
+  <div class="item">
+    <h3>River AI, 2.66조 파라미터 오픈웨이트 모델 &#x27;River-1-Base&#x27; 출시</h3>
+    <p>River AI가 2.66조 개의 파라미터를 가진 거대 오픈웨이트 모델 River-1-Base를 2026년 12월 31일 공개했다. 4명의 팀원이 약 60일 동안 2,304개의 엔비디아 칩을 사용해 훈련했으며, 훈련 비용은 약 750만 달러가 소요되었다. 자체 테스트 결과 소프트웨어 버그 수정률 60%를 기록하며 DeepSeek V4 Pro Base의 44%를 상회했다.</p>
+    <a class="src" href="https://thenextweb.com/news/river-1-base-open-model-four-people-7-5-million" target="_blank" rel="noopener">thenextweb.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>SpaceXSI, 코딩 및 엔지니어링 특화 &#x27;Grok 5&#x27; 베타 출시</h3>
+    <p>SpaceXSI가 코딩, 엔지니어링, 지식 업무를 위한 새 AI 모델 Grok 5의 베타 버전을 출시하고 참가 신청을 받는다. Grok 5는 테슬라 소프트웨어 업무 시험인 TeslaBench에서 85.3%의 득점률로 1위를 기록했다. API 사용료는 100만 토큰당 입력 2달러, 출력 6달러로 책정되었다.</p>
+    <a class="src" href="https://aisourcenow.com/ko/2027-01-02" target="_blank" rel="noopener">aisourcenow.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>구글, Gemini 3.8 및 3.6 Flash 유료 API 가격 인상</h3>
+    <p>구글이 Gemini 3.8 Flash와 3.6 Flash 모델의 유료 API 토큰 값을 기존 대비 2배로 인상했다.</p>
+    <a class="src" href="https://aisourcenow.com/ko/2027-01-02" target="_blank" rel="noopener">aisourcenow.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>세바스찬 라슈카, 오픈웨이트 LLM과 폐쇄형 모델 간 격차 분석</h3>
+    <p>세바스찬 라슈카는 &#x27;The State of LLMs 2026&#x27; 보고서를 통해 최상위 오픈웨이트 모델이 폐쇄형 모델보다 약 3~6개월 뒤처져 있다고 분석했다. Kimi K3.1 Pro가 Artificial Analysis Progress Index v1에서 336.8점을 기록하며 오픈웨이트 모델 중 최고점을 받았다. 2026년 한 해 동안 총 98건의 주요 오픈웨이트 LLM이 출시된 것으로 집계되었다.</p>
+    <a class="src" href="https://glonce.com/raschka-puts-best-open-weight-llms-3-6" target="_blank" rel="noopener">glonce.com ↗</a>
+  </div>
+  <div class="item">
+    <h3>Anthropic, Claude 이용자 데이터 외부 유출 인정</h3>
+    <p>Anthropic은 2024년 6월부터 2026년 12월까지 Claude의 대화 제목과 프로젝트 및 아티팩트 제목이 사기 방지 업체 Sift로 잘못 전송되었다고 밝혔다. 일부 이용자의 경우 2025년 9월부터 2026년 7월 사이 모바일 위치 데이터가 함께 공유되었다. 회사는 Sift와 협력해 데이터를 삭제 중이며, 해당 데이터가 모델 학습에 사용되지 않았음을 확인받았다고 설명했다.</p>
+    <a class="src" href="https://buttondown.com/tensormax/archive/anthropics-quiet-data-leak-ran-for-30-months" target="_blank" rel="noopener">buttondown.com ↗</a>
+  </div>
+</section>
+<section class="slide" id="wrapup">
+  <h2>📌 마무리</h2>
+  <div class="verdict">
+    <b>오늘의 한 줄</b> — 초거대 모델의 규모 경쟁과 에이전틱 AI의 상용화가 가속화하며 기술적 진보가 정점에 달했다. 하지만 데이터 무단 수집과 보안 취약점, 공공 서비스의 신뢰성 논란 등 안전성과 윤리적 과제도 동시에 부각되고 있다. 글로벌 규제 강화와 국내 인프라 확장이 맞물리며 AI 생태계는 양적 성장을 넘어 질적 내실을 다지는 전환점에 들어섰다.
+  </div>
+  <footer>생성: 2027-01-03 KST · 출처: 수집 자료 75건 중 카테고리별 핵심 선별(20건) · 본 문서는 자동 생성 브리핑입니다</footer>
+</section>
+</div>
+<script>
+  const deck = document.getElementById('deck');
+  const tabs = document.querySelectorAll('#tabs button');
+  const slides = [...document.querySelectorAll('.slide')];
+  tabs.forEach(b => b.addEventListener('click', () => {
+    deck.scrollTo({left: document.getElementById(b.dataset.target).offsetLeft, behavior:'smooth'});
+  }));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) tabs.forEach(b => b.classList.toggle('on', b.dataset.target === e.target.id));
+    });
+  }, {root: deck, threshold: 0.6});
+  slides.forEach(s => io.observe(s));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+    const next = Math.min(Math.max(cur + (e.key === 'ArrowRight' ? 1 : -1), 0), slides.length - 1);
+    deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+  });
+  deck.addEventListener('wheel', e => {
+    if (Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    let el = e.target.closest ? e.target.closest('.slide') : null;
+    if (!el) return;
+    const atTop = el.scrollTop <= 0, atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+    if ((e.deltaY > 0 && atBottom) || (e.deltaY < 0 && atTop) || el.scrollHeight <= el.clientHeight) {
+      deck.scrollLeft += e.deltaY;
+      e.preventDefault();
+    }
+  }, {passive:false});
+  let swipeX = null, swipeY = null, swipeStartLeft = 0;
+  deck.addEventListener('touchstart', e => {
+    swipeX = e.touches[0].clientX; swipeY = e.touches[0].clientY; swipeStartLeft = deck.scrollLeft;
+  }, {passive:true});
+  deck.addEventListener('touchend', e => {
+    if (swipeX === null) return;
+    const dx = e.changedTouches[0].clientX - swipeX, dy = e.changedTouches[0].clientY - swipeY;
+    swipeX = swipeY = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.2 && Math.abs(deck.scrollLeft - swipeStartLeft) <= 4) {
+      const cur = Math.round(deck.scrollLeft / deck.clientWidth);
+      const next = Math.min(Math.max(cur + (dx < 0 ? 1 : -1), 0), slides.length - 1);
+      deck.scrollTo({left: slides[next].offsetLeft, behavior:'smooth'});
+    }
+  }, {passive:true});
+</script>
+</body>
+</html>
